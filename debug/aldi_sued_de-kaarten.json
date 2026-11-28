@@ -3,46 +3,6 @@
  "aantal": 53,
  "kaarten": [
   {
-   "tekst": "NATUR LIEBLINGE\n\nEisbergsalat, Stück\n\nSpare 24 %\n0,75 €²0,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a25e9d84-bf49-481e-b6fc-ee2628246973/Eisbergsalat%20Stck",
-   "alt": "Eisbergsalat, Stück",
-   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-eisbergsalat-stueck-000000000000228479",
-   "sectie": "WOCHENANGEBOTE MO., 23.11. – SA., 28.11.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "NATUR LIEBLINGE\n\nKaki Krumme Dinger 1 kg\n\n1 kg\n\n(2,29 €/1 kg)\n\n2,29 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b5effa39-c069-4f02-b34c-4986adb1380f/Kaki%20Krumme%20Dinger%201%20kg",
-   "alt": "Kaki Krumme Dinger 1 kg",
-   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-kaki-krumme-dinger-1-kg-000000000000230565",
-   "sectie": "WOCHENANGEBOTE MO., 23.11. – SA., 28.11.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "ALDI KLEINE SCHÄTZE\n\nDrillinge 1 kg\n\n1 kg\n\n(1,69 €/1 kg)\n\nSpare 22 %\n1,69 €²2,19 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/703e45fa-6f50-410b-8c9e-6f57d062e364/Drillinge%201%20kg",
-   "alt": "Drillinge 1 kg",
-   "href": "https://www.aldi-sued.de/produkt/aldi-kleine-schaetze-drillinge-1-kg-000000000000228577",
-   "sectie": "WOCHENANGEBOTE MO., 23.11. – SA., 28.11.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Gurke, Stück\n\n0,59 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/54425b30-f798-45b8-b8b6-8ff55a9cdb66/Gurke%20Stck",
-   "alt": "Gurke, Stück",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-gurke-stueck-000000000000229921",
-   "sectie": "WOCHENANGEBOTE MO., 23.11. – SA., 28.11.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
    "tekst": "Kühlung\n\nGOLDEN SEAFOOD\n\nBackfisch, Knusper 280 g\n\n280 g\n\n(9,25 €/1 kg)\n\nSpare 25 %\n2,59 €²3,49 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/14d60515-870d-41e9-a6f5-2c1a1562f20b/Backfisch%20Knusper%20280%20g",
    "alt": "Backfisch, Knusper 280 g",
@@ -123,6 +83,46 @@
    }
   },
   {
+   "tekst": "MEINE BACKWELT\n\nBerliner\n\nSpare 35 %\n0,29 €²0,45 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/efe4d313-eea0-4b19-8f62-bf0aed2dc8eb/Berliner",
+   "alt": "Berliner",
+   "href": "https://www.aldi-sued.de/produkt/meine-backwelt-berliner-000000000000187303",
+   "sectie": "WOCHENANGEBOTE MO., 23.11. – SA., 28.11.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "MEINE BACKWELT\n\nButtercroissant\n\nSpare 28 %\n0,35 €²0,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/840bf379-8469-46e5-8cff-30b6ac16a236/Buttercroissant",
+   "alt": "Buttercroissant",
+   "href": "https://www.aldi-sued.de/produkt/meine-backwelt-buttercroissant-000000000000187441",
+   "sectie": "WOCHENANGEBOTE MO., 23.11. – SA., 28.11.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kühlung\nVegan\n\nBELLASAN\n\nMargarine 250 g\n\n250 g\n\n(2,36 €/1 kg)\n\nSpare 25 %\n0,59 €²0,79 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e61545df-2995-4a67-b8f3-931ab20c748c/Margarine%20250%20g",
+   "alt": "Margarine 250 g",
+   "href": "https://www.aldi-sued.de/produkt/bellasan-margarine-250-g-000000000000211159",
+   "sectie": "WOCHENANGEBOTE MO., 23.11. – SA., 28.11.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kühlung\n\nGOURMET FINEST CUISINE\n\nSchwäbische Maultaschen 360 g\n\n360 g\n\n(4,69 €/1 kg)\n\nSpare 32 %\n1,69 €²2,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/7f81d738-daaf-4eea-a05e-76975c85e692/Schwbische%20Maultaschen%20360%20g",
+   "alt": "Schwäbische Maultaschen 360 g",
+   "href": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-schwaebische-maultaschen-360-g-000000000000212011",
+   "sectie": "WOCHENANGEBOTE MO., 23.11. – SA., 28.11.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
    "tekst": "Verfügbar seit 23.11.2026\n\nJES COLLECTION\n\nWeihnachtsdeko oder -Accessoire, Gebäckdose\n\n1,00 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/80742ac8-b65d-41c7-8da0-5a933d710c4a/Weihnachtsdeko%20oder%20Accessoire%20Gebckdose",
    "alt": "Weihnachtsdeko oder -Accessoire, Gebäckdose",
@@ -163,7 +163,7 @@
    }
   },
   {
-   "tekst": "Verfügbar seit 23.11.2026\n\nGARDENLINE\n\nDekorierter Weihnachtsbaum, Frohe Weihnachten\n\n14,99 €¹",
+   "tekst": "Verfügbar seit 23.11.2026\n\nGARDENLINE\n\nDekorierter Weihnachtsbaum, Frohe Weihnachten\n\n11,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e72b13ec-e00e-4ecb-a366-172e49af41eb/Dekorierter%20Weihnachtsbaum%20Frohe%20Weihnachten",
    "alt": "Dekorierter Weihnachtsbaum, Frohe Weihnachten",
    "href": "https://www.aldi-sued.de/produkt/gardenline-dekorierter-weihnachtsbaum-frohe-weihnachten-000000000758582001",
@@ -223,7 +223,7 @@
    }
   },
   {
-   "tekst": "Verfügbar seit 26.11.2026\n\nGARDENLINE\n\nChristrose\n\n3,99 €¹",
+   "tekst": "Verfügbar seit 26.11.2026\n\nGARDENLINE\n\nChristrose\n\nSpare 25 %\n2,99 €¹˒ ²3,99 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/78bacba2-f324-4433-9fcd-db07a480ec74/Christrose",
    "alt": "Christrose",
    "href": "https://www.aldi-sued.de/produkt/gardenline-christrose-000000000000682924",
@@ -293,7 +293,7 @@
    }
   },
   {
-   "tekst": "Verfügbar seit 26.11.2026\n\nGARDENLINE\n\nWeihnachtsstern Busch 4,5 Liter\n\n6,79 €¹",
+   "tekst": "Verfügbar seit 26.11.2026\n\nGARDENLINE\n\nWeihnachtsstern Busch 4,5 Liter\n\nSpare 26 %\n4,99 €¹˒ ²6,79 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/31944892-22d2-4b74-92fa-f77280755c48/Weihnachtsstern%20Busch%2045%20Liter",
    "alt": "Weihnachtsstern Busch 4,5 Liter",
    "href": "https://www.aldi-sued.de/produkt/gardenline-weihnachtsstern-busch-4-5-liter-000000000000760242",
@@ -413,120 +413,120 @@
    }
   },
   {
-   "tekst": "Kühlung\n\nMILSANI\n\nDeutsche Markenbutter 250 g\n\n250 g\n\n(3,96 €/1 kg)\n\n0,99 €²1,15 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0c2893c8-a6ef-4437-9a94-673a20ee9db9/Deutsche%20Markenbutter%20250%20g",
-   "alt": "Deutsche Markenbutter 250 g",
-   "href": "https://www.aldi-sued.de/produkt/milsani-deutsche-markenbutter-250-g-000000000000202682",
+   "tekst": "BARISSIMO\n\nCaffè Crema 1 kg, Ganze Bohne\n\n1 kg\n\n(9,99 €/1 kg)\n\n9,99 €²10,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/05125bcd-e11a-4d96-88f5-ebc67e36ae37/Caff%20Crema%201%20kg%20Ganze%20Bohne",
+   "alt": "Caffè Crema 1 kg, Ganze Bohne",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-caffe-crema-1-kg-ganze-bohne-000000000000443598",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMILSANI\n\nStreichfein ungesalzen 250 g\n\n250 g\n\n(3,96 €/1 kg)\n\n0,99 €²1,15 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/ad3ace41-6e65-4336-9db9-589d56c161d1/Streichfein%20ungesalzen%20250%20g",
-   "alt": "Streichfein ungesalzen 250 g",
-   "href": "https://www.aldi-sued.de/produkt/milsani-streichfein-ungesalzen-250-g-000000000000203022",
+   "tekst": "BARISSIMO\n\nKaffeebohnen Espresso Tradizione 1 kg\n\n1 kg\n\n(7,99 €/1 kg)\n\n7,99 €²8,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/f81db554-9d51-48e6-b401-c91f1f6aa48f/Kaffeebohnen%20Espresso%20Tradizione%201%20kg",
+   "alt": "Kaffeebohnen Espresso Tradizione 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-kaffeebohnen-espresso-tradizione-1-kg-000000000000272312",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMILSANI\n\nStreichfein gesalzen 250 g\n\n250 g\n\n(3,96 €/1 kg)\n\n0,99 €²1,15 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a73f8bc2-6b8c-46a0-ae2c-25f9a823e199/Streichfein%20gesalzen%20250%20g",
-   "alt": "Streichfein gesalzen 250 g",
-   "href": "https://www.aldi-sued.de/produkt/milsani-streichfein-gesalzen-250-g-000000000000203023",
+   "tekst": "BARISSIMO\n\nEspresso Cremoso 1 kg, Ganze Bohne\n\n1 kg\n\n(9,99 €/1 kg)\n\n9,99 €²10,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/707db13b-dfbb-48de-848e-41d777c72f22/Espresso%20Cremoso%201%20kg%20Ganze%20Bohne",
+   "alt": "Espresso Cremoso 1 kg, Ganze Bohne",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-espresso-cremoso-1-kg-ganze-bohne-000000000000443505",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\nRegional verfügbar\n\nMILSANI\n\nWeidebutter 250 g\n\n250 g\n\n(6,36 €/1 kg)\n\n1,59 €²1,75 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/png/scaleWidth/306/b3a19892-6710-461e-8e72-329ba2d28964/Weidebutter%20250%20g",
-   "alt": "Weidebutter 250 g",
-   "href": "https://www.aldi-sued.de/produkt/milsani-weidebutter-250-g-000000000000271276",
+   "tekst": "BARISSIMO\n\nBio-Fairtrade Kaffeebohnen 1 kg\n\n1 kg\n\n(12,95 €/1 kg)\n\n12,95 €²13,95 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/7af05de8-15f9-4e53-b7ea-1199c99f922c/BioFairtrade%20Kaffeebohnen%201%20kg",
+   "alt": "Bio-Fairtrade Kaffeebohnen 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-bio-fairtrade-kaffeebohnen-1-kg-000000000000443518",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMILSANI\n\nStreichfein ungesalzen XXL 400 g\n\n400 g\n\n(3,88 €/1 kg)\n\n1,55 €²1,79 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0593b419-9cf0-4844-be76-706001d4dcd7/Streichfein%20ungesalzen%20XXL%20400%20g",
-   "alt": "Streichfein ungesalzen XXL 400 g",
-   "href": "https://www.aldi-sued.de/produkt/milsani-streichfein-ungesalzen-xxl-400-g-000000000000630567",
+   "tekst": "BARISSIMO\n\nCaffè Gustoso Ganze Bohne 1 kg\n\n1 kg\n\n(8,99 €/1 kg)\n\n8,99 €²9,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/872064be-fa4b-457e-8aea-23c13fa80b49/Caff%20Gustoso%20Ganze%20Bohne%201%20kg",
+   "alt": "Caffè Gustoso Ganze Bohne 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-caffe-gustoso-ganze-bohne-1-kg-000000000000443627",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "CACHET\n\nKatzenfutter Nass 100 g, Rinderpastete\n\n100 g\n\n(2,00 €/1 kg)\n\nSpare 20 %\n0,20 €²0,25 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2af039f9-6e5f-4758-a418-aea50bbaa39f/Katzenfutter%20Nass%20100%20g%20Rinderpastete",
-   "alt": "Katzenfutter Nass 100 g, Rinderpastete",
-   "href": "https://www.aldi-sued.de/produkt/cachet-katzenfutter-nass-100-g-rinderpastete-000000000593979002",
+   "tekst": "BARISSIMO\n\nGemahlener Kaffee Gold 500 g\n\n500 g\n\n(9,98 €/1 kg)\n\n4,99 €²5,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c1b46adc-dc8d-4ac6-b3ae-1fca5749f046/Gemahlener%20Kaffee%20Gold%20500%20g",
+   "alt": "Gemahlener Kaffee Gold 500 g",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-gemahlener-kaffee-gold-500-g-000000000000450902",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "ROMEO PREMIUM\n\nHunde Nassfutter 400 g, Rind\n\n400 g\n\n(1,98 €/1 kg)\n\nSpare 20 %\n0,79 €²0,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0ab51786-9b70-44e9-8df0-6cf0b0cccbfe/Hunde%20Nassfutter%20400%20g%20Rind",
-   "alt": "Hunde Nassfutter 400 g, Rind",
-   "href": "https://www.aldi-sued.de/produkt/romeo-premium-hunde-nassfutter-400-g-rind-000000000594395001",
+   "tekst": "BARISSIMO\n\nMahlkaffee Mild 500 g\n\n500 g\n\n(9,98 €/1 kg)\n\n4,99 €²5,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/77ac5197-77db-4f55-a823-29e430903ad9/Mahlkaffee%20Mild%20500%20g",
+   "alt": "Mahlkaffee Mild 500 g",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-mahlkaffee-mild-500-g-000000000000450910",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "CACHET\n\nPremium Katzentrockenfutter 800 g, Frischgeflügel\n\n800 g\n\n(2,24 €/1 kg)\n\n1,79 €²1,89 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/cd0d9f48-1387-4cac-9293-f8a6c0c26ceb/Premium%20Katzentrockenfutter%20800%20g%20Frischgeflgel",
-   "alt": "Premium Katzentrockenfutter 800 g, Frischgeflügel",
-   "href": "https://www.aldi-sued.de/produkt/cachet-premium-katzentrockenfutter-800-g-frischgefluegel-000000000218017002",
+   "tekst": "BARISSIMO\n\nGold Kaffee Gemahlen Entkoffeiniert 500 g\n\n500 g\n\n(9,98 €/1 kg)\n\n4,99 €²5,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/93a1ecec-582b-44ba-8cfd-3d176fcae68f/Gold%20Kaffee%20Gemahlen%20Entkoffeiniert%20500%20g",
+   "alt": "Gold Kaffee Gemahlen Entkoffeiniert 500 g",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-gold-kaffee-gemahlen-entkoffeiniert-500-g-000000000000450994",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "CACHET\n\nKatzen-Nassfutter 8 x 85 g, Fisch\n\n680 g\n\n(5,07 €/1 kg)\n\n3,45 €²3,95 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b025471d-b8ec-45c8-9c06-d6f59ed111bd/KatzenNassfutter%208%20x%2085%20g%20Fisch",
-   "alt": "Katzen-Nassfutter 8 x 85 g, Fisch",
-   "href": "https://www.aldi-sued.de/produkt/cachet-katzen-nassfutter-8-x-85-g-fisch-000000000558597001",
+   "tekst": "BARISSIMO\n\nBio-Fairtrade Kaffee 2 x 250 g\n\n500 g\n\n(13,90 €/1 kg)\n\n6,95 €²7,45 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/52d075b8-e3c9-4dda-b688-5fba2643fce0/BioFairtrade%20Kaffee%202%20x%20250%20g",
+   "alt": "Bio-Fairtrade Kaffee 2 x 250 g",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-bio-fairtrade-kaffee-2-x-250-g-000000000000451102",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "CACHET PREMIUM\n\nKatzen Nassfutter 85 g, Kalbspastete\n\n85 g\n\n(4,12 €/1 kg)\n\nSpare 22 %\n0,35 €²0,45 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/143a27c3-bac7-43b3-83bc-2d561e2d7b99/Katzen%20Nassfutter%2085%20g%20Kalbspastete",
-   "alt": "Katzen Nassfutter 85 g, Kalbspastete",
-   "href": "https://www.aldi-sued.de/produkt/cachet-premium-katzen-nassfutter-85-g-kalbspastete-000000000594013001",
+   "tekst": "BARISSIMO\n\nEspresso Bio-Fairtrade 1 kg\n\n1 kg\n\n(12,95 €/1 kg)\n\n12,95 €²13,95 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c0cc95af-ef8e-429c-a868-db53185fe0b5/Espresso%20BioFairtrade%201%20kg",
+   "alt": "Espresso Bio-Fairtrade 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-espresso-bio-fairtrade-1-kg-000000000000478208",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "CACHET PREMIUM\n\nKatzen Nassfutter 205 g, Fischgelee\n\n205 g\n\n(2,88 €/1 kg)\n\n0,59 €²0,69 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/498126c1-582d-4030-abad-a20a36662334/Katzen%20Nassfutter%20205%20g%20Fischgelee",
-   "alt": "Katzen Nassfutter 205 g, Fischgelee",
-   "href": "https://www.aldi-sued.de/produkt/cachet-premium-katzen-nassfutter-205-g-fischgelee-000000000594078001",
+   "tekst": "BARISSIMO\n\nEspresso Classico 1 kg\n\n1 kg\n\n(8,99 €/1 kg)\n\n8,99 €²9,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/5b78730e-5fca-43ba-939a-49678c655953/Espresso%20Classico%201%20kg",
+   "alt": "Espresso Classico 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-espresso-classico-1-kg-000000000000478255",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "ROMEO PREMIUM\n\nHunde Nassfutter 150 g, Rinderpastete\n\n150 g\n\n(2,33 €/1 kg)\n\nSpare 22 %\n0,35 €²0,45 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/5bd2b4d0-dcc7-4c93-89af-ec6e2fc4ac34/Hunde%20Nassfutter%20150%20g%20Rinderpastete",
-   "alt": "Hunde Nassfutter 150 g, Rinderpastete",
-   "href": "https://www.aldi-sued.de/produkt/romeo-premium-hunde-nassfutter-150-g-rinderpastete-000000000594178001",
+   "tekst": "BARISSIMO\n\nCaffè Crema Dolce 1 kg\n\n1 kg\n\n(9,99 €/1 kg)\n\n9,99 €²10,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/11091968-d172-4c70-b935-2f05afaac1d7/Caff%20Crema%20Dolce%201%20kg",
+   "alt": "Caffè Crema Dolce 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/barissimo-caffe-crema-dolce-1-kg-000000000000486856",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"

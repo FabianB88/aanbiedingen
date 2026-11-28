@@ -1,6 +1,6 @@
 {
  "url": "https://www.aldi.nl/aanbiedingen.html",
- "aantal": 223,
+ "aantal": 222,
  "kaarten": [
   {
    "tekst": "FLEURIL\n\nWasmiddel\nOP=OP\n8.49\n54 wasbeurten\nWasmiddel",
@@ -1910,16 +1910,6 @@
    "sectie": "Hotwheels XL voertuig",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-9"
-   }
-  },
-  {
-   "tekst": "Niet verkrijgbaar\n\nTOYLINO\n\nKeyboard\nOP=OP\n4.99\nPer stuk\nKeyboard",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1245912_main_cms_6_nl_nl_keyboard_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/keyboard-1245912.html",
-   "sectie": "Schrijfwaren, diamond painting of stickers",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-10"
    }
   },
   {

@@ -1,6 +1,6 @@
 {
  "url": "https://www.lidl.nl/c/aanbiedingen/a10008785",
- "aantal": 63,
+ "aantal": 64,
  "kaarten": [
   {
    "tekst": "BIO\nBio courgette\n0.99\nmet Lidl Plus\n-46%\n0.39\nPer stuk\nZonder Lidl Plus 0.99\nAlleen in de winkel 23/11 - 29/11",
@@ -307,6 +307,16 @@
    "img": "https://www.lidl.nl/assets/gcpbb94cbc4a9484cee84e9cdfe83a6eb19.png",
    "alt": "Een verpakking rundvlees bitterballen voor oven en airfryer, met circa 12 stuks.",
    "href": "https://www.lidl.nl/p/kwekkeboom-rundvlees-bitterballen/p11322549",
+   "sectie": "Aanbiedingen vanaf maandag",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "Milbona\nPlakken Goudse jonge kaas\n2.99\n500 g\n1 KG = 5.98\nAlleen in de winkel 23/11 - 29/11",
+   "img": "https://www.lidl.nl/assets/gcp5e7aee32d3e84b1d9a542809d22b8f8a.png",
+   "alt": "Milbona jonge Gouda Holland 48+ plakken, 500 g",
+   "href": "https://www.lidl.nl/p/milbona-plakken-goudse-jonge-kaas/p11323339",
    "sectie": "Aanbiedingen vanaf maandag",
    "attrs": {
     "data-v-da35d506": ""

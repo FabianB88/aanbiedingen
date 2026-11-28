@@ -1,13 +1,23 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 236,
+ "aantal": 234,
  "kaarten": [
+  {
+   "tekst": "OP=OP\nInventum Grillplaat teppanyaki\nPer 1 st\n19.\n99\n39.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/929437_M/03579d2d900096afce8bd795f485dfb1/929437.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Inventum Grillplaat teppanyaki",
+   "href": "https://www.plus.nl/product/inventum-grillplaat-teppanyaki-doos-1-st-929437",
+   "sectie": "Inslaan!",
+   "attrs": {
+    "data-container": ""
+   }
+  },
   {
    "tekst": "OP=OP\n3 voor 17.99\nPage Compleet schoon en sensitive\n17.\n99\n50.97",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_109_M/8f39f15299808965dfc13130ab1ab7f3/4457_109.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-109",
-   "sectie": "Inslaan!",
+   "sectie": "Inventum Grillplaat teppanyaki",
    "attrs": {
     "data-container": ""
    }
@@ -23,11 +33,31 @@
    }
   },
   {
+   "tekst": "OP=OP\nTefal So'Light Twinkle koekenpan 24cm\nPer 1 st\n18.\n99\n49.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/279310_M/f9b0bd956e08b2f33947270ce95c486b/279310.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Tefal So'Light Twinkle koekenpan 24cm",
+   "href": "https://www.plus.nl/product/tefal-so-light-twinkle-koekenpan-24cm-wikkel-1-st-279310",
+   "sectie": "Alle Axe",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "OP=OP\nTefal So'Light Twinkle koekenpan 28cm\nPer 1 st\n19.\n99\n53.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/279308_M/bef49068c78f9078fc0651fcf6ee70a7/279308.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Tefal So'Light Twinkle koekenpan 28cm",
+   "href": "https://www.plus.nl/product/tefal-so-light-twinkle-koekenpan-28cm-wikkel-1-st-279308",
+   "sectie": "Tefal So'Light Twinkle koekenpan 24cm",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "4 voor 9.99\nAlle Elmex Tandpasta\n9.\n99\n13.96 - 30.76",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_116_M/bc005a0fa9aa9a499836cadcfbf20ea0/4457_116.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-116",
-   "sectie": "Alle Axe",
+   "sectie": "Tefal So'Light Twinkle koekenpan 28cm",
    "attrs": {
     "data-container": ""
    }
@@ -73,11 +103,21 @@
    }
   },
   {
+   "tekst": "OP=OP\nXXL Nutrition Thermo Hydrate Bottle\nPer 1 st\n7.\n99\n21.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/456351_M/9f3ba3919323988665aaaa8e002845bf/456351.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/product/xxl-nutrition-thermo-hydrate-bottle-stuk-1-st-456351",
+   "sectie": "Alle Sun en Finish Vaatwascapsules en -tabletten",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "2+3 gratis\nAlle Dettol en Marcel's Green Soap\nBijv. Allesreiniger power&fresh citrus\n7.\n98\n19.95",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_118_M/a8086e6dbb0c8dca2cde09a376c8c8c3/4457_118.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-118",
-   "sectie": "Alle Sun en Finish Vaatwascapsules en -tabletten",
+   "sectie": "XXL Nutrition Thermo Hydrate Bottle",
    "attrs": {
     "data-container": ""
    }
@@ -93,11 +133,21 @@
    }
   },
   {
+   "tekst": "OP=OP\nLöwenthal Glazen airfryer 4 in 1\nPer 1 st\n39.\n99\n149.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/958220_M/b9946a03d372ad3c6e59e3eeda7d265a/958220.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Löwenthal Glazen airfryer 4 in 1",
+   "href": "https://www.plus.nl/product/lowenthal-glazen-airfryer-4-in-1-doos-1-st-958220",
+   "sectie": "Alle Robijn",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "1+2 gratis\nAlle Witte Reus, Dreft en Lenor Wasmiddel, wasverzachter en geurparels\nBijv. Vloeibaar wasmiddel kleur 19sc\n9.\n29\n27.87",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_120_M/51c4f1a896b15e5e5a4f84c7b796185a/4457_120.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-120",
-   "sectie": "Alle Robijn",
+   "sectie": "Löwenthal Glazen airfryer 4 in 1",
    "attrs": {
     "data-container": ""
    }
@@ -2283,81 +2333,11 @@
    }
   },
   {
-   "tekst": "OP=OP\nInventum Grillplaat teppanyaki\nPer 1 st\n19.\n99\n39.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/929437_M/03579d2d900096afce8bd795f485dfb1/929437.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Inventum Grillplaat teppanyaki",
-   "href": "https://www.plus.nl/product/inventum-grillplaat-teppanyaki-doos-1-st-929437",
-   "sectie": "Koken, non-food, service",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "OP=OP\nTefal So'Light Twinkle koekenpan 24cm\nPer 1 st\n18.\n99\n49.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/279310_M/f9b0bd956e08b2f33947270ce95c486b/279310.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Tefal So'Light Twinkle koekenpan 24cm",
-   "href": "https://www.plus.nl/product/tefal-so-light-twinkle-koekenpan-24cm-wikkel-1-st-279310",
-   "sectie": "Inventum Grillplaat teppanyaki",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "OP=OP\nTefal So'Light Twinkle koekenpan 28cm\nPer 1 st\n19.\n99\n53.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/279308_M/bef49068c78f9078fc0651fcf6ee70a7/279308.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Tefal So'Light Twinkle koekenpan 28cm",
-   "href": "https://www.plus.nl/product/tefal-so-light-twinkle-koekenpan-28cm-wikkel-1-st-279308",
-   "sectie": "Tefal So'Light Twinkle koekenpan 24cm",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "OP=OP\nBeter Bikken Buddies\n2.\n99\n10.99",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4455_212_M/a987be74eafa983bcb0bffd7009339dd/4455_212.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4455-212",
-   "sectie": "Tefal So'Light Twinkle koekenpan 28cm",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "OP=OP\nLöwenthal Glazen airfryer 4 in 1\nPer 1 st\n39.\n99\n149.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/958220_M/b9946a03d372ad3c6e59e3eeda7d265a/958220.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Löwenthal Glazen airfryer 4 in 1",
-   "href": "https://www.plus.nl/product/lowenthal-glazen-airfryer-4-in-1-doos-1-st-958220",
-   "sectie": "XXL Nutrition Thermo Hydrate Bottle",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "OP=OP\nLeonardo Trolley 18 inch\nPer 1 st\n14.\n99\n39.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/958222_M/bcb1dda632f46246ced9c4d874f1b91a/958222.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Leonardo Trolley 18 inch",
-   "href": "https://www.plus.nl/product/leonardo-trolley-18-inch-stuk-1-st-958222",
-   "sectie": "Löwenthal Glazen airfryer 4 in 1",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "Beneful Hondenbrokken\n4.\n49\n6.69",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_107_M/72ef33ed3c08e2530a092e1bf02a5c6a/4457_107.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4457-107",
-   "sectie": "Huisdier",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "2 voor 8.99\nFelix en Purina Maaltijdzakjes en brokken\n8.\n99\n10.90 - 13.78",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_106_M/142f8d69ff3a8e7d80e982181906ac8e/4457_106.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4457-106",
-   "sectie": "Beneful Hondenbrokken",
+   "sectie": "Koken, non-food, service",
    "attrs": {
     "data-container": ""
    }
