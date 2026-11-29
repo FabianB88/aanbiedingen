@@ -1,6 +1,6 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 234,
+ "aantal": 236,
  "kaarten": [
   {
    "tekst": "OP=OP\nInventum Grillplaat teppanyaki\nPer 1 st\n19.\n99\n39.99",
@@ -2338,6 +2338,26 @@
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4455-212",
    "sectie": "Koken, non-food, service",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Beneful Hondenbrokken\n4.\n49\n6.69",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_107_M/72ef33ed3c08e2530a092e1bf02a5c6a/4457_107.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4457-107",
+   "sectie": "Huisdier",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "2 voor 8.99\nFelix en Purina Maaltijdzakjes en brokken\n8.\n99\n10.90 - 13.78",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_106_M/142f8d69ff3a8e7d80e982181906ac8e/4457_106.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4457-106",
+   "sectie": "Beneful Hondenbrokken",
    "attrs": {
     "data-container": ""
    }
