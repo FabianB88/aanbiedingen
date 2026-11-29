@@ -1,6 +1,6 @@
 {
  "url": "https://www.coolblue.nl/black-friday-top-deals?pagina=3",
- "aantal": 2,
+ "aantal": 3,
  "kaarten": [
   {
    "tekst": "€ 50,- cashback",
@@ -15,6 +15,14 @@
    "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
    "alt": "Black Friday",
    "href": "https://www.coolblue.nl/product/967772/aeg-tr86cbc87-absolutecare.html",
+   "sectie": "Black Friday 2026 topdeals",
+   "attrs": {}
+  },
+  {
+   "tekst": "€ 50,- cashback",
+   "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
+   "alt": "Black Friday",
+   "href": "https://www.coolblue.nl/product/977296/aeg-ap91ab21dg-animal-9000.html",
    "sectie": "Black Friday 2026 topdeals",
    "attrs": {}
   }

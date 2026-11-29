@@ -1,6 +1,6 @@
 {
  "url": "https://www.coolblue.nl/black-friday-top-deals?pagina=12",
- "aantal": 5,
+ "aantal": 4,
  "kaarten": [
   {
    "tekst": "€ 100,- cashback",
@@ -31,14 +31,6 @@
    "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
    "alt": "Black Friday",
    "href": "https://www.coolblue.nl/product/980321/siemens-eq500-iaroma-tp5x3b07.html",
-   "sectie": "Black Friday 2026 topdeals",
-   "attrs": {}
-  },
-  {
-   "tekst": "€ 100,- cashback",
-   "img": "https://image.coolblue.nl/transparent/max/640xauto/products/690922091",
-   "alt": "Siemens WR47B2D5NL activeAirflow",
-   "href": "https://www.coolblue.nl/product/970318/siemens-wr47b2d5nl-activeairflow.html",
    "sectie": "Black Friday 2026 topdeals",
    "attrs": {}
   }

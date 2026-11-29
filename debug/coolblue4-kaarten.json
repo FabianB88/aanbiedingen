@@ -3,14 +3,6 @@
  "aantal": 3,
  "kaarten": [
   {
-   "tekst": "€ 50,- cashback",
-   "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
-   "alt": "Black Friday",
-   "href": "https://www.coolblue.nl/product/977296/aeg-ap91ab21dg-animal-9000.html",
-   "sectie": "Black Friday 2026 topdeals",
-   "attrs": {}
-  },
-  {
    "tekst": "€ 40,- cashback",
    "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
    "alt": "Black Friday",
@@ -23,6 +15,14 @@
    "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
    "alt": "Black Friday",
    "href": "https://www.coolblue.nl/product/914294/aeg-lr86cb86-powercare.html",
+   "sectie": "Black Friday 2026 topdeals",
+   "attrs": {}
+  },
+  {
+   "tekst": "€ 50,- cashback",
+   "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
+   "alt": "Black Friday",
+   "href": "https://www.coolblue.nl/product/975721/aeg-lwr76144-prosteam-11-7-kg.html",
    "sectie": "Black Friday 2026 topdeals",
    "attrs": {}
   }

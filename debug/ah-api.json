@@ -28076,7 +28076,7 @@
    "auctionId": null,
    "isVirtualBundle": false,
    "virtualBundleItems": null,
-   "productCount": 117,
+   "productCount": 116,
    "multipleItemPromotion": true,
    "labelType": "SPOTLIGHT",
    "discountLabels": [
@@ -52289,7 +52289,7 @@
    "auctionId": null,
    "isVirtualBundle": false,
    "virtualBundleItems": null,
-   "productCount": 117,
+   "productCount": 116,
    "multipleItemPromotion": true,
    "labelType": "SPOTLIGHT",
    "discountLabels": [
@@ -67388,7 +67388,7 @@
     {
      "id": "sp_include_intolerance_geen_lupine",
      "label": "lupine",
-     "count": 15350,
+     "count": 15349,
      "display": true
     },
     {
@@ -67400,7 +67400,7 @@
     {
      "id": "sp_include_intolerance_geen_mosterd",
      "label": "mosterd",
-     "count": 14022,
+     "count": 14021,
      "display": true
     },
     {
@@ -67412,19 +67412,19 @@
     {
      "id": "sp_include_intolerance_geen_pindas",
      "label": "pinda's",
-     "count": 13478,
+     "count": 13477,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_schelpdieren",
      "label": "schelpdieren",
-     "count": 15473,
+     "count": 15472,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_selderij",
      "label": "selderij",
-     "count": 14614,
+     "count": 14613,
      "display": true
     },
     {
@@ -67442,13 +67442,13 @@
     {
      "id": "sp_include_intolerance_geen_sulfiet",
      "label": "sulfiet",
-     "count": 14781,
+     "count": 14780,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_vis",
      "label": "vis",
-     "count": 14934,
+     "count": 14933,
      "display": true
     }
    ],
@@ -67463,13 +67463,13 @@
     {
      "id": "sp_include_dieet_laag_suiker",
      "label": "Laag suiker",
-     "count": 7348,
+     "count": 7347,
      "display": true
     },
     {
      "id": "sp_include_dieet_laag_vet",
      "label": "Laag vet",
-     "count": 5978,
+     "count": 5977,
      "display": true
     },
     {
@@ -67481,13 +67481,13 @@
     {
      "id": "sp_include_dieet_veganistisch",
      "label": "Veganistisch",
-     "count": 6391,
+     "count": 6390,
      "display": true
     },
     {
      "id": "sp_include_dieet_vegetarisch",
      "label": "Vegetarisch",
-     "count": 10116,
+     "count": 10115,
      "display": true
     }
    ],
@@ -67508,7 +67508,7 @@
     {
      "id": "b",
      "label": "Score B",
-     "count": 1808,
+     "count": 1807,
      "display": true
     },
     {
@@ -67622,7 +67622,7 @@
     {
      "id": "sp_include_dieet_vegetarisch",
      "label": "Vegetarisch",
-     "count": 10116,
+     "count": 10115,
      "display": true
     }
    ],
@@ -67637,7 +67637,7 @@
     {
      "id": "sp_include_dieet_veganistisch",
      "label": "Veganistisch",
-     "count": 6391,
+     "count": 6390,
      "display": true
     }
    ],

@@ -1,10 +1,10 @@
 {
- "url": "https://www.jumbo.com/aanbiedingen/perssinaasappelen/3024422",
+ "url": "https://www.jumbo.com/aanbiedingen/alle-hipro/3021817",
  "kaarten": [
   {
-   "tekst": "Perssinaasappelen\n\nNet 2 kilo\n\nvoor 2,29\nGeldig van wo 25 nov t/m di 1 dec\nBij boodschappen bestellen geldt de aanbieding voor bezorg- en ophaalmomenten op wo 25 nov t/m di 1 dec.",
-   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2048/Weekaanbiedingen-Week-48_06.png",
-   "alt": "Perssinaasappelen",
+   "tekst": "Alle HiPRO\n\n2 voor 3,49\nGeldig van wo 4 nov t/m di 1 dec\nBij boodschappen bestellen geldt de aanbieding voor bezorg- en ophaalmomenten op wo 4 nov t/m di 1 dec.",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2045/Weekaanbiedingen-Week-45_21.png",
+   "alt": "Alle HiPRO",
    "href": "",
    "sectie": "Wat eten we?",
    "attrs": {
@@ -15,13 +15,163 @@
    }
   },
   {
-   "tekst": "Jumbo Perssinaasappelen 2 kg\n\n2 KG\n\nvoor 2,29\nOude prijs: € 2,49\n2,49\nNieuwe prijs: € 2,29\n2\n29\n€ 1,15 per kilo\n1,15/kilo",
-   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/21092026_1789979853283_1789979862893_8711715881861_1.png",
+   "tekst": "HiPRO Bar Chocolade 45 g\n2 voor 3,49\nPrijs: € 1,99\n1\n99\n€ 44,22 per kilo\n44,22/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/3033492139900_1788867018028_03033492139900_C1N1.png",
    "alt": "",
-   "href": "https://www.jumbo.com/producten/jumbo-perssinaasappelen-2-kg-40489NET",
-   "sectie": "Perssinaasappelen",
+   "href": "https://www.jumbo.com/producten/hipro-bar-chocolade-45-g-787745STK",
+   "sectie": "Alle HiPRO",
    "attrs": {
-    "data-v-86a97f4a": ""
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Mousse Dark Chocolate 200g\n\n200 g\n\n2 voor 3,49\nPrijs: € 2,49\n2\n49\n€ 12,45 per kilo\n12,45/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123640_1788261318504_08713788123640_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-mousse-dark-chocolate-200g-578678CUP",
+   "sectie": "HiPRO Bar Chocolade 45 g",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Drink Framboos Aardbei 300ml\n\n300 g\n\n2 voor 3,49\nPrijs: € 2,49\n2\n49\n€ 8,30 per liter\n8,30/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123381_1788337814231_08713788123381_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-drink-framboos-aardbei-300ml-433886FLS",
+   "sectie": "HiPRO Protein Mousse Dark Chocolate 200g",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Drink Perzik Passievrucht 300 ml\n\n300 Gram\n\n2 voor 3,49\nPrijs: € 2,49\n2\n49\n€ 8,30 per liter\n8,30/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123848_1788337813110_08713788123848_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-drink-perzik-passievrucht-300-ml-547423FLS",
+   "sectie": "HiPRO Protein Drink Framboos Aardbei 300ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Drink Banaan 300 ml\n\n300 Gram\n\n2 voor 3,49\nPrijs: € 2,49\n2\n49\n€ 8,30 per kilo\n8,30/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788124128_1788337813997_08713788124128_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-drink-banaan-300-ml-607868FLS",
+   "sectie": "HiPRO Protein Drink Perzik Passievrucht 300 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Kwark Mango 200 g\n\n200 g\n\n2 voor 3,49\nPrijs: € 1,99\n1\n99\n€ 9,95 per kilo\n9,95/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123916_1788337813369_08713788123916_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-kwark-mango-200-g-578676ZK",
+   "sectie": "HiPRO Protein Drink Banaan 300 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Drink Stracciatella 300ml\n\n300 g\n\n2 voor 3,49\nPrijs: € 2,49\n2\n49\n€ 8,30 per liter\n8,30/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123855_1788337813104_08713788123855_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-drink-stracciatella-300ml-547424FLS",
+   "sectie": "HiPRO Protein Kwark Mango 200 g",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Drink Bosbes 300 ml\n\n300 g\n\n2 voor 3,49\nPrijs: € 2,49\n2\n49\n€ 8,30 per liter\n8,30/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788124029_1788337813170_08713788124029_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-drink-bosbes-300-ml-585526FLS",
+   "sectie": "HiPRO Protein Drink Stracciatella 300ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Reep Banaan Pindakaas 45 g\n\n45 g\n\n2 voor 3,49\nPrijs: € 1,99\n1\n99\n€ 44,22 per kilo\n44,22/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788124340_1788262213577_08713788124340_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-reep-banaan-pindakaas-45-g-671846STK",
+   "sectie": "HiPRO Protein Drink Bosbes 300 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Skyr Stijl Stracciatella 450g\n\n450 g\n\n2 voor 3,49\nPrijs: € 2,99\n2\n99\n€ 6,64 per kilo\n6,64/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123787_1788261319328_08713788123787_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-skyr-stijl-stracciatella-450g-521733CUP",
+   "sectie": "HiPRO Protein Reep Banaan Pindakaas 45 g",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Reep Caramel 45 g\n\n45 g\n\n2 voor 3,49\nPrijs: € 1,99\n1\n99\n€ 44,22 per kilo\n44,22/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788124364_1788262213686_08713788124364_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-reep-caramel-45-g-671845STK",
+   "sectie": "HiPRO Protein Skyr Stijl Stracciatella 450g",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Skyr Stijl Vanille 450g\n\n450 g\n\n2 voor 3,49\nPrijs: € 2,99\n2\n99\n€ 6,64 per kilo\n6,64/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123541_1788261318334_08713788123541_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-skyr-stijl-vanille-450g-478256CUP",
+   "sectie": "HiPRO Protein Reep Caramel 45 g",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Kwark Bosvruchten 200g\n\n200 g\n\n2 voor 3,49\nPrijs: € 1,99\n1\n99\n€ 9,95 per kilo\n9,95/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123633_1788337813579_08713788123633_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-kwark-bosvruchten-200g-578690ZK",
+   "sectie": "HiPRO Protein Skyr Stijl Vanille 450g",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Drink Mango 300ml\n\n300 g\n\n2 voor 3,49\nPrijs: € 2,49\n2\n49\n€ 8,30 per liter\n8,30/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123664_1788337813153_08713788123664_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-drink-mango-300ml-494984FLS",
+   "sectie": "HiPRO Protein Kwark Bosvruchten 200g",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Drink Vanille Cookies 300ml\n\n300 g\n\n2 voor 3,49\nPrijs: € 2,49\n2\n49\n€ 8,30 per liter\n8,30/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123404_1788337813012_08713788123404_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-drink-vanille-cookies-300ml-433887FLS",
+   "sectie": "HiPRO Protein Drink Mango 300ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "HiPRO Protein Kwark Banaan 200 g\n\n200 Gram\n\n2 voor 3,49\nPrijs: € 1,99\n1\n99\n€ 9,95 per kilo\n9,95/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8713788123619_1788337813352_08713788123619_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/hipro-protein-kwark-banaan-200-g-578578ZK",
+   "sectie": "HiPRO Protein Drink Vanille Cookies 300ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
    }
   }
  ]
