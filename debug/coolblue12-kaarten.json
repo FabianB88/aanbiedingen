@@ -1,25 +1,9 @@
 {
  "url": "https://www.coolblue.nl/black-friday-top-deals?pagina=12",
- "aantal": 4,
+ "aantal": 3,
  "kaarten": [
   {
-   "tekst": "€ 100,- cashback",
-   "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
-   "alt": "Black Friday",
-   "href": "https://www.coolblue.nl/product/983703/sony-bravia-6-55-oled-2026.html",
-   "sectie": "Black Friday 2026 topdeals",
-   "attrs": {}
-  },
-  {
-   "tekst": "Wisberg WBWD16A3DWNB HygienicSteam - 10/6 kg\nBeoordeling is 0 van de 10.\n0 reviews\nKleur wit|1950 W vermogen|Kabellengte 1,93 m\nProductinformatieblad\nopent in nieuw tabblad\nAdviesprijs1.149,-\n\n579,-\n\nOp voorraad\n\nVergelijken",
-   "img": "https://image.coolblue.nl/transparent/max/640xauto/products/2047270963",
-   "alt": "Wisberg WBWD16A3DWNB HygienicSteam - 10/6 kg",
-   "href": "https://www.coolblue.nl/product/976663/wisberg-wbwd16a3dwnb-hygienicsteam-10-6-kg.html",
-   "sectie": "Black Friday 2026 topdeals",
-   "attrs": {}
-  },
-  {
-   "tekst": "Motorola Moto G77 256GB Zwart 5G + Moto Buds 2\nBeoordeling is 9,7 van de 10, gebaseerd op 5 reviews.\n5 reviews\nKleur zwart|Motorola Moto G77|6,78 inch\nProductinformatieblad\nopent in nieuw tabblad\nGeen oplader meegeleverd\nAdviesprijs399,99\n\n279,-\n\nOp voorraad\n\nNog sneller op te halen in\n\n1 Coolblue-winkel\nVergelijken",
+   "tekst": "Motorola Moto G77 256GB Zwart 5G + Moto Buds 2\nBeoordeling is 9,7 van de 10, gebaseerd op 5 reviews.\n5 reviews\nKleur zwart|6,78 inch|Maximale accu/batterijduur 60 uur\nProductinformatieblad\nopent in nieuw tabblad\nGeen oplader meegeleverd\nAdviesprijs399,99\n\n259,-\n\nOp voorraad\n\nNog sneller op te halen in\n\n1 Coolblue-winkel\nVergelijken",
    "img": "https://image.coolblue.nl/transparent/max/640xauto/products/566015938",
    "alt": "Motorola Moto G77 256GB Zwart 5G + Moto Buds 2",
    "href": "https://www.coolblue.nl/product/988448/motorola-moto-g77-256gb-zwart-5g-moto-buds-2.html",
@@ -28,9 +12,17 @@
   },
   {
    "tekst": "€ 75,- cashback",
-   "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
-   "alt": "Black Friday",
+   "img": "https://image.coolblue.nl/transparent/max/640xauto/products/1362917656",
+   "alt": "Siemens EQ500 iAroma TP5X3B07",
    "href": "https://www.coolblue.nl/product/980321/siemens-eq500-iaroma-tp5x3b07.html",
+   "sectie": "Black Friday 2026 topdeals",
+   "attrs": {}
+  },
+  {
+   "tekst": "€ 100,- cashback",
+   "img": "https://image.coolblue.nl/transparent/max/640xauto/products/1367278237",
+   "alt": "Siemens WR47B2D5NL activeAirflow",
+   "href": "https://www.coolblue.nl/product/970318/siemens-wr47b2d5nl-activeairflow.html",
    "sectie": "Black Friday 2026 topdeals",
    "attrs": {}
   }

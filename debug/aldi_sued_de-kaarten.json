@@ -1,9 +1,129 @@
 {
  "url": "https://www.aldi-sued.de/de/angebote.html",
- "aantal": 43,
+ "aantal": 55,
  "kaarten": [
   {
-   "tekst": "Verfügbar ab 30.11.2026\nAktion\n\nUP2FASHION EXCLUSIVE\n\nLammfellhausschuhe, Damen, Cognac, 37\n\n9,99 €¹",
+   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nHähnchen Ofenschale 450 g, Hollandaise-Brokkoli\n\n450 g\n\n(8,87 €/1 kg)\n\nSpare 20 %\n3,99 €²4,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e8b3ac6f-eb99-40cd-bdee-39d2e202e2cd/Hhnchen%20Ofenschale%20450%20g%20HollandaiseBrokkoli",
+   "alt": "Hähnchen Ofenschale 450 g, Hollandaise-Brokkoli",
+   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-ofenschale-450-g-hollandaise-brokkoli-000000000614848002",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nHähnchen Ofenschale 450 g, Paprika-Rahm\n\n450 g\n\n(8,87 €/1 kg)\n\nSpare 20 %\n3,99 €²4,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/65bfe3c5-7292-42c1-bc38-11123cc5b1c0/Hhnchen%20Ofenschale%20450%20g%20PaprikaRahm",
+   "alt": "Hähnchen Ofenschale 450 g, Paprika-Rahm",
+   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-ofenschale-450-g-paprika-rahm-000000000614848004",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nDatteltomaten 500 g\n\n500 g\n\n(3,78 €/1 kg)\n\n1,89 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2d58f56b-886f-4eec-aa36-c17f6c0d296a/Datteltomaten%20500%20g",
+   "alt": "Datteltomaten 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-datteltomaten-500-g-000000000000230372",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nSalatherzen Mini Romana 2er-Packung\n\nSpare 15 %\n0,75 €²0,89 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/670eb164-d8d4-4e9c-9d9a-264fb73671b6/Salatherzen%20Mini%20Romana%202erPackung",
+   "alt": "Salatherzen Mini Romana 2er-Packung",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-salatherzen-mini-romana-2er-packung-000000000000231111",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nSpitzpaprika rot 500 g\n\n500 g\n\n(3,98 €/1 kg)\n\n1,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/3d28ad3f-f156-4f92-a877-18a65cb15910/Spitzpaprika%20rot%20500%20g",
+   "alt": "Spitzpaprika rot 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-spitzpaprika-rot-500-g-000000000000231308",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nClementinen 1 kg\n\n1 kg\n\n(1,29 €/1 kg)\n\n1,29 €²1,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/d0a821e8-7afe-49b1-9ec9-784c5ca82f3c/Clementinen%201%20kg",
+   "alt": "Clementinen 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-clementinen-1-kg-000000000000266553",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nMaronen 500 g\n\n500 g\n\n(4,98 €/1 kg)\n\n2,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/676a788e-bec0-4d64-be3c-abbc3481013c/Maronen%20500%20g",
+   "alt": "Maronen 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-maronen-500-g-000000000000287025",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "BIO NATURLAND\n\nBio Naturland Orangen 1 kg\n\n1 kg\n\n(1,99 €/1 kg)\n\n1,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/fe113bb2-0f56-41c7-be39-a2f837feec69/Bio%20Naturland%20Orangen%201%20kg",
+   "alt": "Bio Naturland Orangen 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/bio-naturland-bio-naturland-orangen-1-kg-000000000000482262",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Granatapfel, Stück\n\n0,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/5e02047d-7477-44a6-b14d-621d8dce6db4/Granatapfel%20Stck",
+   "alt": "Granatapfel, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-granatapfel-stueck-000000000000227872",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "BIO\n\nBio Birnen 600 g\n\n600 g\n\n(3,65 €/1 kg)\n\n2,19 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e46ec78d-8071-4a40-a075-d73f986fbf4b/Bio%20Birnen%20600%20g",
+   "alt": "Bio Birnen 600 g",
+   "href": "https://www.aldi-sued.de/produkt/bio-bio-birnen-600-g-000000000000228384",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "BIO\n\nBio Fairtrade Bananen, lose\n\n1,89 €/1 kg",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6e59d96f-cee5-4fc8-9d87-1925aa6f8dbd/Bio%20Fairtrade%20Bananen%20lose",
+   "alt": "Bio Fairtrade Bananen, lose",
+   "href": "https://www.aldi-sued.de/produkt/bio-bio-fairtrade-bananen-lose-000000000000229396",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Zespri Kiwi Sungold, Stück\n\n0,59 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/84e96980-5c62-4777-bbf7-fd904e90d02a/Zespri%20Kiwi%20Sungold%20Stck",
+   "alt": "Zespri Kiwi Sungold, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-zespri-kiwi-sungold-stueck-000000000000230597",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Verfügbar seit 30.11.2026\nAktion\n\nUP2FASHION EXCLUSIVE\n\nLammfellhausschuhe, Damen, Cognac, 37\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/8e72e869-d517-4261-9661-4f47cb5b37b4/Lammfellhausschuhe%20Damen%20Cognac%2037",
    "alt": "Lammfellhausschuhe, Damen, Cognac, 37",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-exclusive-lammfellhausschuhe-damen-cognac-37-000000000747313001",
@@ -13,7 +133,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 30.11.2026\n\nUP2FASHION WOMEN\n\nDamen Flanellpyjama, Rot kariert, S 36/38\n\n12,99 €¹",
+   "tekst": "Verfügbar seit 30.11.2026\n\nUP2FASHION WOMEN\n\nDamen Flanellpyjama, Rot kariert, S 36/38\n\n12,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/17d35936-ed26-4798-b397-0fca6f7a933f/Damen%20Flanellpyjama%20Rot%20kariert%20S%203638",
    "alt": "Damen Flanellpyjama, Rot kariert, S 36/38",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-women-damen-flanellpyjama-rot-kariert-s-36-38-000000000746305004",
@@ -23,7 +143,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 30.11.2026\nAktion\n\nTOYLINO\n\nMagnetische Bausteinblöcke, Märchen\n\n12,99 €¹",
+   "tekst": "Verfügbar seit 30.11.2026\nAktion\n\nTOYLINO\n\nMagnetische Bausteinblöcke, Märchen\n\n12,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/41fb65ce-96ca-48f1-af91-27eaf8ecb25c/Magnetische%20Bausteinblcke%20Mrchen",
    "alt": "Magnetische Bausteinblöcke, Märchen",
    "href": "https://www.aldi-sued.de/produkt/toylino-magnetische-bausteinbloecke-maerchen-000000000758028001",
@@ -33,7 +153,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 30.11.2026\n\nMOOSE TOYS\n\nPinguin\n\n16,99 €¹",
+   "tekst": "Verfügbar seit 30.11.2026\n\nMOOSE TOYS\n\nPinguin\n\n16,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/bf84b518-2f9b-4780-a5b3-05ef69dd9462/Pinguin",
    "alt": "Pinguin",
    "href": "https://www.aldi-sued.de/produkt/moose-toys-pinguin-000000000755010001",
@@ -43,7 +163,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 30.11.2026\n\nTaschenlampenbuch, Wald\n\n3,99 €¹",
+   "tekst": "Verfügbar seit 30.11.2026\n\nTaschenlampenbuch, Wald\n\n3,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/3dd36507-335b-404f-9197-7604b3475874/Taschenlampenbuch%20Wald",
    "alt": "Taschenlampenbuch, Wald",
    "href": "https://www.aldi-sued.de/produkt/no-brand-taschenlampenbuch-wald-000000000758761001",
@@ -53,7 +173,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 30.11.2026\n\nMini Cam\n\n12,99 €¹",
+   "tekst": "Verfügbar seit 30.11.2026\n\nMini Cam\n\n12,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b681c892-f158-4b76-a8f7-3fe16dd1d84e/Mini%20Cam",
    "alt": "Mini Cam",
    "href": "https://www.aldi-sued.de/produkt/no-brand-mini-cam-000000000758555001",
@@ -63,7 +183,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 30.11.2026\n\nAMBIANO\n\nHandwärmer mit Powerbank, Pink\n\n9,99 €¹",
+   "tekst": "Verfügbar seit 30.11.2026\n\nAMBIANO\n\nHandwärmer mit Powerbank, Pink\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/04edf99b-6738-44e4-aff5-e25630f47833/Handwrmer%20mit%20Powerbank%20Pink",
    "alt": "Handwärmer mit Powerbank, Pink",
    "href": "https://www.aldi-sued.de/produkt/ambiano-handwaermer-mit-powerbank-pink-000000000757246001",
@@ -73,7 +193,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 30.11.2026\nAktion\n\nSpieleklassiker, One Piece\n\n12,99 €¹",
+   "tekst": "Verfügbar seit 30.11.2026\nAktion\n\nSpieleklassiker, One Piece\n\n12,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2e4305f1-b849-46ec-bfa1-102f506b78bd/Spieleklassiker%20One%20Piece",
    "alt": "Spieleklassiker, One Piece",
    "href": "https://www.aldi-sued.de/produkt/no-brand-spieleklassiker-one-piece-000000000752936001",
@@ -83,7 +203,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 30.11.2026\n\nUP2FASHION WOMEN\n\nDamen Rollkragenpullover, Weiß/Schwarz, S 36/38\n\n9,99 €¹",
+   "tekst": "Verfügbar seit 30.11.2026\n\nUP2FASHION WOMEN\n\nDamen Rollkragenpullover, Weiß/Schwarz, S 36/38\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/27c6e86a-1087-4425-82dc-7bffe257c794/Damen%20Rollkragenpullover%20WeiSchwarz%20S%203638",
    "alt": "Damen Rollkragenpullover, Weiß/Schwarz, S 36/38",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-women-damen-rollkragenpullover-weiss-schwarz-s-36-38-000000000749736001",

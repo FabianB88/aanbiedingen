@@ -1,12 +1,12 @@
 {
  "url": "https://www.coolblue.nl/black-friday-top-deals?pagina=3",
- "aantal": 3,
+ "aantal": 4,
  "kaarten": [
   {
-   "tekst": "€ 50,- cashback",
-   "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
-   "alt": "Black Friday",
-   "href": "https://www.coolblue.nl/product/926193/aeg-lwr7586cub-dualsense-universaldose-8-5-kg.html",
+   "tekst": "Wisberg WBWD85A2DWNB HygienicSteam - 8/5 kg\nBeoordeling is 8,9 van de 10, gebaseerd op 4 reviews.\n4 reviews\nKleur wit|1950 W vermogen|Kabellengte 1,93 m\nProductinformatieblad\nopent in nieuw tabblad\nAdviesprijs1.049,-\n\n449,-\n\nUitverkocht\n\nVergelijken",
+   "img": "https://image.coolblue.nl/transparent/max/640xauto/products/575331062",
+   "alt": "Wisberg WBWD85A2DWNB HygienicSteam - 8/5 kg",
+   "href": "https://www.coolblue.nl/product/976664/wisberg-wbwd85a2dwnb-hygienicsteam-8-5-kg.html",
    "sectie": "Black Friday 2026 topdeals",
    "attrs": {}
   },
@@ -14,7 +14,7 @@
    "tekst": "€ 75,- cashback",
    "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
    "alt": "Black Friday",
-   "href": "https://www.coolblue.nl/product/967772/aeg-tr86cbc87-absolutecare.html",
+   "href": "https://www.coolblue.nl/product/935853/bosch-wqg245d5nl-selfcleaning-condenser.html",
    "sectie": "Black Friday 2026 topdeals",
    "attrs": {}
   },
@@ -22,7 +22,15 @@
    "tekst": "€ 50,- cashback",
    "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
    "alt": "Black Friday",
-   "href": "https://www.coolblue.nl/product/977296/aeg-ap91ab21dg-animal-9000.html",
+   "href": "https://www.coolblue.nl/product/975721/aeg-lwr76144-prosteam-11-7-kg.html",
+   "sectie": "Black Friday 2026 topdeals",
+   "attrs": {}
+  },
+  {
+   "tekst": "€ 50,- cashback",
+   "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
+   "alt": "Black Friday",
+   "href": "https://www.coolblue.nl/product/926193/aeg-lwr7586cub-dualsense-universaldose-8-5-kg.html",
    "sectie": "Black Friday 2026 topdeals",
    "attrs": {}
   }

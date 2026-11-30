@@ -1,28 +1,12 @@
 {
  "url": "https://www.coolblue.nl/black-friday-top-deals?pagina=11",
- "aantal": 3,
+ "aantal": 1,
  "kaarten": [
   {
    "tekst": "€ 100,- cashback",
    "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
    "alt": "Black Friday",
-   "href": "https://www.coolblue.nl/product/969137/epson-ef-62b.html",
-   "sectie": "Black Friday 2026 topdeals",
-   "attrs": {}
-  },
-  {
-   "tekst": "€ 100,- cashback",
-   "img": "https://image.coolblue.nl/transparent/max/178xauto/content/589343",
-   "alt": "Black Friday",
-   "href": "https://www.coolblue.nl/product/980322/siemens-eq600-iaroma-tp6x3b08.html",
-   "sectie": "Black Friday 2026 topdeals",
-   "attrs": {}
-  },
-  {
-   "tekst": "€ 100,- cashback",
-   "img": "https://image.coolblue.nl/transparent/max/640xauto/products/690922091",
-   "alt": "Siemens WR47B2D5NL activeAirflow",
-   "href": "https://www.coolblue.nl/product/970318/siemens-wr47b2d5nl-activeairflow.html",
+   "href": "https://www.coolblue.nl/product/983703/sony-bravia-6-55-oled-2026.html",
    "sectie": "Black Friday 2026 topdeals",
    "attrs": {}
   }
