@@ -20,7 +20,7 @@
   }
  },
  {
-  "tekst": "DAYLICIOUS\n\nKrieltjes\n0.99\n500 g\nkg = 1.98\nKrieltjes",
+  "tekst": "Aanbieding van 04.12\n\nDAYLICIOUS\n\nKrieltjes\n0.99\n500 g\nkg = 1.98\nKrieltjes",
   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1221366_main_cms_3_nl_nl_krieltjes_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
   "alt": "",
   "href": "https://www.aldi.nl/product/krieltjes-1221366.html",
@@ -160,10 +160,10 @@
   }
  },
  {
-  "tekst": "POTATO KING\n\nBistro mini-krieltjes gekruid\n1.08\n500 g\nkg = 2.16\nBistro mini-krieltjes gekruid",
-  "img": "https://s7g10.scene7.com/is/image/aldinord/product_1208740_main_cms_1_nl_nl_bistro_mini_krieltjes_gekruid_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
+  "tekst": "30.11 - 06.12\n\nDAYLICIOUS\n\nMini-krieltjes bistro gekruid\n-21%\n0.85\n1.08\n500 g\nkg = 1.70\nMini-krieltjes bistro gekruid",
+  "img": "https://s7g10.scene7.com/is/image/aldinord/product_1208740_main_cms_2_nl_nl_mini_krieltjes_bistro_gekruid_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
   "alt": "",
-  "href": "https://www.aldi.nl/product/bistro-mini-krieltjes-gekruid-1208740.html",
+  "href": "https://www.aldi.nl/product/mini-krieltjes-bistro-gekruid-1208740.html",
   "sectie": "Aardappelschijfjes",
   "attrs": {
    "data-testid": "product-tile-grid-product-tile-17"
@@ -174,7 +174,7 @@
   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1208246_main_cms_4_nl_nl_zoete_aardappelen_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
   "alt": "",
   "href": "https://www.aldi.nl/product/zoete-aardappelen-1208246.html",
-  "sectie": "Bistro mini-krieltjes gekruid",
+  "sectie": "Mini-krieltjes bistro gekruid",
   "attrs": {
    "data-testid": "product-tile-grid-product-tile-18"
   }
