@@ -1,6 +1,6 @@
 {
  "url": "https://www.aldi.nl/aanbiedingen.html",
- "aantal": 209,
+ "aantal": 228,
  "kaarten": [
   {
    "tekst": "Handsinaasappels\n-34%\n1.89\n2.89\n2 kg\nkg = 0.95\nHandsinaasappels",
@@ -833,13 +833,303 @@
    }
   },
   {
+   "tekst": "Chocolade euromunten of -biljetten\n-50%\n0.67\n1.35\n130 g\nkg = 5.15\nChocolade euromunten of -biljetten",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1241008_main_cms_1_nl_nl_chocolade_euromunten_of_biljetten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocolade-euromunten-of-biljetten-1241008.html",
+   "sectie": "Sla nog snel in voor pakjesavond",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-1"
+   }
+  },
+  {
+   "tekst": "Strooisnoep\n-50%\n1.49\n2.99\n300 g\nStrooisnoep",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1240965_main_cms_3_nl_nl_strooisnoep_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/strooisnoep-1240965.html",
+   "sectie": "Chocolade euromunten of -biljetten",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-2"
+   }
+  },
+  {
+   "tekst": "Chocoladelolly\n-50%\n0.74\n1.49\n10x15 g\nChocoladelolly",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1240898_main_cms_2_nl_nl_chocoladelolly_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladelolly-1240898.html",
+   "sectie": "Strooisnoep",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-3"
+   }
+  },
+  {
+   "tekst": "Crunchy kruidnootjespasta\n-50%\n1.34\n2.69\n350 g\nCrunchy kruidnootjespasta",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1235685_main_cms_1_nl_nl_crunchy_kruidnootjespasta_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/crunchy-kruidnootjespasta-1235685.html",
+   "sectie": "Chocoladelolly",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-4"
+   }
+  },
+  {
+   "tekst": "Sinterklaas-crèmekoekjes\n-50%\n0.99\n1.99\n20 stuks, 175 g\nSinterklaas-crèmekoekjes",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1232941_main_cms_5_nl_nl_sinterklaas_cremekoekjes_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/sinterklaas-cremekoekjes-1232941.html",
+   "sectie": "Crunchy kruidnootjespasta",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-5"
+   }
+  },
+  {
+   "tekst": "Chocoladesticks\n-50%\n1.34\n2.69\n3x32 g\nChocoladesticks",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1232890_main_cms_8_nl_nl_chocoladesticks_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladesticks-1232890.html",
+   "sectie": "Sinterklaas-crèmekoekjes",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-6"
+   }
+  },
+  {
+   "tekst": "Choco-sintfiguren\n-50%\n1.17\n2.35\n120 g\nChoco-sintfiguren",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1232834_main_cms_5_nl_nl_choco_sintfiguren_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/choco-sintfiguren-1232834.html",
+   "sectie": "Chocoladesticks",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-7"
+   }
+  },
+  {
+   "tekst": "Mini-roomboter-speculaaskoeken\n-50%\n0.74\n1.49\n9 stuks, 270 g\nMini-roomboter-speculaaskoeken",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1232797_main_cms_1_nl_nl_mini_roomboter_speculaaskoeken_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/mini-roomboter-speculaaskoeken-1232797.html",
+   "sectie": "Choco-sintfiguren",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-8"
+   }
+  },
+  {
+   "tekst": "Roomboter amandelstaaf\n-50%\n1.24\n2.49\n250 g\nkg = 4.96\nRoomboter amandelstaaf",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1229368_main_cms_5_nl_nl_roomboter_amandelstaaf_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/roomboter-amandelstaaf-1229368.html",
+   "sectie": "Mini-roomboter-speculaaskoeken",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-9"
+   }
+  },
+  {
+   "tekst": "HEERLIJCK BANKET\n\nSpeculaasmolens\n-50%\n0.79\n1.59\n16 stuks\nkg = 2.26\nSpeculaasmolens",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1227638_main_cms_2_nl_nl_speculaasmolens_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/speculaasmolens-1227638.html",
+   "sectie": "Roomboter amandelstaaf",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-10"
+   }
+  },
+  {
+   "tekst": "Gevulde speculaas\n-50%\n0.59\n1.19\n240 g\nkg = 2.46\nGevulde speculaas",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1227177_main_cms_2_nl_nl_gevulde_speculaas_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/gevulde-speculaas-1227177.html",
+   "sectie": "Speculaasmolens",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-11"
+   }
+  },
+  {
+   "tekst": "Chocoladeletter melk\n-50%\n0.84\n1.69\n135 g\nkg = 6.22\nChocoladeletter melk",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1225432_main_cms_7_nl_nl_chocoladeletter_melk_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladeletter-melk-1225432.html",
+   "sectie": "Gevulde speculaas",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-12"
+   }
+  },
+  {
+   "tekst": "Chocoladeletter\n-50%\n0.84\n1.69\n135 g\nkg = 6.22\nChocoladeletter",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1225420_main_cms_11_nl_nl_chocoladeletter_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladeletter-1225420.html",
+   "sectie": "Chocoladeletter melk",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-13"
+   }
+  },
+  {
+   "tekst": "Gevulde speculaas 2-pack\n-50%\n1.49\n2.99\n2x250 g\nkg = 2.98\nGevulde speculaas 2-pack",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1217932_main_cms_2_nl_nl_gevulde_speculaas_2_pack_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/gevulde-speculaas-2-pack-1217932.html",
+   "sectie": "Chocoladeletter",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-14"
+   }
+  },
+  {
+   "tekst": "Zachte pepernoten\n-50%\n0.59\n1.19\n250 g\nkg = 2.36\nZachte pepernoten",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1216601_main_cms_1_nl_nl_zachte_pepernoten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/zachte-pepernoten-1216601.html",
+   "sectie": "Gevulde speculaas 2-pack",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-15"
+   }
+  },
+  {
+   "tekst": "Bakkerskruidnoten\n-50%\n0.84\n1.69\n350 g\nkg = 2.40\nBakkerskruidnoten",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1216562_main_cms_7_nl_nl_bakkerskruidnoten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/bakkerskruidnoten-1216562.html",
+   "sectie": "Zachte pepernoten",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-16"
+   }
+  },
+  {
+   "tekst": "KIEKEBOE\n\nChocoladekruidnootjes\n-50%\n1.09\n2.19\n300 g\nkg = 3.63\nChocoladekruidnootjes",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1216455_main_cms_2_nl_nl_chocoladekruidnootjes_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladekruidnootjes-1216455.html",
+   "sectie": "Bakkerskruidnoten",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-17"
+   }
+  },
+  {
+   "tekst": "Chocoladeletter\n-50%\n0.49\n0.99\n65 g\nkg = 7.54\nChocoladeletter",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1216413_main_cms_11_nl_nl_chocoladeletter_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladeletter-1216413.html",
+   "sectie": "Chocoladekruidnootjes",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-18"
+   }
+  },
+  {
+   "tekst": "Kruidnoten uitdeelzakjes\n-50%\n0.94\n1.89\n8x50 g\nkg = 2.35\nKruidnoten uitdeelzakjes",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1213721_main_cms_4_nl_nl_kruidnoten_uitdeelzakjes_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/kruidnoten-uitdeelzakjes-1213721.html",
+   "sectie": "Chocoladeletter",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-19"
+   }
+  },
+  {
+   "tekst": "Chocoladekruidnoten\n-50%\n1.09\n2.19\n250 g\nkg = 4.36\nChocoladekruidnoten",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1205705_main_cms_18_nl_nl_chocoladekruidnoten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladekruidnoten-1205705.html",
+   "sectie": "Kruidnoten uitdeelzakjes",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-20"
+   }
+  },
+  {
+   "tekst": "Kruidnoten\n-50%\n0.47\n0.95\n350 g\nkg = 1.34\nKruidnoten",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1205610_main_cms_1_nl_nl_kruidnoten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/kruidnoten-1205610.html",
+   "sectie": "Chocoladekruidnoten",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-21"
+   }
+  },
+  {
+   "tekst": "Sintschuimpjes\n-50%\n0.94\n1.89\n300 g\nkg = 3.13\nSintschuimpjes",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1205455_main_cms_5_nl_nl_sintschuimpjes_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/sintschuimpjes-1205455.html",
+   "sectie": "Kruidnoten",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-22"
+   }
+  },
+  {
+   "tekst": "Taai-taai\n-50%\n0.89\n1.79\n500 g\nkg = 1.78\nTaai-taai",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1204557_main_cms_10_nl_nl_taai_taai_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/taai-taai-1204557.html",
+   "sectie": "Sintschuimpjes",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-23"
+   }
+  },
+  {
+   "tekst": "Chocoladekruidnoten\n-50%\n1.09\n2.19\n250 g\nkg = 4.36\nChocoladekruidnoten",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1202532_main_cms_15_nl_nl_chocoladekruidnoten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladekruidnoten-1202532.html",
+   "sectie": "Taai-taai",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-24"
+   }
+  },
+  {
+   "tekst": "SEASONS BEST\n\nMarsepeinbrood\n-50%\n0.99\n1.99\n175 g\nkg = 5.66\nMarsepeinbrood",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1202248_main_cms_3_nl_nl_marsepeinbrood_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/marsepeinbrood-1202248.html",
+   "sectie": "Chocoladekruidnoten",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-25"
+   }
+  },
+  {
+   "tekst": "Kikkers & muizen\n-50%\n0.84\n1.69\nCa. 13 stuks\nKikkers & muizen",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1202086_main_cms_1_nl_nl_kikkers_en_muizen_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/kikkers-en-muizen-1202086.html",
+   "sectie": "Marsepeinbrood",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-26"
+   }
+  },
+  {
+   "tekst": "Chocoladeletter\n-50%\n0.49\n0.99\n75 g\nkg = 6.53\nChocoladeletter",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1201989_main_cms_17_nl_nl_chocoladeletter_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/chocoladeletter-1201989.html",
+   "sectie": "Kikkers & muizen",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-27"
+   }
+  },
+  {
+   "tekst": "Krokante chocomix\n-50%\n0.99\n1.99\n300 g\nkg = 3.30\nKrokante chocomix",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1201744_main_cms_1_nl_nl_krokante_chocomix_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/krokante-chocomix-1201744.html",
+   "sectie": "Chocoladeletter",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-28"
+   }
+  },
+  {
+   "tekst": "Kruidnoten\n-50%\n1.14\n2.29\n1 kg\nkg = 1.14\nKruidnoten",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1203003_main_cms_4_nl_nl_kruidnoten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/kruidnoten-1203003.html",
+   "sectie": "Krokante chocomix",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-29"
+   }
+  },
+  {
    "tekst": "GOURMET\n\nGourmetschotel\nOP=OP\n3.79\n400 g\nGourmetschotel",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91245099_week49?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/gourmetschotel-91245099.html",
-   "sectie": "Sinterklaas",
+   "sectie": "Kruidnoten",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1-highlight"
+    "data-testid": "product-tile-grid-product-tile-30"
    }
   },
   {
@@ -849,7 +1139,7 @@
    "href": "https://www.aldi.nl/product/mini-krieltjes-bistro-gekruid-1208740.html",
    "sectie": "Gourmetschotel",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
+    "data-testid": "product-tile-grid-product-tile-31"
    }
   },
   {
@@ -859,7 +1149,7 @@
    "href": "https://www.aldi.nl/product/serranoham-1229900.html",
    "sectie": "Mini-krieltjes bistro gekruid",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
+    "data-testid": "product-tile-grid-product-tile-32"
    }
   },
   {
@@ -869,7 +1159,7 @@
    "href": "https://www.aldi.nl/product/jamon-serrano-flinterdun-1233844.html",
    "sectie": "Serranoham",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
+    "data-testid": "product-tile-grid-product-tile-33"
    }
   },
   {
@@ -879,7 +1169,7 @@
    "href": "https://www.aldi.nl/product/tapas-91200188.html",
    "sectie": "Jamón serrano flinterdun",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
+    "data-testid": "product-tile-grid-product-tile-34"
    }
   },
   {
@@ -889,117 +1179,7 @@
    "href": "https://www.aldi.nl/product/kruidenboter-1218976.html",
    "sectie": "Tapas",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
-   }
-  },
-  {
-   "tekst": "GOURMET\n\nTiramisu\nOP=OP\n1.49\n2x100 g\nTiramisu",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1241656_main_cms_3_nl_nl_tiramisu_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/tiramisu-1241656.html",
-   "sectie": "Kruidenboter",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
-   }
-  },
-  {
-   "tekst": "Crunchy kruidnootjespasta\n-20%\n2.15\n2.69\n350 g\nCrunchy kruidnootjespasta",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1235685_main_cms_1_nl_nl_crunchy_kruidnootjespasta_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/crunchy-kruidnootjespasta-1235685.html",
-   "sectie": "Tiramisu",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-8"
-   }
-  },
-  {
-   "tekst": "Gevulde speculaas\nOP=OP\n1.19\n240 g\nkg = 4.96\nGevulde speculaas",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1227177_main_cms_2_nl_nl_gevulde_speculaas_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/gevulde-speculaas-1227177.html",
-   "sectie": "Crunchy kruidnootjespasta",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-9"
-   }
-  },
-  {
-   "tekst": "Mini-roomboter-speculaaskoeken\nOP=OP\n1.49\n9 stuks, 270 g\nMini-roomboter-speculaaskoeken",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1232797_main_cms_1_nl_nl_mini_roomboter_speculaaskoeken_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/mini-roomboter-speculaaskoeken-1232797.html",
-   "sectie": "Gevulde speculaas",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-10"
-   }
-  },
-  {
-   "tekst": "Gevulde speculaas 2-pack\nOP=OP\n2.99\n2x250 g\nkg = 5.98\nGevulde speculaas 2-pack",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1217932_main_cms_2_nl_nl_gevulde_speculaas_2_pack_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/gevulde-speculaas-2-pack-1217932.html",
-   "sectie": "Mini-roomboter-speculaaskoeken",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-11"
-   }
-  },
-  {
-   "tekst": "SEASONS BEST\n\nMarsepeinbrood\nOP=OP\n1.99\n175 g\nkg = 11.37\nMarsepeinbrood",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1202248_main_cms_3_nl_nl_marsepeinbrood_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/marsepeinbrood-1202248.html",
-   "sectie": "Gevulde speculaas 2-pack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-12"
-   }
-  },
-  {
-   "tekst": "Bakkerskruidnoten\nOP=OP\n1.79\n350 g\nkg = 5.11\nBakkerskruidnoten",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1216562_main_cms_7_nl_nl_bakkerskruidnoten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/bakkerskruidnoten-1216562.html",
-   "sectie": "Marsepeinbrood",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-13"
-   }
-  },
-  {
-   "tekst": "Kruidnoten\nOP=OP\n0.95\n350 g\nkg = 2.71\nKruidnoten",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1205610_main_cms_1_nl_nl_kruidnoten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/kruidnoten-1205610.html",
-   "sectie": "Bakkerskruidnoten",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-14"
-   }
-  },
-  {
-   "tekst": "Taai-taai\nOP=OP\n1.79\n500 g\nkg = 3.58\nTaai-taai",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1204557_main_cms_10_nl_nl_taai_taai_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/taai-taai-1204557.html",
-   "sectie": "Kruidnoten",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-15"
-   }
-  },
-  {
-   "tekst": "Kikkers & muizen\nOP=OP\n1.79\nCa. 13 stuks\nKikkers & muizen",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1202086_main_cms_1_nl_nl_kikkers_en_muizen_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/kikkers-en-muizen-1202086.html",
-   "sectie": "Taai-taai",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-16"
-   }
-  },
-  {
-   "tekst": "Strooisnoep\nOP=OP\n2.99\n300 g\nStrooisnoep",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1240965_main_cms_3_nl_nl_strooisnoep_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/strooisnoep-1240965.html",
-   "sectie": "Kikkers & muizen",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-17"
+    "data-testid": "product-tile-grid-product-tile-35"
    }
   },
   {
@@ -1007,9 +1187,19 @@
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1229092_main_cms_4_nl_nl_ciabatta_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/ciabatta-1229092.html",
-   "sectie": "Strooisnoep",
+   "sectie": "Kruidenboter",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-18"
+    "data-testid": "product-tile-grid-product-tile-36"
+   }
+  },
+  {
+   "tekst": "GOURMET\n\nTiramisu\nOP=OP\n1.49\n2x100 g\nTiramisu",
+   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1241656_main_cms_3_nl_nl_tiramisu_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/tiramisu-1241656.html",
+   "sectie": "Ciabatta",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-37"
    }
   },
   {

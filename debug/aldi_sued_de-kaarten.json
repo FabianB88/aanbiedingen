@@ -3,20 +3,10 @@
  "aantal": 55,
  "kaarten": [
   {
-   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nHähnchen Ofenschale 450 g, Hollandaise-Brokkoli\n\n450 g\n\n(8,87 €/1 kg)\n\nSpare 20 %\n3,99 €²4,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e8b3ac6f-eb99-40cd-bdee-39d2e202e2cd/Hhnchen%20Ofenschale%20450%20g%20HollandaiseBrokkoli",
-   "alt": "Hähnchen Ofenschale 450 g, Hollandaise-Brokkoli",
-   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-ofenschale-450-g-hollandaise-brokkoli-000000000614848002",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nHähnchen Ofenschale 450 g, Paprika-Rahm\n\n450 g\n\n(8,87 €/1 kg)\n\nSpare 20 %\n3,99 €²4,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/65bfe3c5-7292-42c1-bc38-11123cc5b1c0/Hhnchen%20Ofenschale%20450%20g%20PaprikaRahm",
-   "alt": "Hähnchen Ofenschale 450 g, Paprika-Rahm",
-   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-ofenschale-450-g-paprika-rahm-000000000614848004",
+   "tekst": "Äpfel ALDIamo, lose\n\n1,99 €²/1 kg2,29 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/816ee7c5-81e8-4ef8-bb3b-0194fb882324/pfel%20ALDIamo%20lose",
+   "alt": "Äpfel ALDIamo, lose",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-aepfel-aldiamo-lose-000000000000520895",
    "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
    "attrs": {
     "data-track-type": "internal"
@@ -64,7 +54,7 @@
   },
   {
    "tekst": "NATUR LIEBLINGE\n\nMaronen 500 g\n\n500 g\n\n(4,98 €/1 kg)\n\n2,49 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/676a788e-bec0-4d64-be3c-abbc3481013c/Maronen%20500%20g",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/20be20a2-a361-4347-8a0f-4360671cd711/Maronen%20500%20g",
    "alt": "Maronen 500 g",
    "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-maronen-500-g-000000000000287025",
    "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
@@ -107,6 +97,16 @@
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6e59d96f-cee5-4fc8-9d87-1925aa6f8dbd/Bio%20Fairtrade%20Bananen%20lose",
    "alt": "Bio Fairtrade Bananen, lose",
    "href": "https://www.aldi-sued.de/produkt/bio-bio-fairtrade-bananen-lose-000000000000229396",
+   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Zucchini, lose\n\n1,59 €/1 kg",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/fc37eed3-9b50-4926-b1a9-f47d72bf7b4e/Zucchini%20lose",
+   "alt": "Zucchini, lose",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-zucchini-lose-000000000000229425",
    "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
    "attrs": {
     "data-track-type": "internal"
@@ -433,10 +433,40 @@
    }
   },
   {
+   "tekst": "Vegan\n\nRIO D' ORO\n\nTraubendirektsaft 1 l\n\n1 l\n\n(1,39 €/1 l)\n\n1,39 €²1,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/82a7fadc-3d3a-40a0-ab23-b599c7828758/Traubendirektsaft%201%20l",
+   "alt": "Traubendirektsaft 1 l",
+   "href": "https://www.aldi-sued.de/produkt/rio-d-oro-traubendirektsaft-1-l-000000000000202703",
+   "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kühlung\nVegan\n\nRIO D' ORO\n\nOrangendirektsaft 1 l\n\n2,49 €²2,59 €\n+ 0,25 € Pfand EINWEG",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/d44fd82b-da92-431e-8f6c-1ee26becf016/Orangendirektsaft%201%20l",
+   "alt": "Orangendirektsaft 1 l",
+   "href": "https://www.aldi-sued.de/produkt/rio-d-oro-orangendirektsaft-1-l-000000000000280132",
+   "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
    "tekst": "BARISSIMO\n\nCaffè Crema 1 kg, Ganze Bohne\n\n1 kg\n\n(9,99 €/1 kg)\n\n9,99 €²10,99 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/05125bcd-e11a-4d96-88f5-ebc67e36ae37/Caff%20Crema%201%20kg%20Ganze%20Bohne",
    "alt": "Caffè Crema 1 kg, Ganze Bohne",
    "href": "https://www.aldi-sued.de/produkt/barissimo-caffe-crema-1-kg-ganze-bohne-000000000000443598",
+   "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kühlung\n\nMILSANI\n\nDeutsche Markenbutter 250 g\n\n250 g\n\n(3,96 €/1 kg)\n\n0,99 €²1,15 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0c2893c8-a6ef-4437-9a94-673a20ee9db9/Deutsche%20Markenbutter%20250%20g",
+   "alt": "Deutsche Markenbutter 250 g",
+   "href": "https://www.aldi-sued.de/produkt/milsani-deutsche-markenbutter-250-g-000000000000202682",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
@@ -517,36 +547,6 @@
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/52d075b8-e3c9-4dda-b688-5fba2643fce0/BioFairtrade%20Kaffee%202%20x%20250%20g",
    "alt": "Bio-Fairtrade Kaffee 2 x 250 g",
    "href": "https://www.aldi-sued.de/produkt/barissimo-bio-fairtrade-kaffee-2-x-250-g-000000000000451102",
-   "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "BARISSIMO\n\nEspresso Bio-Fairtrade 1 kg\n\n1 kg\n\n(12,95 €/1 kg)\n\n12,95 €²13,95 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c0cc95af-ef8e-429c-a868-db53185fe0b5/Espresso%20BioFairtrade%201%20kg",
-   "alt": "Espresso Bio-Fairtrade 1 kg",
-   "href": "https://www.aldi-sued.de/produkt/barissimo-espresso-bio-fairtrade-1-kg-000000000000478208",
-   "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "BARISSIMO\n\nEspresso Classico 1 kg\n\n1 kg\n\n(8,99 €/1 kg)\n\n8,99 €²9,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/5b78730e-5fca-43ba-939a-49678c655953/Espresso%20Classico%201%20kg",
-   "alt": "Espresso Classico 1 kg",
-   "href": "https://www.aldi-sued.de/produkt/barissimo-espresso-classico-1-kg-000000000000478255",
-   "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "BARISSIMO\n\nCaffè Crema Dolce 1 kg\n\n1 kg\n\n(9,99 €/1 kg)\n\n9,99 €²10,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/11091968-d172-4c70-b935-2f05afaac1d7/Caff%20Crema%20Dolce%201%20kg",
-   "alt": "Caffè Crema Dolce 1 kg",
-   "href": "https://www.aldi-sued.de/produkt/barissimo-caffe-crema-dolce-1-kg-000000000000486856",
    "sectie": "DAUERHAFT GÜNSTIGE PRODUKTE.",
    "attrs": {
     "data-track-type": "internal"
