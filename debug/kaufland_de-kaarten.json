@@ -1,6 +1,6 @@
 {
  "url": "https://filiale.kaufland.de/angebote/uebersicht.html",
- "aantal": 756,
+ "aantal": 755,
  "kaarten": [
   {
    "tekst": "EHRMANN\nAlmighurt\nje 150-g-Becher\n(1 kg = 1.94)",
@@ -52,7 +52,7 @@
   },
   {
    "tekst": "Brasil. Mango, lose\nje Stück\n-44%\n0.99\n1.79",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/FR_OuG_Mango_1_2026?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/FR_OuG_Mango_1_2026-2?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Brasil. Mango, lose",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Topartikel",
@@ -86,14 +86,6 @@
    "tekst": "Dtsch. Möhren\nje 1-kg-Schale\n-41%\n0.99\n1.69",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00398354a?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Dtsch. Möhren",
-   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
-   "sectie": "Topartikel",
-   "attrs": {}
-  },
-  {
-   "tekst": "Mit Kaufland Card XTRA **\n-50%\n4.99\n9.99",
-   "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
-   "alt": "XTRA",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Topartikel",
    "attrs": {}
@@ -158,6 +150,14 @@
    "tekst": "Dtsch. Speisekartoffeln\nje 2,5-kg-Sack\n(1 kg = 0.76)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/2050004676709_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Dtsch. Speisekartoffeln",
+   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
+   "sectie": "Topartikel",
+   "attrs": {}
+  },
+  {
+   "tekst": "FERRERO\nKüsschen\nje 20 St. = 172 - 178-g-Packg.\n(1 kg = 15.68 - 16.23)\n-30%\n2.79\n3.99",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/02726891?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "alt": "FERRERO Küsschen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Topartikel",
    "attrs": {}
@@ -619,7 +619,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Coupons\nGültig am 01.12.\nJetzt anmelden\nE-Mail-Adresse oder Handynummer\nEinloggen\nSocial-Media-Login?\n \nJetzt anmelden\nNoch keine Kaufland Card XTRA?\n \nJetzt registrieren\nGratis\nLorem ipsum dolor\nLorem ipsum\nAktivieren\n-80\n-20%\nLorem ipsum extra\nLorem ipsum\nAktivieren\n-100\nMehr anzeigen",
+   "tekst": "Coupons\nGültig am 02.12.\nJetzt anmelden\nE-Mail-Adresse oder Handynummer\nEinloggen\nSocial-Media-Login?\n \nJetzt anmelden\nNoch keine Kaufland Card XTRA?\n \nJetzt registrieren\nGratis\nLorem ipsum dolor\nLorem ipsum\nAktivieren\n-80\n-20%\nLorem ipsum extra\nLorem ipsum\nAktivieren\n-100\nMehr anzeigen",
    "img": "https://filiale.kaufland.de/content/dam/kaufland/website/consumer/de_DE/graphic/svg/kaufland-card-xtra/kaufland-card-xtra-content-design-flyout.svg",
    "alt": "",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt",
@@ -636,7 +636,7 @@
   },
   {
    "tekst": "Brasil. Mango, lose\nje Stück\n-44%\n0.99\n1.79",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/FR_OuG_Mango_1_2026?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/FR_OuG_Mango_1_2026-2?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Brasil. Mango, lose",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Obst, Gemüse, Pflanzen",
@@ -966,14 +966,6 @@
    "tekst": "K-PURLAND\nHähnchen-Geschnetzeltes\nje 400-g-Packg.\n(1 kg = 9.48)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/01144876?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Hähnchen-Geschnetzeltes",
-   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
-   "sectie": "Fleisch, Geflügel, Wurst",
-   "attrs": {}
-  },
-  {
-   "tekst": "K-PURLAND\nHähnchen-Minutenschnitzel\nje 400-g-Packg.\n(1 kg = 9.98)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/01371688?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "alt": "K-PURLAND Hähnchen-Minutenschnitzel",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Fleisch, Geflügel, Wurst",
    "attrs": {}
@@ -1356,7 +1348,7 @@
   },
   {
    "tekst": "PRÉSIDENT\nFranz. Weichkäse\nje 200-g-Packg.\n(1 kg = 12.45)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/00508606?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/3228023980070_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "PRÉSIDENT Franz. Weichkäse",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1364,7 +1356,7 @@
   },
   {
    "tekst": "K-CLASSIC\nMini-Mozzarella 45 % Fett i. Tr.\nje 245-g-Packg.\nAbtropfgewicht 125 g (1 kg = 7.92)\n-23%\n0.99\n1.29",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/01263444_P_766668?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4337185853722_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-CLASSIC Mini-Mozzarella 45 % Fett i. Tr.",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Molkereiprodukte, Fette",
@@ -2132,7 +2124,7 @@
   },
   {
    "tekst": "K-GOLD EDITION\nEdel-Bitterschokolade\nje 100-g-Tafel\n(1 kg = 13.90)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8410740919074_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/8410740919074_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-GOLD EDITION Edel-Bitterschokolade",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -3198,6 +3190,14 @@
    "tekst": "APTAMIL\nKindermilch\nje 800-g-Dose\n(1 kg = 16.19)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/4056631004050_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "APTAMIL Kindermilch",
+   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
+   "sectie": "Drogerie, Tiernahrung",
+   "attrs": {}
+  },
+  {
+   "tekst": "PAMPERS\nWindeln oder Pants Maxi-Economy-Pack\nje 76 - 132-St.-Packg.\n(pro Stück = 0.16 - 0.27)\n-30%\n19.99\n28.79",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/8006530160568_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "alt": "PAMPERS Windeln oder Pants Maxi-Economy-Pack",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=787_Frische_Vielfalt#",
    "sectie": "Drogerie, Tiernahrung",
    "attrs": {}
