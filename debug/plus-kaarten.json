@@ -1,6 +1,6 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 204,
+ "aantal": 201,
  "kaarten": [
   {
    "tekst": "1+2 gratis\nAlle Ariel\nBijv. Complete Vloeibaar color, 3 flessen à 20 wasbeurten van 43.47 voor 14.49.\n t/m 8 dec\n14.\n49\n43.47",
@@ -534,7 +534,7 @@
   },
   {
    "tekst": "4 voor 3.00\nPLUS Kies & Mix Toetjes Italiaanse stijl\n t/m 19 jan\n3.\n00\n5.96 - 6.20",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_193_M/4ade1e464c53f1e7664f4594e558c7fc/4457_193.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_193_M/d1dcd9b3d2dbe86dd2223545fcfad4ab/4457_193.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-193",
    "sectie": "Alle Zuivelhoeve",
@@ -664,7 +664,7 @@
   },
   {
    "tekst": "2 voor 7.50\nPLUS Kies & Mix Mini gebakjes\n t/m 19 jan\n7.\n50\n7.98 - 9.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_190_M/d26c30788ee175d08f5481d65f430bc1/4457_190.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_190_M/519cc8ef9e0d0e2268b8821a0a3eb82d/4457_190.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-190",
    "sectie": "PLUS Korenlanders Kies & Mix Koek, cake en chocolade",
@@ -973,21 +973,11 @@
    }
   },
   {
-   "tekst": "Colò Primitivo Puglia IGP velvet\nPer 750 ml\n8.\n99\n11.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/183903_M/ebed1b433b680344905262c26ffbb4e4/183903.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Colò Primitivo Puglia IGP velvet",
-   "href": "https://www.plus.nl/product/colo-primitivo-puglia-igp-velvet-fles-750-ml-183903",
-   "sectie": "Wijn, aperitieven",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "Villa Mondi Amarone\n16.\n99\n22.59",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4458_140_M/fe3affad8a6db01f26193da0ad072856/4458_140.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4458-140",
-   "sectie": "Colò Primitivo Puglia IGP velvet",
+   "sectie": "Colò Primitivo Puglia IGP",
    "attrs": {
     "data-container": ""
    }
@@ -1093,21 +1083,11 @@
    }
   },
   {
-   "tekst": "Les Etoiles de Doisy Sauternes\nPer 375 ml\n13.\n49\n17.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/183897_M/8f1a813027f44e1fe1a2bb8971a3a929/183897.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Les Etoiles de Doisy Sauternes",
-   "href": "https://www.plus.nl/product/les-etoiles-de-doisy-sauternes-fles-375-ml-183897",
-   "sectie": "Creamstone Buttery Chardonnay",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "Piana del Bosso Pinot Grigio\n5.\n99\n7.98",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4458_144_M/f05922d3a9333fa261b7b6b7ff07a594/4458_144.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4458-144",
-   "sectie": "Les Etoiles de Doisy Sauternes",
+   "sectie": "Les Etoiles de Doisy-Daëne Sauternes",
    "attrs": {
     "data-container": ""
    }
@@ -1263,21 +1243,11 @@
    }
   },
   {
-   "tekst": "Chateau de l'Horte Blanquette de Limoux brut\nPer 750 ml\n8.\n99\n11.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/183906_M/10d6e76c036d2e3200bcbc8630321f98/183906.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Chateau de l'Horte Blanquette de Limoux brut",
-   "href": "https://www.plus.nl/product/chateau-de-l-horte-blanquette-de-limoux-brut-fles-750-ml-183906",
-   "sectie": "Safari en Sourz Red Berry",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "Poliakov Vodka, Cafe Marakesh en Pisang Ambon\n12.\n49\n15.49 - 16.49",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4521_1_M/00e78e3df5a10a9b503a5316351d2eb1/4521_1.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4521-1",
-   "sectie": "Chateau de l'Horte Blanquette de Limoux brut",
+   "sectie": "Chateau de l'Horte Blanquette de Limoux Brut",
    "attrs": {
     "data-container": ""
    }
@@ -1295,7 +1265,7 @@
   {
    "tekst": "Callia Sparkling 0.0%\nPer 750 ml\n4.\n99\n6.65",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/478603_M/a7314e212e910645e6d85f74b358480b/478603.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
+   "alt": "Callia Sparkling 0.0%",
    "href": "https://www.plus.nl/product/callia-sparkling-0-0-fles-750-ml-478603",
    "sectie": "Corvezzo Biologische Prosecco en Prosecco Rosé",
    "attrs": {
@@ -1303,10 +1273,10 @@
    }
   },
   {
-   "tekst": "Heritage de Chasse Haut Medoc\nPer 750 ml\n9.\n99\n13.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/183900_M/dc60d1a2978b61aca126bc695be1017e/183900.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Heritage de Chasse Haut Medoc",
-   "href": "https://www.plus.nl/product/heritage-de-chasse-haut-medoc-fles-750-ml-183900",
+   "tekst": "Heritage de Chasse-Spleen Haut Medoc\n9.\n99\n13.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4458_135_M/c3d205d7b9ced87a1c2808d0187e7d84/4458_135.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4458-135",
    "sectie": "Callia Sparkling 0.0%",
    "attrs": {
     "data-container": ""
@@ -1317,7 +1287,7 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4521_4_M/5168f1fb33d0f0e300b62908a38248af/4521_4.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4521-4",
-   "sectie": "Heritage de Chasse Haut Medoc",
+   "sectie": "Heritage de Chasse-Spleen Haut Medoc",
    "attrs": {
     "data-container": ""
    }
