@@ -67582,7 +67582,7 @@
     {
      "id": "sp_include_intolerance_geen_eieren",
      "label": "eieren",
-     "count": 13254,
+     "count": 13255,
      "display": true
     },
     {
@@ -67600,7 +67600,7 @@
     {
      "id": "sp_include_intolerance_geen_lupine",
      "label": "lupine",
-     "count": 15430,
+     "count": 15431,
      "display": true
     },
     {
@@ -67612,7 +67612,7 @@
     {
      "id": "sp_include_intolerance_geen_mosterd",
      "label": "mosterd",
-     "count": 14095,
+     "count": 14096,
      "display": true
     },
     {
@@ -67630,19 +67630,19 @@
     {
      "id": "sp_include_intolerance_geen_schelpdieren",
      "label": "schelpdieren",
-     "count": 15549,
+     "count": 15550,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_selderij",
      "label": "selderij",
-     "count": 14688,
+     "count": 14689,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_sesam",
      "label": "sesam",
-     "count": 14589,
+     "count": 14590,
      "display": true
     },
     {
@@ -67654,13 +67654,13 @@
     {
      "id": "sp_include_intolerance_geen_sulfiet",
      "label": "sulfiet",
-     "count": 14868,
+     "count": 14869,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_vis",
      "label": "vis",
-     "count": 15004,
+     "count": 15005,
      "display": true
     }
    ],
@@ -67687,7 +67687,7 @@
     {
      "id": "sp_include_dieet_laag_zout",
      "label": "Laag zout",
-     "count": 6976,
+     "count": 6977,
      "display": true
     },
     {
@@ -67699,7 +67699,7 @@
     {
      "id": "sp_include_dieet_vegetarisch",
      "label": "Vegetarisch",
-     "count": 10133,
+     "count": 10134,
      "display": true
     }
    ],
@@ -67738,7 +67738,7 @@
     {
      "id": "e",
      "label": "Score E",
-     "count": 3422,
+     "count": 3423,
      "display": true
     },
     {
@@ -67834,7 +67834,7 @@
     {
      "id": "sp_include_dieet_vegetarisch",
      "label": "Vegetarisch",
-     "count": 10133,
+     "count": 10134,
      "display": true
     }
    ],
