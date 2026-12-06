@@ -1,433 +1,333 @@
 {
  "url": "https://www.aldi-sued.de/de/angebote.html",
- "aantal": 55,
+ "aantal": 45,
  "kaarten": [
   {
-   "tekst": "Kühlung\n\nBIO\n\nBio Rinder-Hackfleisch 400 g fettreduziert\n\n400 g\n\n(12,48 €/1 kg)\n\nSpare 23 %\n4,99 €²6,49 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/ae6ea13c-1bf7-491c-abdb-337f82351c66/Bio%20RinderHackfleisch%20400%20g%20fettreduziert",
-   "alt": "Bio Rinder-Hackfleisch 400 g fettreduziert",
-   "href": "https://www.aldi-sued.de/produkt/bio-bio-rinder-hackfleisch-400-g-fettreduziert-000000000000774471",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\n\nSYLVIE MEIS\n\nDamen Loungewear-Set, Creme, S 36/38\n\n24,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/60868da2-b66b-4fd2-af23-d11f94534b14/Damen%20LoungewearSet%20Creme%20S%203638",
+   "alt": "Damen Loungewear-Set, Creme, S 36/38",
+   "href": "https://www.aldi-sued.de/produkt/sylvie-meis-damen-loungewear-set-creme-s-36-38-000000000752416001",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nBIO\n\nBio Schweine-Wintersteak mariniert 600 g, Paprika\n\n600 g\n\n(8,82 €/1 kg)\n\nSpare 15 %\n5,29 €²6,29 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/446406c3-fbf1-4c28-b97c-40b10fad1795/Bio%20SchweineWintersteak%20mariniert%20600%20g%20Paprika",
-   "alt": "Bio Schweine-Wintersteak mariniert 600 g, Paprika",
-   "href": "https://www.aldi-sued.de/produkt/bio-bio-schweine-wintersteak-mariniert-600-g-paprika-000000000766546001",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\n\nAMBIANO\n\nHeizdecke, Beige\n\n39,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a5404b39-3a33-487c-a620-2510338aac14/Heizdecke%20Beige",
+   "alt": "Heizdecke, Beige",
+   "href": "https://www.aldi-sued.de/produkt/ambiano-heizdecke-beige-000000000749420001",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nBIO\n\nBio Schweine-Wintersteak mariniert 600 g, Kräuter\n\n600 g\n\n(8,82 €/1 kg)\n\nSpare 15 %\n5,29 €²6,29 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/69dd3246-bdb6-4dde-a8db-be4d78d762a5/Bio%20SchweineWintersteak%20mariniert%20600%20g%20Kruter",
-   "alt": "Bio Schweine-Wintersteak mariniert 600 g, Kräuter",
-   "href": "https://www.aldi-sued.de/produkt/bio-bio-schweine-wintersteak-mariniert-600-g-kraeuter-000000000766546002",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\nAktion\n\nSYLVIE MEIS\n\nDamen Body, Lila, L 44/46\n\n9,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/aef34075-bab9-4c85-a2e4-3bac537991d9/Damen%20Body%20Lila%20L%204446",
+   "alt": "Damen Body, Lila, L 44/46",
+   "href": "https://www.aldi-sued.de/produkt/sylvie-meis-damen-body-lila-l-44-46-000000000752876008",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nSchnitzel vom Schwein 500 g\n\n500 g\n\n(6,66 €/1 kg)\n\nSpare 25 %\n3,33 €²4,49 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/acdb0d3d-b53d-45c6-a9d3-ca43bb16c251/Schnitzel%20vom%20Schwein%20500%20g",
-   "alt": "Schnitzel vom Schwein 500 g",
-   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-schnitzel-vom-schwein-500-g-000000000000212307",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\n\nCRANE\n\nKlimmzugstange\n\n29,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/81f8e105-90a1-40cf-aad5-bc65c335677e/Klimmzugstange",
+   "alt": "Klimmzugstange",
+   "href": "https://www.aldi-sued.de/produkt/crane-klimmzugstange-000000000000733263",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nSchweine Minutensteaks 400 g\n\n400 g\n\n(6,98 €/1 kg)\n\nSpare 19 %\n2,79 €²3,45 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0c699153-04b4-4bad-85c2-c659c66994d2/Schweine%20Minutensteaks%20400%20g",
-   "alt": "Schweine Minutensteaks 400 g",
-   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-schweine-minutensteaks-400-g-000000000000341866",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\n\nSOLAS\n\nPremium LED Gesichtsmaske\n\n49,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/ca0f1054-a225-462b-9621-76faed9f7890/Premium%20LED%20Gesichtsmaske",
+   "alt": "Premium LED Gesichtsmaske",
+   "href": "https://www.aldi-sued.de/produkt/solas-premium-led-gesichtsmaske-000000000752102001",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nHähnchen-Unterkeule XXL 1 kg\n\n1 kg\n\n(4,39 €/1 kg)\n\n4,39 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/32ab2753-5a43-4fe6-9fc7-e77a11632249/HhnchenUnterkeule%20XXL%201%20kg",
-   "alt": "Hähnchen-Unterkeule XXL 1 kg",
-   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-unterkeule-xxl-1-kg-000000000000566414",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\nAktion\n\nGOURMET\n\nRoastbeef am Stück ca. 1 kg\n\ncirca 1 kg/Stück\n\n(19,99 €/1 kg)\n\n19,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/3883af84-ea1a-43c3-b8bc-a36fa08b0df6/Roastbeef%20am%20Stck%20ca.%201%20kg",
+   "alt": "Roastbeef am Stück ca. 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/gourmet-roastbeef-am-stueck-ca-1-kg-000000000000735880",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nPuten-Minifilet 400 g\n\n400 g\n\n(11,48 €/1 kg)\n\nSpare 17 %\n4,59 €²5,59 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c2e739d0-93ef-45a6-87b2-a45ae9714e74/PutenMinifilet%20400%20g",
-   "alt": "Puten-Minifilet 400 g",
-   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-puten-minifilet-400-g-000000000000717847",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\n\nGARDENLINE\n\nNordmanntanne 175 - 200 cm\n\n23,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/32eaa4d8-5c32-40f4-9884-3d0a3c02cc6c/Nordmanntanne%20175%20%20200%20cm",
+   "alt": "Nordmanntanne 175 - 200 cm",
+   "href": "https://www.aldi-sued.de/produkt/gardenline-nordmanntanne-175-200-cm-000000000000762708",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nHähnchen Ofenschale 450 g, Hollandaise-Brokkoli\n\n450 g\n\n(8,87 €/1 kg)\n\nSpare 20 %\n3,99 €²4,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e8b3ac6f-eb99-40cd-bdee-39d2e202e2cd/Hhnchen%20Ofenschale%20450%20g%20HollandaiseBrokkoli",
-   "alt": "Hähnchen Ofenschale 450 g, Hollandaise-Brokkoli",
-   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-ofenschale-450-g-hollandaise-brokkoli-000000000614848002",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\nAktion\n\nCRANE\n\nKugelhantel, 10 kg\n\n7,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1d7deeb8-cd30-4cf0-9269-4c95a5054efe/Kugelhantel%2010%20kg",
+   "alt": "Kugelhantel, 10 kg",
+   "href": "https://www.aldi-sued.de/produkt/crane-kugelhantel-10-kg-000000000736714001",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nHähnchen Ofenschale 450 g, Paprika-Rahm\n\n450 g\n\n(8,87 €/1 kg)\n\nSpare 20 %\n3,99 €²4,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/65bfe3c5-7292-42c1-bc38-11123cc5b1c0/Hhnchen%20Ofenschale%20450%20g%20PaprikaRahm",
-   "alt": "Hähnchen Ofenschale 450 g, Paprika-Rahm",
-   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-ofenschale-450-g-paprika-rahm-000000000614848004",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\n\nLICENSED\n\nKleinkinder Tüllkleid, Eiskönigin, 98/104\n\n7,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/15ca7b4f-2f1e-460a-9db7-2212da73f053/Kleinkinder%20Tllkleid%20Eisknigin%2098104",
+   "alt": "Kleinkinder Tüllkleid, Eiskönigin, 98/104",
+   "href": "https://www.aldi-sued.de/produkt/licensed-kleinkinder-tuellkleid-eiskoenigin-98-104-000000000748551001",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Roter Glühwein 1 l\n\nSpare 35 %\n1,29 €²1,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/9f6a8a93-3931-48ce-8d31-1b2524f96035/Roter%20Glhwein%201%20l",
-   "alt": "Roter Glühwein 1 l",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-roter-gluehwein-1-l-000000000000182624",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\nAktion\n\nAMBIANO\n\nHaartrockner mit Display, Schwarz\n\n19,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/ae211ceb-8f4b-42ac-ae7d-0ae6953fac3d/Haartrockner%20mit%20Display%20Schwarz",
+   "alt": "Haartrockner mit Display, Schwarz",
+   "href": "https://www.aldi-sued.de/produkt/ambiano-haartrockner-mit-display-schwarz-000000000755056001",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "MEINE BACKWELT\n\nVanillestange\n\nSpare 34 %\n0,45 €²0,69 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/9c5184eb-a050-4cae-862f-73110a56fc9f/Vanillestange",
-   "alt": "Vanillestange",
-   "href": "https://www.aldi-sued.de/produkt/meine-backwelt-vanillestange-000000000000187170",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\nAktion\n\nLICENSED\n\nKleinkinder-Thermostiefel, Frozen, 24\n\n9,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/082c9812-efce-4e37-ad5a-e7b4ff7c168d/KleinkinderThermostiefel%20Frozen%2024",
+   "alt": "Kleinkinder-Thermostiefel, Frozen, 24",
+   "href": "https://www.aldi-sued.de/produkt/licensed-kleinkinder-thermostiefel-frozen-24-000000000756426001",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Tiefkühlung\n\nGOURMET FINEST CUISINE\n\nZanderfilets 450 g\n\n450 g\n\n(10,64 €/1 kg)\n\nSpare 31 %\n4,79 €²6,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/076f6671-a4d7-442a-be1c-5d68fa60de7f/Zanderfilets%20450%20g",
-   "alt": "Zanderfilets 450 g",
-   "href": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-zanderfilets-450-g-000000000000191296",
-   "sectie": "WOCHENANGEBOTE MO., 30.11. – SA., 5.12.",
+   "tekst": "Verfügbar ab 07.12.2026\n\nNOVITESSE\n\nFrottier Handtuchserie, Handtuch, 50 x 100 cm, Taupe\n\n6,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a82a050d-8dc9-40b2-8a12-9e44c4c75c60/Frottier%20Handtuchserie%20Handtuch%2050%20x%20100%20cm%20Taupe",
+   "alt": "Frottier Handtuchserie, Handtuch, 50 x 100 cm, Taupe",
+   "href": "https://www.aldi-sued.de/produkt/novitesse-frottier-handtuchserie-handtuch-50-x-100-cm-taupe-000000000753395001",
+   "sectie": "ANGEBOTE AB MONTAG 7.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\nAktion\n\nUP2FASHION EXCLUSIVE\n\nLammfellhausschuhe, Damen, Cognac, 37\n\n9,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/8e72e869-d517-4261-9661-4f47cb5b37b4/Lammfellhausschuhe%20Damen%20Cognac%2037",
-   "alt": "Lammfellhausschuhe, Damen, Cognac, 37",
-   "href": "https://www.aldi-sued.de/produkt/up2fashion-exclusive-lammfellhausschuhe-damen-cognac-37-000000000747313001",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\nAktion\n\nSODASTREAM\n\nWassersprudler Crystal\n\n59,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/4eb2fa14-d919-4c8f-8e3c-b46433c6e0fe/Wassersprudler%20Crystal",
+   "alt": "Wassersprudler Crystal",
+   "href": "https://www.aldi-sued.de/produkt/sodastream-wassersprudler-crystal-000000000000607067",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\n\nUP2FASHION WOMEN\n\nDamen Flanellpyjama, Rot kariert, S 36/38\n\n12,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/17d35936-ed26-4798-b397-0fca6f7a933f/Damen%20Flanellpyjama%20Rot%20kariert%20S%203638",
-   "alt": "Damen Flanellpyjama, Rot kariert, S 36/38",
-   "href": "https://www.aldi-sued.de/produkt/up2fashion-women-damen-flanellpyjama-rot-kariert-s-36-38-000000000746305004",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nBAUHN\n\nPremium Over-Ear-Kopfhörer, Schwarz\n\n19,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/d6fd6aee-0c5f-4060-9669-6ff1764bb648/Premium%20OverEarKopfhrer%20Schwarz",
+   "alt": "Premium Over-Ear-Kopfhörer, Schwarz",
+   "href": "https://www.aldi-sued.de/produkt/bauhn-premium-over-ear-kopfhoerer-schwarz-000000000753263001",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\nAktion\n\nTOYLINO\n\nMagnetische Bausteinblöcke, Märchen\n\n12,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/41fb65ce-96ca-48f1-af91-27eaf8ecb25c/Magnetische%20Bausteinblcke%20Mrchen",
-   "alt": "Magnetische Bausteinblöcke, Märchen",
-   "href": "https://www.aldi-sued.de/produkt/toylino-magnetische-bausteinbloecke-maerchen-000000000758028001",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nSEVERIN\n\nStaubsauger mit Beutel\n\n89,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c2b00e8f-b62d-4b8e-91ff-54cbb2e632a4/Staubsauger%20mit%20Beutel",
+   "alt": "Staubsauger mit Beutel",
+   "href": "https://www.aldi-sued.de/produkt/severin-staubsauger-mit-beutel-000000000000756944",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\n\nMOOSE TOYS\n\nPinguin\n\n16,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/bf84b518-2f9b-4780-a5b3-05ef69dd9462/Pinguin",
-   "alt": "Pinguin",
-   "href": "https://www.aldi-sued.de/produkt/moose-toys-pinguin-000000000755010001",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nUP2FASHION MEN\n\nMerino-Pullover, Herren, Schwarz, M\n\n17,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/daf1651a-53b7-4d58-9c0e-e1821dc8273f/MerinoPullover%20Herren%20Schwarz%20M",
+   "alt": "Merino-Pullover, Herren, Schwarz, M",
+   "href": "https://www.aldi-sued.de/produkt/up2fashion-men-merino-pullover-herren-schwarz-m-000000000739808001",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\n\nTaschenlampenbuch, Wald\n\n3,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/3dd36507-335b-404f-9197-7604b3475874/Taschenlampenbuch%20Wald",
-   "alt": "Taschenlampenbuch, Wald",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-taschenlampenbuch-wald-000000000758761001",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nPOKÉMON\n\nPokemon Plüsch Rucksack, Pikachu\n\n14,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/82faa461-279e-4bc2-94b4-169b7e82906d/Pokemon%20Plsch%20Rucksack%20Pikachu",
+   "alt": "Pokemon Plüsch Rucksack, Pikachu",
+   "href": "https://www.aldi-sued.de/produkt/pokemon-pokemon-pluesch-rucksack-pikachu-000000000747618001",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\n\nMini Cam\n\n12,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b681c892-f158-4b76-a8f7-3fe16dd1d84e/Mini%20Cam",
-   "alt": "Mini Cam",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-mini-cam-000000000758555001",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nBAUHN\n\nKaraoke-Lautsprecher-Set, Schwarz\n\n11,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e5aa54f5-684d-485b-b9c5-7ff5cdc84bb6/KaraokeLautsprecherSet%20Schwarz",
+   "alt": "Karaoke-Lautsprecher-Set, Schwarz",
+   "href": "https://www.aldi-sued.de/produkt/bauhn-karaoke-lautsprecher-set-schwarz-000000000751990001",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\n\nAMBIANO\n\nHandwärmer mit Powerbank, Pink\n\n9,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/04edf99b-6738-44e4-aff5-e25630f47833/Handwrmer%20mit%20Powerbank%20Pink",
-   "alt": "Handwärmer mit Powerbank, Pink",
-   "href": "https://www.aldi-sued.de/produkt/ambiano-handwaermer-mit-powerbank-pink-000000000757246001",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nUP2FASHION WOMEN\n\nWinter-Accessoires 3er-Set, Damen, Weiß\n\n9,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/460aa1b6-08b3-4b24-a86e-21e83075f5d5/WinterAccessoires%203erSet%20Damen%20Wei",
+   "alt": "Winter-Accessoires 3er-Set, Damen, Weiß",
+   "href": "https://www.aldi-sued.de/produkt/up2fashion-women-winter-accessoires-3er-set-damen-weiss-000000000755937002",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\nAktion\n\nSpieleklassiker, One Piece\n\n12,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2e4305f1-b849-46ec-bfa1-102f506b78bd/Spieleklassiker%20One%20Piece",
-   "alt": "Spieleklassiker, One Piece",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-spieleklassiker-one-piece-000000000752936001",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nUP2FASHION BASICS\n\nPantoffeln, Herren, Braun, 41\n\n7,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c12377e2-6969-4764-833b-78cd50fbe3c3/Pantoffeln%20Herren%20Braun%2041",
+   "alt": "Pantoffeln, Herren, Braun, 41",
+   "href": "https://www.aldi-sued.de/produkt/up2fashion-basics-pantoffeln-herren-braun-41-000000000761641011",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 30.11.2026\n\nUP2FASHION WOMEN\n\nDamen Rollkragenpullover, Weiß/Schwarz, S 36/38\n\n9,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/27c6e86a-1087-4425-82dc-7bffe257c794/Damen%20Rollkragenpullover%20WeiSchwarz%20S%203638",
-   "alt": "Damen Rollkragenpullover, Weiß/Schwarz, S 36/38",
-   "href": "https://www.aldi-sued.de/produkt/up2fashion-women-damen-rollkragenpullover-weiss-schwarz-s-36-38-000000000749736001",
-   "sectie": "ANGEBOTE AB MONTAG 30.11.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nMitnehm-/Knautsch-Soundbücher, Mit Tieren\n\n4,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/756fd309-df12-438c-9617-c0e0aa924969/MitnehmKnautschSoundbcher%20Mit%20Tieren",
+   "alt": "Mitnehm-/Knautsch-Soundbücher, Mit Tieren",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-mitnehm-knautsch-soundbuecher-mit-tieren-000000000766679001",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nWECO\n\nWunderkerzen Midi 30\n\n1,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/64500e5a-9ce2-4d38-bc25-564984e7b13a/Wunderkerzen%20Midi%2030",
-   "alt": "Wunderkerzen Midi 30",
-   "href": "https://www.aldi-sued.de/produkt/weco-wunderkerzen-midi-30-000000000000569694",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 10.12.2026\n\nMATTEL\n\nWeihnachts-Spielzeug, MTruck 1:64\n\n4,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/ad96015a-2760-4611-ab8e-38ef7211ca15/WeihnachtsSpielzeug%20MTruck%20164",
+   "alt": "Weihnachts-Spielzeug, MTruck 1:64",
+   "href": "https://www.aldi-sued.de/produkt/mattel-weihnachts-spielzeug-mtruck-1-64-000000000790874001",
+   "sectie": "ANGEBOTE AB DONNERSTAG 10.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nAMBIANO\n\nKombi-Zone-Heißluftfritteuse 9 L\n\n69,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2f4ba930-7a2c-4c3d-8a1a-8bd252f89023/KombiZoneHeiluftfritteuse%209%20L",
-   "alt": "Kombi-Zone-Heißluftfritteuse 9 L",
-   "href": "https://www.aldi-sued.de/produkt/ambiano-kombi-zone-heissluftfritteuse-9-l-000000000000750469",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nDANONE\n\nFruchtzwerge 600 g\n\n600 g\n\n(4,82 €/1 kg)\n\n2,89 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/28b17f9b-99f3-4385-90ca-7cf0675195d8/Fruchtzwerge%20600%20g",
+   "alt": "Fruchtzwerge 600 g",
+   "href": "https://www.aldi-sued.de/produkt/danone-fruchtzwerge-600-g-000000000000202365",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nGARDENLINE\n\nPhalaenopsis Multiflora\n\n7,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1774841f-524a-407f-a7c3-3f3f251bac5c/Phalaenopsis%20Multiflora",
-   "alt": "Phalaenopsis Multiflora",
-   "href": "https://www.aldi-sued.de/produkt/gardenline-phalaenopsis-multiflora-000000000000764010",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nPRESIDENT\n\nMeersalzbutter 250 g\n\n250 g\n\n(9,96 €/1 kg)\n\n2,49 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1ab4eb5c-8dbc-4bdb-8f4d-20a9694c2059/Meersalzbutter%20250%20g",
+   "alt": "Meersalzbutter 250 g",
+   "href": "https://www.aldi-sued.de/produkt/president-meersalzbutter-250-g-000000000000202402",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nHOME CREATION\n\nWeihnachts Kokos-Türmatte, Rotes Auto\n\n2,49 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/97087939-c4ab-47a1-8527-f0198411b551/Weihnachts%20KokosTrmatte%20Rotes%20Auto",
-   "alt": "Weihnachts Kokos-Türmatte, Rotes Auto",
-   "href": "https://www.aldi-sued.de/produkt/home-creation-weihnachts-kokos-tuermatte-rotes-auto-000000000745121001",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nZUM DORFKRUG\n\nPudding 375 g, Schokolade\n\n375 g\n\n(5,31 €/1 kg)\n\n1,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/7c10b4da-86a3-4b4c-b05e-9690d2891444/Pudding%20375%20g%20Schokolade",
+   "alt": "Pudding 375 g, Schokolade",
+   "href": "https://www.aldi-sued.de/produkt/zum-dorfkrug-pudding-375-g-schokolade-000000000770146001",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nHOME CREATION\n\nWeihnachtsbaumständer\n\n17,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c8411745-d3e7-41df-b2d8-f1029bb9135a/Weihnachtsbaumstnder",
-   "alt": "Weihnachtsbaumständer",
-   "href": "https://www.aldi-sued.de/produkt/home-creation-weihnachtsbaumstaender-000000000000765138",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nGOURMET FINEST CUISINE\n\nProsciutto Crudo Grande Riserva 150 g\n\n150 g\n\n(19,93 €/1 kg)\n\n2,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b610f212-416c-46db-910d-2c332bf17672/Prosciutto%20Crudo%20Grande%20Riserva%20150%20g",
+   "alt": "Prosciutto Crudo Grande Riserva 150 g",
+   "href": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-prosciutto-crudo-grande-riserva-150-g-000000000000533051",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nGARDENLINE\n\nPoinsettia in Keramik Weiß/Rot\n\n5,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6079637e-84d4-4f6f-9437-7f632c7bdb9b/Poinsettia%20in%20Keramik%20WeiRot",
-   "alt": "Poinsettia in Keramik Weiß/Rot",
-   "href": "https://www.aldi-sued.de/produkt/gardenline-poinsettia-in-keramik-weiss-rot-000000000000764063",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nMUMM\n\nSekt 750 ml, Dry\n\n750 ml\n\n(5,32 €/1 l)\n\n3,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/488e7d9c-b516-4382-9f34-ef0a1d5af9a5/Sekt%20750%20ml%20%20Dry",
+   "alt": "Sekt 750 ml,  Dry",
+   "href": "https://www.aldi-sued.de/produkt/mumm-sekt-750-ml-dry-000000000182908001",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\nAktion\n\nAMBIANO\n\nRaclette\n\n14,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/25a9bc77-30c2-476c-82a9-9412324ba470/Raclette",
-   "alt": "Raclette",
-   "href": "https://www.aldi-sued.de/produkt/ambiano-raclette-000000000761403001",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nTEEKANNE\n\nWintertee, Sternenleuchten 50 g\n\n50 g\n\n(31,80 €/1 kg)\n\n1,59 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b2f8d029-e25d-4616-9ede-bd2095b6ce35/Wintertee%20Sternenleuchten%2050%20g",
+   "alt": "Wintertee, Sternenleuchten 50 g",
+   "href": "https://www.aldi-sued.de/produkt/teekanne-wintertee-sternenleuchten-50-g-000000000183392002",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nVARTA\n\nBatterien, AA\n\n7,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/33f86227-42d8-42e1-886a-ee9d207968ca/Batterien%20AA",
-   "alt": "Batterien, AA",
-   "href": "https://www.aldi-sued.de/produkt/varta-batterien-aa-000000000683918001",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nNORDSEE\n\nBackfisch 310 g\n\n310 g\n\n(12,23 €/1 kg)\n\n3,79 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/9fb939b0-5c96-4419-a676-72becf40596e/Backfisch%20310%20g",
+   "alt": "Backfisch 310 g",
+   "href": "https://www.aldi-sued.de/produkt/nordsee-backfisch-310-g-000000000508598001",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nTOPCRAFT\n\nArbeitsfleecejacke, Herren, Grau, M 48/50\n\n9,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c1cfdb00-7bf3-4745-a617-a3ea0e7a3872/Arbeitsfleecejacke%20Herren%20Grau%20M%204850",
-   "alt": "Arbeitsfleecejacke, Herren, Grau, M 48/50",
-   "href": "https://www.aldi-sued.de/produkt/topcraft-arbeitsfleecejacke-herren-grau-m-48-50-000000000736679004",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nJUST SPICES\n\nGewürzmischung, Kartoffel Allrounder 60 g\n\n60 g\n\n(49,83 €/1 kg)\n\n2,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0e061ab8-b90e-4498-a42a-bdfdab049bf8/Gewrzmischung%20Kartoffel%20Allrounder%2060%20g",
+   "alt": "Gewürzmischung, Kartoffel Allrounder 60 g",
+   "href": "https://www.aldi-sued.de/produkt/just-spices-gewuerzmischung-kartoffel-allrounder-60-g-000000000627070005",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 03.12.2026\n\nHOME CREATION\n\nDuftkerze im Deko-Glas, Grün\n\n4,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/8a0850a3-5c8e-44ea-b6fd-b6e4ac5fbbcc/Duftkerze%20im%20DekoGlas%20Grn",
-   "alt": "Duftkerze im Deko-Glas, Grün",
-   "href": "https://www.aldi-sued.de/produkt/home-creation-duftkerze-im-deko-glas-gruen-000000000755036001",
-   "sectie": "ANGEBOTE AB DONNERSTAG 3.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nCOCA-COLA\n\nCoca-Cola 2 l, Regular\n\n2 l\n\n(0,65 €/1 l)\n\n1,29 €¹\n+ 0,25 € Pfand EINWEG",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/30ae9279-9214-41ce-ba8b-75ca390f85ac/CocaCola%202%20l%20Regular",
+   "alt": "Coca-Cola 2 l, Regular",
+   "href": "https://www.aldi-sued.de/produkt/coca-cola-coca-cola-2-l-regular-000000000675818001",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 04.12.2026\nKühlung\nAktion\n\nKÄFER\n\nSchweinebraten vom Nacken 500 g\n\n500 g\n\n(10,98 €/1 kg)\n\n5,49 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a7cf4d9e-e3ee-4d35-b296-15949d6d8952/Schweinebraten%20vom%20Nacken%20500%20g",
-   "alt": "Schweinebraten vom Nacken 500 g",
-   "href": "https://www.aldi-sued.de/produkt/kaefer-schweinebraten-vom-nacken-500-g-000000000000542655",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nMAILLE\n\nDijon-Senf, á l' Ancienne\n\n200 ml\n\n(9,95 €/1 l)\n\n1,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e69d4d98-b7c9-43a9-bf14-8cfce511e632/DijonSenf%20%20l%20Ancienne",
+   "alt": "Dijon-Senf, á l' Ancienne",
+   "href": "https://www.aldi-sued.de/produkt/maille-dijon-senf-a-l-ancienne-000000000734556004",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Verfügbar seit 04.12.2026\nAktion\nTiefkühlung\n\nALMONDY\n\nTorte 400 g, Toblerone\n\n400 g\n\n(11,10 €/1 kg)\n\n4,44 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b15e6360-1d73-4af9-902a-f4f6f8c7b9d9/Torte%20400%20g%20Toblerone",
-   "alt": "Torte 400 g, Toblerone",
-   "href": "https://www.aldi-sued.de/produkt/almondy-torte-400-g-toblerone-000000000100197004",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nKühlung\nAktion\n\nARLA\n\nBuko 200 g, Gartenkräuter\n\n200 g\n\n(4,40 €/1 kg)\n\n0,88 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/45736d7d-695f-4837-8033-2b32872e4a30/Buko%20200%20g%20Gartenkruter",
-   "alt": "Buko 200 g, Gartenkräuter",
-   "href": "https://www.aldi-sued.de/produkt/arla-buko-200-g-gartenkraeuter-000000000205539003",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nKühlung\nAktion\n\nARLA\n\nSkyr Natur 1 kg\n\n1 kg\n\n(2,99 €/1 kg)\n\n2,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/f11dcc2c-5ac0-4d87-9228-6ac22f68f8b1/Skyr%20Natur%201%20kg",
-   "alt": "Skyr Natur 1 kg",
-   "href": "https://www.aldi-sued.de/produkt/arla-skyr-natur-1-kg-000000000000712606",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nKühlung\nAktion\n\nFOL EPI\n\nFranzösischer Schnittkäse, Kürbiskern 210 g\n\n210 g\n\n(13,29 €/1 kg)\n\n2,79 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/00ed45c1-d2d1-4cf7-bf6b-46812c809ece/Franzsischer%20Schnittkse%20Krbiskern%20210%20g",
-   "alt": "Französischer Schnittkäse, Kürbiskern 210 g",
-   "href": "https://www.aldi-sued.de/produkt/fol-epi-franzoesischer-schnittkaese-kuerbiskern-210-g-000000000654182004",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nAktion\n\nALPRO\n\nMandel- oder Kokosnuss-Drink 1 l, Kokosnussdrink ungesüßt\n\n1,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/38a5f109-3de5-4642-9d39-2605bc055dda/Mandel%20oder%20KokosnussDrink%201%20l%20Kokosnussdrink%20ungest",
-   "alt": "Mandel- oder Kokosnuss-Drink 1 l, Kokosnussdrink ungesüßt",
-   "href": "https://www.aldi-sued.de/produkt/alpro-mandel-oder-kokosnuss-drink-1-l-kokosnussdrink-ungesuesst-000000000203106002",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nKühlung\n\nROUGETTE\n\nOfenkäse 320 g, Cremig-mild\n\n320 g\n\n(12,47 €/1 kg)\n\n3,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/26861e14-5910-4c35-ba99-48c608e43a43/Ofenkse%20320%20g%20Cremigmild",
-   "alt": "Ofenkäse 320 g, Cremig-mild",
-   "href": "https://www.aldi-sued.de/produkt/rougette-ofenkaese-320-g-cremig-mild-000000000204421001",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nAktion\n\nMARETTI\n\nBrotchips 150 g, Sauerrahm\n\n150 g\n\n(9,93 €/1 kg)\n\n1,49 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/4ec8d06f-0967-4022-bd85-a9047b567aed/Brotchips%20150%20g%20Sauerrahm",
-   "alt": "Brotchips 150 g, Sauerrahm",
-   "href": "https://www.aldi-sued.de/produkt/maretti-brotchips-150-g-sauerrahm-000000000311510001",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nAktion\n\nMANNER\n\nWinterglück Spekulatius 185 g\n\n185 g\n\n(9,68 €/1 kg)\n\n1,79 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/43a7d5f8-4cd3-4504-bbd0-e796265b4d3d/Winterglck%20Spekulatius%20185%20g",
-   "alt": "Winterglück Spekulatius 185 g",
-   "href": "https://www.aldi-sued.de/produkt/manner-winterglueck-spekulatius-185-g-000000000625605003",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nAktion\n\nFEBREZE\n\nBad-Lufterfrischer Duo 16 ml, Vanille\n\n16 ml\n\n(374,38 €/1 l)\n\n5,99 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/610d4713-2a6a-4d93-9edd-25a4cbe5cc55/BadLufterfrischer%20Duo%2016%20ml%20Vanille",
-   "alt": "Bad-Lufterfrischer Duo 16 ml, Vanille",
-   "href": "https://www.aldi-sued.de/produkt/febreze-bad-lufterfrischer-duo-16-ml-vanille-000000000505830002",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nKühlung\nAktion\n\nEHRMANN\n\nGrand Dessert 190 g, Vanille\n\n190 g\n\n(2,32 €/1 kg)\n\n0,44 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/5e607e28-f72d-44bf-ad0b-34d86113e489/Grand%20Dessert%20190%20g%20Vanille",
-   "alt": "Grand Dessert 190 g, Vanille",
-   "href": "https://www.aldi-sued.de/produkt/ehrmann-grand-dessert-190-g-vanille-000000000204693003",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Verfügbar seit 04.12.2026\nTiefkühlung\nAktion\n\nBEN & JERRY´S\n\nCookie Dough 465 ml\n\n465 ml\n\n(8,15 €/1 l)\n\n3,79 €¹",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/f4cff4c8-b51a-43cb-aaaf-e2c60f0c4649/Cookie%20Dough%20465%20ml",
-   "alt": "Cookie Dough 465 ml",
-   "href": "https://www.aldi-sued.de/produkt/ben-jerry-s-cookie-dough-465-ml-000000000285980001",
-   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 4.12.",
+   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nBERGADER\n\nGipfelkäse 250 g, Mild\n\n250 g\n\n(11,96 €/1 kg)\n\n2,99 €¹",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/4adb7642-6d6a-4dd0-a210-5e2389017d26/Gipfelkse%20250%20g%20Mild",
+   "alt": "Gipfelkäse 250 g, Mild",
+   "href": "https://www.aldi-sued.de/produkt/bergader-gipfelkaese-250-g-mild-000000000742922001",
+   "sectie": "ANGEBOTE ZUM WOCHENENDE AB 11.12.",
    "attrs": {
     "data-track-type": "internal"
    }
