@@ -325,13 +325,26 @@
    }
   },
   {
+   "tekst": "2 voor 5,00\nKipreepjes of flakes\n\nma 4 mei t/m ma 28 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_kipreepjes.png",
+   "alt": "Kipreepjes of flakes",
+   "href": "https://www.jumbo.com/aanbiedingen/kipreepjes-of-flakes/3016885",
+   "sectie": "Jumbo gerookte zalm",
+   "attrs": {
+    "data-testid": "promotion-card-3",
+    "data-v-bb725044": "",
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
    "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m di 29 dec",
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png",
    "alt": "Alle gourmet of pizzarette",
    "href": "https://www.jumbo.com/aanbiedingen/alle-gourmet-of-pizzarette/3022726",
    "sectie": "Shared dining",
    "attrs": {
-    "data-testid": "promotion-card-4",
+    "data-testid": "promotion-card-5",
     "data-v-bb725044": "",
     "data-v-826ac64e": "",
     "data-v-0d7607c7": ""
@@ -354,7 +367,7 @@
    "href": "https://www.jumbo.com/aanbiedingen/kip-schnitzel-kip-krokant-schnitzel-kip-sate-schnitzel-kip-cordon-bleu-kip-burger-kip-donut-of-kip-gehaktbal/3013649",
    "sectie": "Varkens-, filet- of kiprollade",
    "attrs": {
-    "data-testid": "promotion-card-6",
+    "data-testid": "promotion-card-7",
     "data-v-bb725044": "",
     "data-v-826ac64e": "",
     "data-v-0d7607c7": ""
@@ -367,19 +380,6 @@
    "href": "https://www.jumbo.com/aanbiedingen/hamburgers/3013651",
    "sectie": "Kip schnitzel, kip krokant schnitzel, kip saté schnitzel, kip cordon bleu, kip b",
    "attrs": {
-    "data-testid": "promotion-card-7",
-    "data-v-bb725044": "",
-    "data-v-826ac64e": "",
-    "data-v-0d7607c7": ""
-   }
-  },
-  {
-   "tekst": "2 voor 5,00\nKipreepjes of flakes\n\nma 4 mei t/m di 29 dec",
-   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_kipreepjes.png",
-   "alt": "Kipreepjes of flakes",
-   "href": "https://www.jumbo.com/aanbiedingen/kipreepjes-of-flakes/3016885",
-   "sectie": "Hamburgers",
-   "attrs": {
     "data-testid": "promotion-card-8",
     "data-v-bb725044": "",
     "data-v-826ac64e": "",
@@ -391,7 +391,7 @@
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2049/Weekaanbiedingen-Week-49_118.png",
    "alt": "Varkenshaas culinair",
    "href": "",
-   "sectie": "Kipreepjes of flakes",
+   "sectie": "Hamburgers",
    "attrs": {
     "data-v-0d7607c7": ""
    }
@@ -676,7 +676,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-15"
+    "data-testid": "promotion-card-16"
    }
   },
   {
@@ -689,7 +689,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-16"
+    "data-testid": "promotion-card-17"
    }
   },
   {
