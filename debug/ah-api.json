@@ -65889,7 +65889,7 @@
     {
      "id": "AH",
      "label": "AH",
-     "count": 7798,
+     "count": 7799,
      "display": true
     },
     {
@@ -65901,7 +65901,7 @@
     {
      "id": "AH Excellent",
      "label": "AH Excellent",
-     "count": 1136,
+     "count": 1138,
      "display": true
     },
     {
@@ -66762,7 +66762,7 @@
     {
      "id": "1561",
      "label": "Soepen",
-     "count": 574,
+     "count": 575,
      "display": true
     },
     {
@@ -66903,7 +66903,7 @@
     {
      "id": "sp_include_intolerance_geen_eieren",
      "label": "eieren",
-     "count": 13102,
+     "count": 13103,
      "display": true
     },
     {
@@ -66915,43 +66915,43 @@
     {
      "id": "sp_include_intolerance_geen_lactose",
      "label": "lactose",
-     "count": 10022,
+     "count": 10023,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_lupine",
      "label": "lupine",
-     "count": 15222,
+     "count": 15223,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_melk",
      "label": "melk",
-     "count": 10029,
+     "count": 10030,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_mosterd",
      "label": "mosterd",
-     "count": 13892,
+     "count": 13893,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_noten",
      "label": "noten",
-     "count": 13044,
+     "count": 13045,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_pindas",
      "label": "pinda's",
-     "count": 13420,
+     "count": 13421,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_schelpdieren",
      "label": "schelpdieren",
-     "count": 15341,
+     "count": 15342,
      "display": true
     },
     {
@@ -66963,7 +66963,7 @@
     {
      "id": "sp_include_intolerance_geen_sesam",
      "label": "sesam",
-     "count": 14407,
+     "count": 14408,
      "display": true
     },
     {
@@ -66975,13 +66975,13 @@
     {
      "id": "sp_include_intolerance_geen_sulfiet",
      "label": "sulfiet",
-     "count": 14667,
+     "count": 14668,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_vis",
      "label": "vis",
-     "count": 14802,
+     "count": 14803,
      "display": true
     }
    ],
@@ -67002,7 +67002,7 @@
     {
      "id": "sp_include_dieet_laag_vet",
      "label": "Laag vet",
-     "count": 5969,
+     "count": 5970,
      "display": true
     },
     {
@@ -67041,7 +67041,7 @@
     {
      "id": "b",
      "label": "Score B",
-     "count": 1804,
+     "count": 1805,
      "display": true
     },
     {
@@ -67080,7 +67080,7 @@
     {
      "id": "Bonus",
      "label": "Bonus",
-     "count": 16036,
+     "count": 16038,
      "display": true
     }
    ],

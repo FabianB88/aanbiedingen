@@ -1,6 +1,6 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 201,
+ "aantal": 204,
  "kaarten": [
   {
    "tekst": "1+2 gratis\nAlle Ariel\nBijv. Complete Vloeibaar color, 3 flessen à 20 wasbeurten van 43.47 voor 14.49.\n t/m 8 dec\n14.\n49\n43.47",
@@ -203,7 +203,7 @@
    }
   },
   {
-   "tekst": "450 gram 6.49\nUit de keuken van PLUS Daging Rendang\nPer 450 gram\n t/m 31 dec\n7.\n04\n7.49",
+   "tekst": "450 gram 6.49\nUit de keuken van PLUS Daging Rendang\nPer 450 gram\n t/m 31 dec\n6.\n49\n7.49",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/738558_M/00a67763bb360508bc9edc5c6eb77fbe/738558.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "Uit de keuken van PLUS Daging Rendang",
    "href": "https://www.plus.nl/product/uit-de-keuken-van-plus-daging-rendang-kg-450-g-738558",
@@ -973,11 +973,21 @@
    }
   },
   {
+   "tekst": "Colò Primitivo Puglia IGP velvet\nPer 750 ml\n8.\n99\n11.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183903_M/ebed1b433b680344905262c26ffbb4e4/183903.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Colò Primitivo Puglia IGP velvet",
+   "href": "https://www.plus.nl/product/colo-primitivo-puglia-igp-velvet-fles-750-ml-183903",
+   "sectie": "Wijn, aperitieven",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "Villa Mondi Amarone\n16.\n99\n22.59",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4458_140_M/fe3affad8a6db01f26193da0ad072856/4458_140.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4458-140",
-   "sectie": "Colò Primitivo Puglia IGP",
+   "sectie": "Colò Primitivo Puglia IGP velvet",
    "attrs": {
     "data-container": ""
    }
@@ -1083,11 +1093,21 @@
    }
   },
   {
+   "tekst": "Les Etoiles de Doisy Sauternes\nPer 375 ml\n13.\n49\n17.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183897_M/8f1a813027f44e1fe1a2bb8971a3a929/183897.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Les Etoiles de Doisy Sauternes",
+   "href": "https://www.plus.nl/product/les-etoiles-de-doisy-sauternes-fles-375-ml-183897",
+   "sectie": "Creamstone Buttery Chardonnay",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "Piana del Bosso Pinot Grigio\n5.\n99\n7.98",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4458_144_M/f05922d3a9333fa261b7b6b7ff07a594/4458_144.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4458-144",
-   "sectie": "Les Etoiles de Doisy-Daëne Sauternes",
+   "sectie": "Les Etoiles de Doisy Sauternes",
    "attrs": {
     "data-container": ""
    }
@@ -1243,11 +1263,21 @@
    }
   },
   {
+   "tekst": "Chateau de l'Horte Blanquette de Limoux brut\nPer 750 ml\n8.\n99\n11.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183906_M/10d6e76c036d2e3200bcbc8630321f98/183906.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Chateau de l'Horte Blanquette de Limoux brut",
+   "href": "https://www.plus.nl/product/chateau-de-l-horte-blanquette-de-limoux-brut-fles-750-ml-183906",
+   "sectie": "Safari en Sourz Red Berry",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "Poliakov Vodka, Cafe Marakesh en Pisang Ambon\n12.\n49\n15.49 - 16.49",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4521_1_M/00e78e3df5a10a9b503a5316351d2eb1/4521_1.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4521-1",
-   "sectie": "Chateau de l'Horte Blanquette de Limoux Brut",
+   "sectie": "Chateau de l'Horte Blanquette de Limoux brut",
    "attrs": {
     "data-container": ""
    }
