@@ -1,10 +1,10 @@
 {
- "url": "https://www.jumbo.com/aanbiedingen/la-place-slagroom/3022971",
+ "url": "https://www.jumbo.com/aanbiedingen/page/3023341",
  "kaarten": [
   {
-   "tekst": "La Place slagroom\n\nvoor 6,49\nGeldig van wo 2 t/m di 8 dec\nBij boodschappen bestellen geldt de aanbieding voor bezorg- en ophaalmomenten op wo 2 t/m di 8 dec.",
-   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2049/Weekaanbiedingen-Week-49_89.png",
-   "alt": "La Place slagroom",
+   "tekst": "Page\n\nCompleet schoon pak 24 rollen, kussenzacht pak 18 rollen of sensitive pak 16 rollen\n\nvoor 9,99\nGeldig van wo 9 t/m zo 13 dec\nBij boodschappen bestellen geldt de aanbieding voor bezorg- en ophaalmomenten op wo 9 t/m zo 13 dec.",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_60.png",
+   "alt": "Page",
    "href": "",
    "sectie": "Wat eten we?",
    "attrs": {
@@ -15,11 +15,31 @@
    }
   },
   {
-   "tekst": "La Place Slagroom 700ML\n\n700 ml\n\nvoor 6,49\nOude prijs: € 8,49\n8,49\nNieuwe prijs: € 6,49\n6\n49\n€ 9,27 per liter\n9,27/liter",
-   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/27112023_1701074462971_1701074466562_8718452766345_1.png",
+   "tekst": "Page Kussenzacht Design Toiletpapier 18 Rollen\nvoor 9,99\nOude prijs: € 10,85\n10,85\nNieuwe prijs: € 9,99\n9\n99\n€ 0,56 per stuk\n0,56/stuk",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/5029053581958_1780406940700_.png",
    "alt": "",
-   "href": "https://www.jumbo.com/producten/la-place-slagroom-700ml-579864BUS",
-   "sectie": "La Place slagroom",
+   "href": "https://www.jumbo.com/producten/page-kussenzacht-design-toiletpapier-18-rollen-506831STK",
+   "sectie": "Page",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Page Sensitive Toiletpapier 16 Stuks\nvoor 9,99\nOude prijs: € 16,99\n16,99\nNieuwe prijs: € 9,99\n9\n99\n€ 0,62 per stuk\n0,62/stuk",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/5029053573953_1790027118464_4c4429a6-b8cf-40a7-854a-ef545e923e94-05029053573953_C1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/page-sensitive-toiletpapier-16-stuks-713660PAK",
+   "sectie": "Page Kussenzacht Design Toiletpapier 18 Rollen",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Page Compleet Schoon Toiletpapier 24 Rollen\nvoor 9,99\nOude prijs: € 16,99\n16,99\nNieuwe prijs: € 9,99\n9\n99\n€ 0,42 per stuk\n0,42/stuk",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/5029053583303_1780406939615_.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/page-compleet-schoon-toiletpapier-24-rollen-252334STK",
+   "sectie": "Page Sensitive Toiletpapier 16 Stuks",
    "attrs": {
     "data-v-57ee4c03": ""
    }

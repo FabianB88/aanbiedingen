@@ -3,17 +3,17 @@
  "aantal": 622,
  "kaarten": [
   {
-   "tekst": "Mit Kaufland Card XTRA **\n-65%\n0.69\n1.99",
-   "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
-   "alt": "XTRA",
+   "tekst": "LANDLIEBE\nButter oder Die Streichzarte\nje 250-g-Packg.\n(1 kg = 3.96)",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/00611079?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "alt": "LANDLIEBE Butter oder Die Streichzarte",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Topartikel",
    "attrs": {}
   },
   {
-   "tekst": "LANDLIEBE\nButter oder Die Streichzarte\nje 250-g-Packg.\n(1 kg = 5.16)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/00611079?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "alt": "LANDLIEBE Butter oder Die Streichzarte",
+   "tekst": "Mit Kaufland Card XTRA **\n-65%\n0.69\n1.99",
+   "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
+   "alt": "XTRA",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Topartikel",
    "attrs": {}
@@ -36,7 +36,7 @@
   },
   {
    "tekst": "BECK'S\nPils oder Gold\nje Ka. 20 x 0,5-l-Fl.\n(1 l = 1.00)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100130000133_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100130000133_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BECK'S Pils oder Gold",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Topartikel",
@@ -44,7 +44,7 @@
   },
   {
    "tekst": "BECK'S\nPils oder Gold\nje Ka. 24 x 0,33-l-Fl.\n(1 l = 1.27)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100130000119_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100130000119_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BECK'S Pils oder Gold",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Topartikel",
@@ -68,22 +68,22 @@
   },
   {
    "tekst": "COPPENRATH & WIESE\nFesttagstorte oder Bunte Sahneplatte\nje 780 - 1550-g-Packg.\n(1 kg = 5.16 - 10.25)\n-46%\n7.99\n14.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008577004106_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008577004106_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "COPPENRATH & WIESE Festtagstorte oder Bunte Sahneplatte",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Topartikel",
    "attrs": {}
   },
   {
-   "tekst": "MONSTEREnergy Drink je 0,5-l-Dose(1 l = 1.76)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5060335635228_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "tekst": "MONSTER\nEnergy Drink\nje 0,5-l-Dose\n(1 l = 1.76)",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/5060335635228_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "MONSTER Energy Drink",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Topartikel",
    "attrs": {}
   },
   {
-   "tekst": "Span./ital. Broccoli je 500-g-Packg.(1 kg = 1.98)",
+   "tekst": "Span./ital. Broccoli\nje 500-g-Packg.\n(1 kg = 1.98)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00370726FRa?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Span./ital. Broccoli",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -91,7 +91,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Span. Zitronen je 500-g-Netz(1 kg = 1.98)",
+   "tekst": "Span. Zitronen\nje 500-g-Netz\n(1 kg = 1.98)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00374660a-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Span. Zitronen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -99,7 +99,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Ital./griech. Kiwis je 1-kg-Packg.-37%2.49 3.99",
+   "tekst": "Ital./griech. Kiwis\nje 1-kg-Packg.\n-37%\n2.49\n3.99",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00377358FRh?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Ital./griech. Kiwis",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -107,15 +107,15 @@
    "attrs": {}
   },
   {
-   "tekst": "JAMESONIrish Whiskey je 0,7-l-Fl.(1 l = 19.99)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5011007003005_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "tekst": "JAMESON\nIrish Whiskey\nje 0,7-l-Fl.\n(1 l = 19.99)",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/5011007003005_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "JAMESON Irish Whiskey",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Topartikel",
    "attrs": {}
   },
   {
-   "tekst": "Dtsch./niederl. Zwiebeln, rot je 1-kg-Packg.-35%1.29 1.99",
+   "tekst": "Dtsch./niederl. Zwiebeln, rot\nje 1-kg-Packg.\n-35%\n1.29\n1.99",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/4300175331203_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Dtsch./niederl. Zwiebeln, rot",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -123,7 +123,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Mit Kaufland Card XTRA **-45%0.65 1.19",
+   "tekst": "Mit Kaufland Card XTRA **\n-45%\n0.65\n1.19",
    "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
    "alt": "XTRA",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -131,7 +131,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Türk. Granatapfel, lose je Stück-33%0.99 1.49",
+   "tekst": "Türk. Granatapfel, lose\nje Stück\n-33%\n0.99\n1.49",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/4049718000724_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Türk. Granatapfel, lose",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -139,7 +139,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Ital. Blattspinat je 500-g-Packg.(1 kg = 3.98)",
+   "tekst": "Ital. Blattspinat\nje 500-g-Packg.\n(1 kg = 3.98)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00995844FR?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Ital. Blattspinat",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -147,7 +147,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Cherrytomaten-Mix je 400-g-Packg.(1 kg = 4.98)",
+   "tekst": "Cherrytomaten-Mix\nje 400-g-Packg.\n(1 kg = 4.98)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/01196340b?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Cherrytomaten-Mix",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -155,7 +155,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Kolumb. Avocado, lose je Stück-33%0.99 1.49",
+   "tekst": "Kolumb. Avocado, lose\nje Stück\n-33%\n0.99\n1.49",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/4063367424380_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Kolumb. Avocado, lose",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -340,7 +340,7 @@
   },
   {
    "tekst": "PEPSI oder SCHWIP SCHWAP\nErfrischungsgetränk\nje 1,25-l-PET-Fl.\n(1 l = 0.64) / (1 l = 0.56)**",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4062139025251_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4062139025251_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "PEPSI oder SCHWIP SCHWAP Erfrischungsgetränk",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaufland Card XTRA",
@@ -380,7 +380,7 @@
   },
   {
    "tekst": "KNÜLLER\nSÖHNLEIN\nBrillant Sekt oder weinhaltiges Getränk\nje 0,75-l-Fl.\n(1 l = 3.46) / (1 l = 3.32)**",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4003310013476_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4003310013476_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "SÖHNLEIN Brillant Sekt oder weinhaltiges Getränk",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaufland Card XTRA",
@@ -435,7 +435,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Coupons\nGültig am 08.12.\nJetzt anmelden\nE-Mail-Adresse oder Handynummer\nEinloggen\nSocial-Media-Login?\n \nJetzt anmelden\nNoch keine Kaufland Card XTRA?\n \nJetzt registrieren\nGratis\nLorem ipsum dolor\nLorem ipsum\nAktivieren\n-80\n-20%\nLorem ipsum extra\nLorem ipsum\nAktivieren\n-100\nMehr anzeigen",
+   "tekst": "Coupons\nGültig am 09.12.\nJetzt anmelden\nE-Mail-Adresse oder Handynummer\nEinloggen\nSocial-Media-Login?\n \nJetzt anmelden\nNoch keine Kaufland Card XTRA?\n \nJetzt registrieren\nGratis\nLorem ipsum dolor\nLorem ipsum\nAktivieren\n-80\n-20%\nLorem ipsum extra\nLorem ipsum\nAktivieren\n-100\nMehr anzeigen",
    "img": "https://filiale.kaufland.de/content/dam/kaufland/website/consumer/de_DE/graphic/svg/kaufland-card-xtra/kaufland-card-xtra-content-design-flyout.svg",
    "alt": "",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA",
@@ -692,7 +692,7 @@
   },
   {
    "tekst": "K-PURLAND\nKasseler Minutenbauch\nje 4 St. = 320-g-Packg.\n(1 kg = 7.16)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4063367683541_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE20963936-P-4063367683541?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Kasseler Minutenbauch",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -708,7 +708,7 @@
   },
   {
    "tekst": "K-PURLAND\nHüftsteak\nje kg\n(entspr. z. B. für eine 200-g-Packg. 3.89)\n-11%\n19.45\n21.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE20866005_23P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE20866005-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Hüftsteak",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -724,7 +724,7 @@
   },
   {
    "tekst": "K-PURLAND\nBeef Brisket\nje kg\n(entspr. z. B. für eine 1,3-kg-Packg. 16.89)\n-18%\n12.99\n15.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/2280050000000_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/2280050000000_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Beef Brisket",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -740,7 +740,7 @@
   },
   {
    "tekst": "KNÜLLER\nK-PURLAND\nHähnchenpaket\nje kg\n(entspr. z. B. für eine 2,5-kg-Packg. 8.73)\nnur\n3.49",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/2248230000000_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/2248230000000_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Hähnchenpaket",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -748,7 +748,7 @@
   },
   {
    "tekst": "AKTION\nK-PURLAND\nPuten-Geschnetzeltes XXL\nje 800-g-Großpackg.\n(1 kg = 6.87)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4063367227868_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4063367227868_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Puten-Geschnetzeltes XXL",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -764,7 +764,7 @@
   },
   {
    "tekst": "AKTION\nWILLMS\nKohlrouladen\nje 2 St. = 700-g-Packg.\n(1 kg = 7.85)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4001337776800_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/20781227?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "WILLMS Kohlrouladen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -964,7 +964,7 @@
   },
   {
    "tekst": "KNÜLLER\nZOTT\nMonte Snack\nje 8 St. = 232-g-Packg.\n(1 kg = 8.58)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4014500515502_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/20713403?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "ZOTT Monte Snack",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1004,7 +1004,7 @@
   },
   {
    "tekst": "KNÜLLER\nQUARKI\nKefir\nje 1-kg-Packg.\nnur\n1.69",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4260071791054_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4260071791054_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "QUARKI Kefir",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1059,7 +1059,7 @@
    "attrs": {}
   },
   {
-   "tekst": "LANDLIEBE\nButter oder Die Streichzarte\nje 250-g-Packg.\n(1 kg = 5.16)",
+   "tekst": "LANDLIEBE\nButter oder Die Streichzarte\nje 250-g-Packg.\n(1 kg = 3.96)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00611079?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "LANDLIEBE Butter oder Die Streichzarte",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
@@ -1092,7 +1092,7 @@
   },
   {
    "tekst": "KNÜLLER\nLUTSCHY WYBOR\nQuark\nje 250-g-Becher\n(1 kg = 5.16)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4260582223631_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01304946?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "LUTSCHY WYBOR Quark",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1100,7 +1100,7 @@
   },
   {
    "tekst": "BÄRENMARKE\nGenussvolle Kaffee-Milch\nje 170-g-Fl.\n(1 kg = 4.06)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4045317052539_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/02401950?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BÄRENMARKE Genussvolle Kaffee-Milch",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1116,7 +1116,7 @@
   },
   {
    "tekst": "KNÜLLER\nYFOOD\nThis is Food Trinkmahlzeit\nje 0,5-l-Fl.\n(1 l = 5.98)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4260556635460_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4260556635460_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "YFOOD This is Food Trinkmahlzeit",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1148,7 +1148,7 @@
   },
   {
    "tekst": "K-GOLD EDITION\nFranz. Camembert\nje 240 - 250-g-Packg.\n(1 kg = 7.96 - 8.30)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/3176582099156_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/3176582099156_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-GOLD EDITION Franz. Camembert",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1156,7 +1156,7 @@
   },
   {
    "tekst": "ZOTT\nZottarella Maxi-Rolle\nje 330-g-Packg.\nAbtropfgewicht 200 g (1 kg = 9.95)\n-28%\n1.99\n2.79",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4014500520896_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4014500520896_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "ZOTT Zottarella Maxi-Rolle",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1188,7 +1188,7 @@
   },
   {
    "tekst": "WESTLAND\nOld Amsterdam\nje 115 - 130-g-Packg.\n(1 kg = 17.08 - 19.31)\n-36%\n2.22\n3.49",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8710243909900_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/20698339?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "WESTLAND Old Amsterdam",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1196,7 +1196,7 @@
   },
   {
    "tekst": "AKTION\nK-GOLD EDITION\nTête de Moine AOP\nje 420-g-Packg.\n(1 kg = 23.79)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/7610552023353_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE20917415-P-7610552023353-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-GOLD EDITION Tête de Moine AOP",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1204,7 +1204,7 @@
   },
   {
    "tekst": "K-GOLD EDITION\nGrana Padano DOP\nje 200-g-Packg.\n(1 kg = 17.45)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8010883005308_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE20933542-P-8010883005308?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-GOLD EDITION Grana Padano DOP",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1212,7 +1212,7 @@
   },
   {
    "tekst": "KNÜLLER\nEATLEAN\nKäse\nje 180 - 200-g-Packg.\n(1 kg = 11.95 - 13.28)\nnur\n2.39",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5028482101690_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/5028482101690_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "EATLEAN Käse",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1220,7 +1220,7 @@
   },
   {
    "tekst": "KNÜLLER\nFERDI FUCHS\nCheese-Sticks/Gouda-Scheiben\nje 80-g-Packg.\n(1 kg = 16.13)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4770275050067_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01217675?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "FERDI FUCHS Cheese-Sticks/Gouda-Scheiben",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1236,7 +1236,7 @@
   },
   {
    "tekst": "QUÄSE\nKörniger Frischkäse\nje 200-g-Becher\n(1 kg = 6.95)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/42429906_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/42429906_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "QUÄSE Körniger Frischkäse",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1252,7 +1252,7 @@
   },
   {
    "tekst": "BRUNCH\nBrotaufstrich\nje 185-g-Becher\n(1 kg = 5.36)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4045357011442_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4045357011442_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BRUNCH Brotaufstrich",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1260,7 +1260,7 @@
   },
   {
    "tekst": "KNÜLLER\nSANELLA\nStreichfett\nje 400-g-Becher\n(1 kg = 3.23)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8719200241947_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01605807?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "SANELLA Streichfett",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Molkereiprodukte, Fette",
@@ -1324,7 +1324,7 @@
   },
   {
    "tekst": "FROSTA\nKräuter\nje 75 - 120-g-Packg.\n(1 kg = 6.59 - 10.54)\n-33%\n0.79\n1.19",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008366001996_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01534664?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "FROSTA Kräuter",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Tiefkühlkost",
@@ -1356,7 +1356,7 @@
   },
   {
    "tekst": "KNÜLLER\nDR. OETKER\nRistorante Pizza\nje 320 - 410-g-Packg.\n(1 kg = 4.37 - 5.60)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4001724039051_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4001724039051_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "DR. OETKER Ristorante Pizza",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Tiefkühlkost",
@@ -1364,7 +1364,7 @@
   },
   {
    "tekst": "COPPENRATH & WIESE\nFesttagstorte oder Bunte Sahneplatte\nje 780 - 1550-g-Packg.\n(1 kg = 5.16 - 10.25)\n-46%\n7.99\n14.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008577004106_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008577004106_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "COPPENRATH & WIESE Festtagstorte oder Bunte Sahneplatte",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Tiefkühlkost",
@@ -1428,7 +1428,7 @@
   },
   {
    "tekst": "KNÜLLER\nK-CLASSIC\nTortelloni\nje 400-g-Packg.\n(1 kg = 3.73)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4337185468483_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE01521665-P-4337185468483?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-CLASSIC Tortelloni",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1452,7 +1452,7 @@
   },
   {
    "tekst": "KNÜLLER\nHENGLEIN\nKloßteig\nje 750-g-Beutel\n(1 kg = 2.39)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4014795000110_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01213990?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "HENGLEIN Kloßteig",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1476,7 +1476,7 @@
   },
   {
    "tekst": "K-CLASSIC\nFrischer Blätterteig\nje 275-g-Packg.\n(1 kg = 2.88)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4337185499937_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE01209212-P-4337185499937?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-CLASSIC Frischer Blätterteig",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1484,7 +1484,7 @@
   },
   {
    "tekst": "RÜGENWALDER MÜHLE\nVeganes Wurstersatzprodukt\nje 125 - 150-g-Becher\n(1 kg = 10.60 - 12.72)\n-36%\n1.59\n2.49",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000405002360_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01188344?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "RÜGENWALDER MÜHLE Veganes Wurstersatzprodukt",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1492,7 +1492,7 @@
   },
   {
    "tekst": "KNÜLLER\nGARDEN GOURMET\nVegane Filet-Streifen oder Sensational Burger\nje 175 - 226-g-Packg.\n(1 kg = 11.02 - 14.23)\nnur\n2.49",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/7290109359021_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01188737?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "GARDEN GOURMET Vegane Filet-Streifen oder Sensational Burger",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1500,7 +1500,7 @@
   },
   {
    "tekst": "K-CLASSIC\nFertiggericht\nje 400-g-Packg.\n(1 kg = 4.98)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4063367215148_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01398180_V_699940?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-CLASSIC Fertiggericht",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1516,7 +1516,7 @@
   },
   {
    "tekst": "LYSELL\nHeringsfiletröllchen oder Surimi-Sticks\nje 125 - 150-g-Packg.\n(1 kg = 11.27 - 18.78)\n-48%\n1.69\n3.29",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4044491054490_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4044491054490_DE_P.?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "LYSELL Heringsfiletröllchen oder Surimi-Sticks",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1564,7 +1564,7 @@
   },
   {
    "tekst": "KNÜLLER\nDEUTSCHE SEE\nThunfisch\nje 115 - 185- oder 2 x 80-g-Dose\n(1 kg = 10.76 - 17.77)\nnur\n1.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4009239608694_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01458005?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "DEUTSCHE SEE Thunfisch",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1572,7 +1572,7 @@
   },
   {
    "tekst": "KNÜLLER\nHENGSTENBERG\nMildessa\nje 810-g-Dose\nAbtropfgewicht 770 g (1 kg = 1.94)\nnur\n1.49",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/40081908_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/03117207?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "HENGSTENBERG Mildessa",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Feinkost, Konserven",
@@ -1628,7 +1628,7 @@
   },
   {
    "tekst": "Croissant mit\nGeflügelwürstchen\nje Stück\n-20%\n0.79\n0.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/2050008694297_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/2050008694297_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Croissant mit Geflügelwürstchen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1644,7 +1644,7 @@
   },
   {
    "tekst": "KNÜLLER\nNuss-Nougat-Croissant\nje Stück\nnur\n0.59",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/2050008558360_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/2050008558360_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Nuss-Nougat-Croissant",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1660,7 +1660,7 @@
   },
   {
    "tekst": "Donut\nje Stück\n-25%\n0.44\n0.59",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/2050008613342_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/2050008613342_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Donut",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1668,7 +1668,7 @@
   },
   {
    "tekst": "Pinky Donut\nje Stück\n-25%\n0.44\n0.59",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/2050009156428_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/FR_Backwaren_20786312_Rosa-Donut_2026?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Pinky Donut",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1700,7 +1700,7 @@
   },
   {
    "tekst": "K-CLASSIC\nWeizenbrötchen\nje 8 St. = 560-g-Beutel\n(1 kg = 1.77)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4068445000043_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4068445000043_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-CLASSIC Weizenbrötchen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1708,7 +1708,7 @@
   },
   {
    "tekst": "KNÜLLER\nHARRY\nBrot »Unser Bäckerfrisches«\nje 500-g-Packg.\n(1 kg = 2.58)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4071800034874_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/02902922?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "HARRY Brot »Unser Bäckerfrisches«",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1716,7 +1716,7 @@
   },
   {
    "tekst": "KNÜLLER\nLEICHT & CROSS\nKnusperbrot\nje 115 - 125-g-Packg.\n(1 kg = 7.92 - 8.61)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008404001001_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/02916682?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "LEICHT & CROSS Knusperbrot",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1740,7 +1740,7 @@
   },
   {
    "tekst": "SCHUH'S\nWaffeln\nje 165 - 250-g-Packg.\n(1 kg = 5.96 - 9.03)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000511925010_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000511925010_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "SCHUH'S Waffeln",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1764,7 +1764,7 @@
   },
   {
    "tekst": "KNÜLLER\nMAGGI\n5-Minuten-Terrine oder Magic Asia Noodles\nje 41 - 75-g-Becher\n(1 kg = 13.20 - 24.15)\nnur\n0.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/7613035509092_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/7613035509092_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "MAGGI 5-Minuten-Terrine oder Magic Asia Noodles",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1788,7 +1788,7 @@
   },
   {
    "tekst": "BEN'S ORIGINAL\nExpressreis\nje 220-g-Packg.\n(1 kg = 6.78)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/3487400006318_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/3487400006318_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BEN'S ORIGINAL Expressreis",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1796,7 +1796,7 @@
   },
   {
    "tekst": "K-BIO\nBio-Belugalinsen\nje 500-g-Packg.\n(1 kg = 3.98)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5902481399473_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/5902481399473_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-BIO Bio-Belugalinsen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1852,7 +1852,7 @@
   },
   {
    "tekst": "KÖLLN\nHafer-Porridge\nje 350 - 375-g-Packg.\n(1 kg = 6.64 - 7.12)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000540010732_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000540010732_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "KÖLLN Hafer-Porridge",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1860,7 +1860,7 @@
   },
   {
    "tekst": "KNÜLLER\nDR. OETKER\nKuchenbackmischung Klassiker\nje 250 - 580-g-Packg.\n(1 kg = 4.30 - 9.96)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000521029982_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000521029982_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "DR. OETKER Kuchenbackmischung Klassiker",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1884,7 +1884,7 @@
   },
   {
    "tekst": "DR. OETKER\nDessertcreme\nje 60 - 96-g-Packg.\n(1 kg = 15.53 - 24.84)\n-34%\n1.49\n2.29",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000521475000_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/03713807?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "DR. OETKER Dessertcreme",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1900,7 +1900,7 @@
   },
   {
    "tekst": "KNÜLLER\nK-CLASSIC\nNuts Royal\nje 200-g-Packg.\n(1 kg = 11.95)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE20736442_23P-4063367507106?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4063367507106_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-CLASSIC Nuts Royal",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1916,7 +1916,7 @@
   },
   {
    "tekst": "DE BEUKELAER\nDecor on Ice\nje 16 St. = 60-g-Packg.\n(1 kg = 33.17)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/01121449?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4001518110881_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "DE BEUKELAER Decor on Ice",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Grundnahrungsmittel",
@@ -1980,7 +1980,7 @@
   },
   {
    "tekst": "TEEKANNE\nPfefferminztee\nje 50 Btl. = 112,5-g-Packg.\n(1 kg = 22.14)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4009300001140_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/02415909?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "TEEKANNE Pfefferminztee",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -1988,7 +1988,7 @@
   },
   {
    "tekst": "K-CLASSIC\nChips Paprika, Salz oder BBQ\nje 200-g-Beutel\n(1 kg = 4.25)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4014740611125_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE02802338-P-4014740612023?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-CLASSIC Chips Paprika, Salz oder BBQ",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -2004,7 +2004,7 @@
   },
   {
    "tekst": "TUC\nCracker\nje 3 x 100-g-Packg.\n(1 kg = 6.64)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5410041030006_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/5410041030006_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "TUC Cracker",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -2020,7 +2020,7 @@
   },
   {
    "tekst": "FERRERO\nRondnoir\nje 14 St. = 138-g-Packg.\n(1 kg = 28.92)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8000500328750_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01252440?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "FERRERO Rondnoir",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -2036,7 +2036,7 @@
   },
   {
    "tekst": "KNÜLLER\nGIOTTO\nMini-Gebäckkugeln\nje 36 St. = 154-g-Packg.\n(1 kg = 19.42)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008400122625_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008400122625_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "GIOTTO Mini-Gebäckkugeln",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -2044,7 +2044,7 @@
   },
   {
    "tekst": "KNÜLLER\nLINDT\nNuxor\nje 113-g-Packg.\n(1 kg = 35.31)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000539156984_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4000539156984_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "LINDT Nuxor",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -2060,7 +2060,7 @@
   },
   {
    "tekst": "KNÜLLER\nBALISTO oder TWIX\nSchokoriegel\nje 5 - 8 St. = 148 - 250-g-Packg.\n(1 kg = 7.96 - 13.45)\nnur\n1.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5000159472852_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/5000159472852_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BALISTO oder TWIX Schokoriegel",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -2084,7 +2084,7 @@
   },
   {
    "tekst": "KNÜLLER\nAHEAD\nLow Sugar Gummies\nje 50-g-Beutel\n(1 kg = 25.80)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4260562940923_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/20722277?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "AHEAD Low Sugar Gummies",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -2140,7 +2140,7 @@
   },
   {
    "tekst": "DE BEUKELAER\nDecor on Ice\nje 16 St. = 60-g-Packg.\n(1 kg = 33.17)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/01121449?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4001518110881_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "DE BEUKELAER Decor on Ice",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Kaffee, Tee, Süßwaren, Knabberartikel",
@@ -2156,7 +2156,7 @@
   },
   {
    "tekst": "HOHES C\nDirektsaft\nje 0,85-l-Fl.\n(1 l = 2.93)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4048517823084_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4048517823084_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "HOHES C Direktsaft",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2164,7 +2164,7 @@
   },
   {
    "tekst": "KROMBACHER\nSpezi\nje Ka. 20 x 0,5-l-Fl.\n(1 l = 1.10)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008287949667_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/20819505?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "KROMBACHER Spezi",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2172,7 +2172,7 @@
   },
   {
    "tekst": "PEPSI oder SCHWIP SCHWAP\nErfrischungsgetränk\nje 1,25-l-PET-Fl.\n(1 l = 0.64) / (1 l = 0.56)**",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4062139025251_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4062139025251_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "PEPSI oder SCHWIP SCHWAP Erfrischungsgetränk",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2204,7 +2204,7 @@
   },
   {
    "tekst": "AMECKE\nSanfte Säfte\nje 1-l-Packg.\n-28%\n1.99\n2.79",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4005517004028_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4005517004028_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "AMECKE Sanfte Säfte",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2220,7 +2220,7 @@
   },
   {
    "tekst": "KNÜLLER\nTRI TOP\nSirup\nje 0,6-l-Fl.\n(1 l = 4.99)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE06360286_23P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE06360286-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "TRI TOP Sirup",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2236,7 +2236,7 @@
   },
   {
    "tekst": "KNÜLLER\nBOMBAY\nSapphire London Dry Gin oder\nje 0,7-l-Fl.\n(1 l = 22.85)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5010677714006_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/02205151?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BOMBAY Sapphire London Dry Gin oder",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2268,7 +2268,7 @@
   },
   {
    "tekst": "KNÜLLER\nHAVANA CLUB\nOriginal 3 Años o. Especial\nje 0,7-l-Fl.\n(1 l = 14.28)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8501110088831_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/02143857?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "HAVANA CLUB Original 3 Años o. Especial",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2276,7 +2276,7 @@
   },
   {
    "tekst": "CARLOS I\nSolera Gran Reserva Brandy\nje 0,7-l-Fl.\n(1 l = 28.56)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8410337070164_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/02100014?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "CARLOS I Solera Gran Reserva Brandy",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2284,7 +2284,7 @@
   },
   {
    "tekst": "JAMESON\nIrish Whiskey\nje 0,7-l-Fl.\n(1 l = 19.99)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5011007003005_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/5011007003005_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "JAMESON Irish Whiskey",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2324,7 +2324,7 @@
   },
   {
    "tekst": "KNÜLLER\nROTWILD\nDornfelder oder Riesling\nje 0,75-l-Fl.\n(1 l = 3.99)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4003301027468_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4003301027468_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "ROTWILD Dornfelder oder Riesling",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2340,7 +2340,7 @@
   },
   {
    "tekst": "MARTIN SCHONGAUER\nGrau-, Weiß- oder Spätburgunder\nje 0,75-l-Fl.\n(1 l = 5.32)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4006314301112_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01802115?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "MARTIN SCHONGAUER Grau-, Weiß- oder Spätburgunder",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2348,7 +2348,7 @@
   },
   {
    "tekst": "KNÜLLER\nDEUTSCHES WEINTOR\nQualitätswein\nje 0,75-l-Fl.\n(1 l = 5.32)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4018300301518_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01831833?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "DEUTSCHES WEINTOR Qualitätswein",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2356,7 +2356,7 @@
   },
   {
    "tekst": "KNÜLLER\nMEZZACORONA\nPinot Grigio, Merlot, Moscato oder Chardonnay\nje 0,75-l-Fl.\n(1 l = 5.32)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8004305000088_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/8004305000088_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "MEZZACORONA Pinot Grigio, Merlot, Moscato oder Chardonnay",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2364,7 +2364,7 @@
   },
   {
    "tekst": "KNÜLLER\nSÖHNLEIN\nBrillant Sekt oder weinhaltiges Getränk\nje 0,75-l-Fl.\n(1 l = 3.46) / (1 l = 3.32)**",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4003310013476_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4003310013476_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "SÖHNLEIN Brillant Sekt oder weinhaltiges Getränk",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2380,7 +2380,7 @@
   },
   {
    "tekst": "CINZANO\nAsti\nje 0,75-l-Fl.\n(1 l = 7.99)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8000020001874_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01905504?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "CINZANO Asti",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2420,7 +2420,7 @@
   },
   {
    "tekst": "KNÜLLER\nKÖNIG-BRAUEREI\nKönig Pilsener\nje Ka. 24 x 0,33-l-Fl.\n(1 l = 1.27)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100770300013_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100770300013_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "KÖNIG-BRAUEREI König Pilsener",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2428,7 +2428,7 @@
   },
   {
    "tekst": "KNÜLLER\nKÖNIG-BRAUEREI\nKönig Pilsener\nje Ka. 20 x 0,5-l-Fl.\n(1 l = 1.00)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100770300051_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100770300051_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "KÖNIG-BRAUEREI König Pilsener",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2436,7 +2436,7 @@
   },
   {
    "tekst": "BECK'S\nPils oder Gold\nje Ka. 20 x 0,5-l-Fl.\n(1 l = 1.00)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100130000133_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100130000133_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BECK'S Pils oder Gold",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2444,7 +2444,7 @@
   },
   {
    "tekst": "BECK'S\nPils oder Gold\nje Ka. 24 x 0,33-l-Fl.\n(1 l = 1.27)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100130000119_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4100130000119_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BECK'S Pils oder Gold",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2452,7 +2452,7 @@
   },
   {
    "tekst": "CORONA\nExtra oder Cero 0.0 %\nje Packg. 6 x 0,355-l-Fl.\n(1 l = 2.82)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/7501064191527_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/01453397?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "CORONA Extra oder Cero 0.0 %",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2460,7 +2460,7 @@
   },
   {
    "tekst": "KNÜLLER\nBENEDIKTINER\nHell\nje Ka. 20 x 0,5-l-Fl.\n(1 l = 1.40)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4052197003605_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4052197003605_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BENEDIKTINER Hell",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2476,7 +2476,7 @@
   },
   {
    "tekst": "MONSTER\nEnergy Drink\nje 0,5-l-Dose\n(1 l = 1.76)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/5060335635228_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/5060335635228_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "MONSTER Energy Drink",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Getränke, Spirituosen",
@@ -2492,7 +2492,7 @@
   },
   {
    "tekst": "K-CARINURA\nHundenahrung Premium-Fleischgenuss\nje 800-g-Dose\n(1 kg = 1.99)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4063367486050_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/20613794_P_990392?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-CARINURA Hundenahrung Premium-Fleischgenuss",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2500,7 +2500,7 @@
   },
   {
    "tekst": "KNÜLLER\nSHEBA\nKatzenfutter\nje 85-g-Packg.\n(1 kg = 5.77)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008429164361_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/20692193?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "SHEBA Katzenfutter",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2524,7 +2524,7 @@
   },
   {
    "tekst": "KNÜLLER\nPERWOLL\nFeinwaschmittel\nje 1,35-l-Fl.\n(pro Anwendung = 0.19)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4015200033662_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4015200033662_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "PERWOLL Feinwaschmittel",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2540,7 +2540,7 @@
   },
   {
    "tekst": "KNÜLLER\nVERNEL\nWeichspüler\nje\n(pro Anwendung = 0.04 - 0.05)\n2 STÜCK\nENTSPR. PRO FLASCHE 2.00\n4.00",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4015200037615_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4015200037615_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "VERNEL Weichspüler",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2548,7 +2548,7 @@
   },
   {
    "tekst": "KNÜLLER\nLENOR\nWäscheparfüm\nje 155-g-Packg.\n(1 kg = 22.52)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8700216633994_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/8700216633994_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "LENOR Wäscheparfüm",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2564,7 +2564,7 @@
   },
   {
    "tekst": "MEISTER PROPER\nAllzweckreiniger\nje 1-l-Fl.\n-18%\n1.59\n1.95",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8006540513439_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/8006540513439_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "MEISTER PROPER Allzweckreiniger",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2572,7 +2572,7 @@
   },
   {
    "tekst": "KNÜLLER\nBREF POWER\nje 0,75-l-Fl.\n(1 l = 2.66)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4015000971157_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/20622157?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BREF POWER",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2588,7 +2588,7 @@
   },
   {
    "tekst": "WC-FRISCH\nKraft Aktiv\nje 3 St. = 150-g-Packg.\n(1 kg = 22.20)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4015000969475_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4015000969475_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "WC-FRISCH Kraft Aktiv",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2596,7 +2596,7 @@
   },
   {
    "tekst": "KNÜLLER\nK-BIO ORGANIC\nBio-Fruchtpüree\nje 100-g-Quetschbeutel\n(1 kg = 4.90)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE01456870_23P-4260342239513?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE01456870-P-4260342239513?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-BIO ORGANIC Bio-Fruchtpüree",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2604,7 +2604,7 @@
   },
   {
    "tekst": "KNÜLLER\nPAMPERS\nPants oder Windeln\nje 16 - 36-St.-Packg.\n(pro Stück = 0.22 - 0.49)\nnur\n7.77",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8006530143394_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/8006530143394_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "PAMPERS Pants oder Windeln",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2644,7 +2644,7 @@
   },
   {
    "tekst": "ORAL-B\nPro Kids 3+\nje Packg.\n-21%\n17.99\n22.95",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/8006540772768_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/8006540772768_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "ORAL-B Pro Kids 3+",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Drogerie, Tiernahrung",
@@ -2860,7 +2860,7 @@
   },
   {
    "tekst": "BRITA\nWasserflter-Kartuschen MAXTRA PRO EXTRA KALKSCHUTZ\nje 6-St.-Packg.\n-45%\n29.99\nUVP 54.89",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4006387122201_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE01544143-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BRITA Wasserflter-Kartuschen MAXTRA PRO EXTRA KALKSCHUTZ",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Heim, Haus",
@@ -2876,7 +2876,7 @@
   },
   {
    "tekst": "BRITA\nWasserfilter-Kartuschen »MAXTRA PRO PURE PERFORM.«\nje 6-St.-Packg.\n-41%\n27.99\nUVP 47.69",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4006387122041_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE01544140-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "BRITA Wasserfilter-Kartuschen »MAXTRA PRO PURE PERFORM.«",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Heim, Haus",
@@ -2932,7 +2932,7 @@
   },
   {
    "tekst": "SODASTREAM\nGlaskaraffen »Crystal« 950 ml\nje 2-St.-Packg.\n-35%\n17.99\nUVP 27.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/7290119793976_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/7290119793976_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "SODASTREAM Glaskaraffen »Crystal« 950 ml",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=764_K-Card_XTRA#",
    "sectie": "Heim, Haus",

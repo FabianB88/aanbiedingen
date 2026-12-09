@@ -3,7 +3,7 @@
  "aantal": 224,
  "kaarten": [
   {
-   "tekst": "El Árbol Cabernet Sauvignon en Chardonnay\n2 VOOR\n6.00\n7.98\n0.75 l\nEl Árbol Cabernet Sauvignon en Chardonnay",
+   "tekst": "El Árbol Cabernet Sauvignon en Chardonnay\n2 VOOR\n6.00\n7.98\n0.75 l\nl = 8.00\nEl Árbol Cabernet Sauvignon en Chardonnay",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91207372_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/el-arbol-cabernet-sauvignon-en-chardonnay-91207372.html",
@@ -13,7 +13,7 @@
    }
   },
   {
-   "tekst": "El Árbol Carmenère Reserva en Viognier Reserva\n2 VOOR\n7.50\n9.98\n0.75 l\nEl Árbol Carmenère Reserva en Viognier Reserva",
+   "tekst": "El Árbol Carmenère Reserva en Viognier Reserva\n2 VOOR\n7.50\n9.98\n0.75 l\nl = 10.00\nEl Árbol Carmenère Reserva en Viognier Reserva",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91218163_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/el-arbol-carmenere-reserva-en-viognier-reserva-91218163.html",
@@ -23,7 +23,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nRaclette-spek\nOP=OP\n2.99\n150 g\nRaclette-spek",
+   "tekst": "GOURMET\n\nRaclette-spek\nOP=OP\n2.99\n150 g\nkg = 19.93\nRaclette-spek",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1230248_main_cms_1_nl_nl_raclette_spek_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/raclette-spek-1230248.html",
@@ -33,7 +33,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nTonijnfilet\nOP=OP\n2.49\n120 g\nTonijnfilet",
+   "tekst": "GOURMET\n\nTonijnfilet\nOP=OP\n2.49\n120 g\nkg = 20.75\nTonijnfilet",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1233985_main_cms_2_nl_nl_tonijnfilet_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/tonijnfilet-1233985.html",
@@ -43,7 +43,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nTonijn in olie\nOP=OP\n1.99\n3x80 g\nTonijn in olie",
+   "tekst": "GOURMET\n\nTonijn in olie\nOP=OP\n1.99\n3x80 g\nkg = 8.29\nTonijn in olie",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1234100_main_cms_1_nl_nl_tonijn_in_olie_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/tonijn-in-olie-1234100.html",
@@ -53,7 +53,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nAsperges\nOP=OP\n1.49\n212 ml\nAsperges",
+   "tekst": "GOURMET\n\nAsperges\nOP=OP\n1.49\n212 ml\nl = 7.03\nAsperges",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1234102_main_cms_2_nl_nl_asperges_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/asperges-1234102.html",
@@ -63,7 +63,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nGesneden truffel in olie\nOP=OP\n4.99\n40 g\nGesneden truffel in olie",
+   "tekst": "GOURMET\n\nGesneden truffel in olie\nOP=OP\n4.99\n40 g\nkg = 124.75\nGesneden truffel in olie",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1230252_main_cms_2_nl_nl_gesneden_truffel_in_olie_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/gesneden-truffel-in-olie-1230252.html",
@@ -73,7 +73,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nBruschetta\nOP=OP\n1.99\n280 g\nBruschetta",
+   "tekst": "GOURMET\n\nBruschetta\nOP=OP\n1.99\n280 g\nkg = 7.11\nBruschetta",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1233990_main_cms_3_nl_nl_bruschetta_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/bruschetta-1233990.html",
@@ -83,7 +83,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nGevulde groene olijven\nOP=OP\n1.99\n190 g\nGevulde groene olijven",
+   "tekst": "GOURMET\n\nGevulde groene olijven\nOP=OP\n1.99\n190 g\nkg = 10.47\nGevulde groene olijven",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1233982_Main_CMS_4_nl_nl_gevulde_groene_olijven_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/gevulde-groene-olijven-1233982.html",
@@ -93,7 +93,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nLuxe kruiden\nOP=OP\n1.99\n70 g\nLuxe kruiden",
+   "tekst": "GOURMET\n\nLuxe kruiden\nOP=OP\n1.99\n70 g\nkg = 28.43\nLuxe kruiden",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1246387_Main_CMS_7_nl_nl_luxe_kruiden_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/luxe-kruiden-1246387.html",
@@ -103,7 +103,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nVinaigrette\nOP=OP\n2.79\n250 ml\nVinaigrette",
+   "tekst": "GOURMET\n\nVinaigrette\nOP=OP\n2.79\n250 ml\nl = 11.16\nVinaigrette",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1238146_main_cms_3_nl_nl_vinaigrette_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/vinaigrette-1238146.html",
@@ -113,7 +113,7 @@
    }
   },
   {
-   "tekst": "Niet verkrijgbaar\n\nGOURMET\n\nOlijfolie\nOP=OP\n3.99\n200 ml\nOlijfolie",
+   "tekst": "Niet verkrijgbaar\n\nGOURMET\n\nOlijfolie\nOP=OP\n3.99\n200 ml\nl = 19.95\nOlijfolie",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1236703_Main_CMS_6_nl_nl_olijfolie_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/olijfolie-1236703.html",
@@ -123,7 +123,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nOlijfolie\nOP=OP\n6.99\n500 ml\nOlijfolie",
+   "tekst": "GOURMET\n\nOlijfolie\nOP=OP\n6.99\n500 ml\nl = 13.98\nOlijfolie",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1244678_main_cms_1_nl_nl_olijfolie_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/olijfolie-1244678.html",
@@ -133,7 +133,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nCompote van cranberry’s\nOP=OP\n1.99\n370-400 g\nkg = 4.98\nCompote van cranberry’s",
+   "tekst": "GOURMET\n\nCompote van cranberry’s\nOP=OP\n1.99\n370-400 g\nCompote van cranberry’s",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1240896_Main_CMS_5_nl_nl_compote_van_cranberry_s_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/compote-van-cranberrys-1240896.html",
@@ -143,7 +143,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nPerziken of peren op siroop\nOP=OP\n1.99\n550 g\nPerziken of peren op siroop",
+   "tekst": "GOURMET\n\nPerziken of peren op siroop\nOP=OP\n1.99\n550 g\nkg = 3.62\nPerziken of peren op siroop",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1246429_Main_CMS_4_nl_nl_perziken_of_peren_op_siroop_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/perziken-of-peren-op-siroop-1246429.html",
@@ -153,7 +153,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nMango-plakjes\nOP=OP\n1.69\n345 g\nMango-plakjes",
+   "tekst": "GOURMET\n\nMango-plakjes\nOP=OP\n1.69\n345 g\nkg = 4.90\nMango-plakjes",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1233992_main_cms_1_nl_nl_mango_plakjes_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/mango-plakjes-1233992.html",
@@ -163,7 +163,7 @@
    }
   },
   {
-   "tekst": "CREMY&SOFT\n\nSpeculaastopping\nOP=OP\n1.99\n300 g\nSpeculaastopping",
+   "tekst": "CREMY&SOFT\n\nSpeculaastopping\nOP=OP\n1.99\n300 g\nkg = 6.63\nSpeculaastopping",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1245790_main_cms_1_nl_nl_speculaastopping_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/speculaastopping-1245790.html",
@@ -183,7 +183,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nSterbroodjes\nOP=OP\n1.99\n315 g\nSterbroodjes",
+   "tekst": "GOURMET\n\nSterbroodjes\nOP=OP\n1.99\n315 g\nkg = 6.32\nSterbroodjes",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1241981_Main_CMS_4_nl_nl_sterbroodjes_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/sterbroodjes-1241981.html",
@@ -193,7 +193,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nRöstisterren\nOP=OP\n1.99\n600 g\nRöstisterren",
+   "tekst": "GOURMET\n\nRöstisterren\nOP=OP\n1.99\n600 g\nkg = 3.32\nRöstisterren",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1235143_main_cms_1_nl_nl_rostisterren_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/rostisterren-1235143.html",
@@ -203,7 +203,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nSneeuwster\nOP=OP\n2.99\n6 porties\nkg = 7.48\nSneeuwster",
+   "tekst": "GOURMET\n\nSneeuwster\nOP=OP\n2.99\n6 porties\nSneeuwster",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1202396_main_cms_2_nl_nl_sneeuwster_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/sneeuwster-1202396.html",
@@ -213,7 +213,7 @@
    }
   },
   {
-   "tekst": "Chocolade kerstman\nOP=OP\n1.29\n110 g\nChocolade kerstman",
+   "tekst": "Chocolade kerstman\nOP=OP\n1.29\n110 g\nkg = 11.73\nChocolade kerstman",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1240250_main_cms_1_nl_nl_chocolade_kerstman_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/chocolade-kerstman-1240250.html",
@@ -223,7 +223,7 @@
    }
   },
   {
-   "tekst": "SEASONS BEST\n\nChocolade figuren\nOP=OP\n1.59\n100 g\nChocolade figuren",
+   "tekst": "SEASONS BEST\n\nChocolade figuren\nOP=OP\n1.59\n100 g\nkg = 15.90\nChocolade figuren",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1240270_Main_CMS_4_nl_nl_chocolade_figuren_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/chocolade-figuren-1240270.html",
@@ -233,7 +233,7 @@
    }
   },
   {
-   "tekst": "SEASONS BEST\n\nMelkchocolade figuren\nOP=OP\n2.59\n200 g\nMelkchocolade figuren",
+   "tekst": "SEASONS BEST\n\nMelkchocolade figuren\nOP=OP\n2.59\n200 g\nkg = 12.95\nMelkchocolade figuren",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1240252_main_cms_1_nl_nl_melkchocolade_figuren_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/melkchocolade-figuren-1240252.html",
@@ -243,7 +243,7 @@
    }
   },
   {
-   "tekst": "SEASONS BEST\n\nChocolade figuren\nOP=OP\n1.99\n125 g\nChocolade figuren",
+   "tekst": "SEASONS BEST\n\nChocolade figuren\nOP=OP\n1.99\n125 g\nkg = 15.92\nChocolade figuren",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1240268_Main_CMS_4_nl_nl_chocolade_figuren_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/chocolade-figuren-1240268.html",
@@ -253,7 +253,7 @@
    }
   },
   {
-   "tekst": "ALDI\n\nMelk- of witte chocolade\n3.29\n150 g\nMelk- of witte chocolade",
+   "tekst": "ALDI\n\nMelk- of witte chocolade\n3.29\n150 g\nkg = 21.93\nMelk- of witte chocolade",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91242064_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/melk-of-witte-chocolade-91242064.html",
@@ -273,7 +273,7 @@
    }
   },
   {
-   "tekst": "SEASONS BEST\n\nGevulde gingerbread hartjes\nOP=OP\n2.49\n300 g\nGevulde gingerbread hartjes",
+   "tekst": "SEASONS BEST\n\nGevulde gingerbread hartjes\nOP=OP\n2.49\n300 g\nkg = 8.30\nGevulde gingerbread hartjes",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1240251_main_cms_1_nl_nl_gevulde_gingerbread_hartjes_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/gevulde-gingerbread-hartjes-1240251.html",
@@ -333,7 +333,7 @@
    }
   },
   {
-   "tekst": "SEASONS BEST\n\nChocoladekerstkransjes\n2.49\n150 g\nChocoladekerstkransjes",
+   "tekst": "SEASONS BEST\n\nChocoladekerstkransjes\n2.49\n150 g\nkg = 16.60\nChocoladekerstkransjes",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1233032_main_cms_14_nl_nl_chocoladekerstkransjes_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/chocoladekerstkransjes-1233032.html",
@@ -343,7 +343,7 @@
    }
   },
   {
-   "tekst": "Chocolademelk lepel\nOP=OP\n0.99\n34 g\nChocolademelk lepel",
+   "tekst": "Chocolademelk lepel\nOP=OP\n0.99\n34 g\nkg = 29.12\nChocolademelk lepel",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1243933_main_cms_3_nl_nl_chocolademelk_lepel_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/chocolademelk-lepel-1243933.html",
@@ -353,7 +353,7 @@
    }
   },
   {
-   "tekst": "Chocobomb\nOP=OP\n1.99\n45 g\nChocobomb",
+   "tekst": "Chocobomb\nOP=OP\n1.99\n45 g\nkg = 44.22\nChocobomb",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91243938_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/chocobomb-91243938.html",
@@ -363,7 +363,7 @@
    }
   },
   {
-   "tekst": "Kinderchampagne\nOP=OP\n2.49\n0.75 l\nKinderchampagne",
+   "tekst": "Kinderchampagne\nOP=OP\n2.49\n0.75 l\nl = 3.32\nKinderchampagne",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91211946_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/kinderchampagne-91211946.html",
@@ -503,7 +503,7 @@
    }
   },
   {
-   "tekst": "Roasted kipfilet\n-11%\n1.99\n2.24\n125 g\nkg = 19.90\nRoasted kipfilet",
+   "tekst": "Roasted kipfilet\n-11%\n1.99\n2.24\n125 g\nkg = 15.92\nRoasted kipfilet",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1200894_main_cms_2_nl_nl_roasted_kipfilet_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/roasted-kipfilet-1200894.html",
@@ -513,7 +513,7 @@
    }
   },
   {
-   "tekst": "GÜLDENHOF OF GUT DREI EICHEN\n\nKipfilet of ham\nOP=OP\n2.49\n200 g\nKipfilet of ham",
+   "tekst": "GÜLDENHOF OF GUT DREI EICHEN\n\nKipfilet of ham\nOP=OP\n2.49\n200 g\nkg = 12.45\nKipfilet of ham",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1229837_main_cms_3_nl_nl_kipfilet_of_ham_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/kipfilet-of-ham-1229837.html",
@@ -533,7 +533,7 @@
    }
   },
   {
-   "tekst": "York-, been- of slagersachterham\nTOT -31%\n1.49\n2.19\n150 g\nYork-, been- of slagersachterham",
+   "tekst": "York-, been- of slagersachterham\nTOT -31%\n1.49\n2.19\n150 g\nkg = 9.93\nYork-, been- of slagersachterham",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91217770_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/york-been-of-slagersachterham-91217770.html",
@@ -573,7 +573,7 @@
    }
   },
   {
-   "tekst": "DAYLICIOUS\n\nHollandse stamppotmaaltijd\nTOT -17%\n3.29\n3.99\n1 kg\nHollandse stamppotmaaltijd",
+   "tekst": "DAYLICIOUS\n\nHollandse stamppotmaaltijd\nTOT -17%\n3.29\n3.99\n1 kg\nkg = 3.29\nHollandse stamppotmaaltijd",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91200454_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/hollandse-stamppotmaaltijd-91200454.html",
@@ -583,7 +583,7 @@
    }
   },
   {
-   "tekst": "MILSANI\n\nOvencamembert\nOP=OP\n2.99\n350 g.\nOvencamembert",
+   "tekst": "MILSANI\n\nOvencamembert\nOP=OP\n2.99\n350 g.\nkg = 8.54\nOvencamembert",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1241503_main_cms_1_nl_nl_ovencamembert_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/ovencamembert-1241503.html",
@@ -593,7 +593,7 @@
    }
   },
   {
-   "tekst": "DAYLICIOUS\n\nKnoflook- of kruidenboter-baguette\n2 VOOR\n1.50\n1.78\n175 g\nKnoflook- of kruidenboter-baguette",
+   "tekst": "DAYLICIOUS\n\nKnoflook- of kruidenboter-baguette\n2 VOOR\n1.50\n1.78\n175 g\nkg = 8.57\nKnoflook- of kruidenboter-baguette",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91200219_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/knoflook-of-kruidenboter-baguette-91200219.html",
@@ -603,7 +603,7 @@
    }
   },
   {
-   "tekst": "ASIA GREEN GARDEN\n\nGyoza's\nOP=OP\n1.99\n150 g\nGyoza's",
+   "tekst": "ASIA GREEN GARDEN\n\nGyoza's\nOP=OP\n1.99\n150 g\nkg = 13.27\nGyoza's",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1234163_main_cms_3_nl_nl_gyoza_s_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/gyozas-1234163.html",
@@ -633,7 +633,7 @@
    }
   },
   {
-   "tekst": "Borrelblokjes\nOP=OP\n2.99\n175 g\nBorrelblokjes",
+   "tekst": "Borrelblokjes\nOP=OP\n2.99\n175 g\nkg = 17.09\nBorrelblokjes",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1227117_main_cms_6_nl_nl_borrelblokjes_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/borrelblokjes-1227117.html",
@@ -693,7 +693,7 @@
    }
   },
   {
-   "tekst": "TASTE OF BRITISH ISLES\n\nScones\nOP=OP\n1.99\n4 stuks, 240 g\nScones",
+   "tekst": "TASTE OF BRITISH ISLES\n\nScones\nOP=OP\n1.99\n4 stuks, 240 g\nkg = 8.29\nScones",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1201116_main_cms_1_nl_nl_scones_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/scones-1201116.html",
@@ -703,7 +703,7 @@
    }
   },
   {
-   "tekst": "GOLDEN BRIDGE\n\nFijne of grove volkoren havermout\nOP=OP\n1.29\n1.50\n1 kg\nFijne of grove volkoren havermout",
+   "tekst": "GOLDEN BRIDGE\n\nFijne of grove volkoren havermout\nOP=OP\n1.29\n1.50\n1 kg\nkg = 1.29\nFijne of grove volkoren havermout",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91229347_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/fijne-of-grove-volkoren-havermout-91229347.html",
@@ -713,7 +713,7 @@
    }
   },
   {
-   "tekst": "DE HETE KETEL\n\nSoep in zak\nTOT -39%\n1.69\n2.79\n570 ml\nSoep in zak",
+   "tekst": "DE HETE KETEL\n\nSoep in zak\nTOT -39%\n1.69\n2.79\n570 ml\nl = 2.96\nSoep in zak",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91215851_Main_CMS_1_nl_nl_soep_in_zak_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/soep-in-zak-91215851.html",
@@ -723,7 +723,7 @@
    }
   },
   {
-   "tekst": "GOURMET\n\nKruiden\nOP=OP\n3.99\n102 g\nKruiden",
+   "tekst": "GOURMET\n\nKruiden\nOP=OP\n3.99\n102 g\nkg = 39.12\nKruiden",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1246492_Main_CMS_4_nl_nl_kruiden_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/kruiden-1246492.html",
@@ -753,7 +753,7 @@
    }
   },
   {
-   "tekst": "PARTY GEBAK\n\nKaneelbroodjes\nOP=OP\n1.69\n8 stuks, 320 g\nKaneelbroodjes",
+   "tekst": "PARTY GEBAK\n\nKaneelbroodjes\nOP=OP\n1.69\n8 stuks, 320 g\nkg = 5.28\nKaneelbroodjes",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1239561_main_cms_1_nl_nl_kaneelbroodjes_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/kaneelbroodjes-1239561.html",
@@ -763,7 +763,7 @@
    }
   },
   {
-   "tekst": "CHOCEUR\n\nCrunchy flakes\nOP=OP\n1.99\n250 g\nCrunchy flakes",
+   "tekst": "CHOCEUR\n\nCrunchy flakes\nOP=OP\n1.99\n250 g\nkg = 7.96\nCrunchy flakes",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91233463_week50?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/crunchy-flakes-91233463.html",
@@ -773,7 +773,7 @@
    }
   },
   {
-   "tekst": "BISCOTTO\n\nChocoladegelaagde speculoos\nOP=OP\n1.79\n162 g.\nChocoladegelaagde speculoos",
+   "tekst": "BISCOTTO\n\nChocoladegelaagde speculoos\nOP=OP\n1.79\n162 g.\nkg = 11.05\nChocoladegelaagde speculoos",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1236110_main_cms_4_nl_nl_chocoladegelaagde_speculoos_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/chocoladegelaagde-speculoos-1236110.html",
@@ -803,7 +803,7 @@
    }
   },
   {
-   "tekst": "TRADER JOE'S\n\nGeroosterde en gekaramelliseerde amandelen\nOP=OP\n1.89\n200 g\nGeroosterde en gekaramelliseerde amandelen",
+   "tekst": "TRADER JOE'S\n\nGeroosterde en gekaramelliseerde amandelen\nOP=OP\n1.89\n200 g\nkg = 9.45\nGeroosterde en gekaramelliseerde amandelen",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1240885_main_cms_1_nl_nl_geroosterde_en_gekaramelliseerde_amandelen_cw01_2024?bfc=on&wid=768&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/geroosterde-en-gekaramelliseerde-amandelen-1240885.html",
@@ -823,7 +823,7 @@
    }
   },
   {
-   "tekst": "BARISSIMO\n\nBio & origin koffiebonen\nOP=OP\n13.99\n1 kg\nBio & origin koffiebonen",
+   "tekst": "BARISSIMO\n\nBio & origin koffiebonen\nOP=OP\n13.99\n1 kg\nkg = 13.99\nBio & origin koffiebonen",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91230284_Main_CMS_4_nl_nl_bio_en_origin_koffiebonen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/bio-en-origin-koffiebonen-91230284.html",
@@ -853,7 +853,7 @@
    }
   },
   {
-   "tekst": "QUELLBRUNN\n\nWater met smaak 6-pack\n-16%\n2.39\n2.85\n6x0.5 l\nWater met smaak 6-pack",
+   "tekst": "QUELLBRUNN\n\nWater met smaak 6-pack\n-16%\n2.39\n2.85\n6x0.5 l\nl = 0.80\nWater met smaak 6-pack",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91201517_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/water-met-smaak-6-pack-91201517.html",
@@ -863,7 +863,7 @@
    }
   },
   {
-   "tekst": "RIO D'ORO\n\nWinterpunch\nOP=OP\n1.99\n1.5 l\nWinterpunch",
+   "tekst": "RIO D'ORO\n\nWinterpunch\nOP=OP\n1.99\n1.5 l\nl = 1.33\nWinterpunch",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1229685_main_cms_2_nl_nl_winterpunch_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/winterpunch-1229685.html",
@@ -873,7 +873,7 @@
    }
   },
   {
-   "tekst": "MAYNARD’S\n\nRuby of witte port\nOP=OP\n5.99\n0.5 l\nRuby of witte port",
+   "tekst": "MAYNARD’S\n\nRuby of witte port\nOP=OP\n5.99\n0.5 l\nl = 11.98\nRuby of witte port",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91228381_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/ruby-of-witte-port-91228381.html",
@@ -883,7 +883,7 @@
    }
   },
   {
-   "tekst": "STEENBRUGGE\n\nSpeciaalbier 4-pack\n-40 CENT\n3.99\n4.39\n4x330 ml\nSpeciaalbier 4-pack",
+   "tekst": "STEENBRUGGE\n\nSpeciaalbier 4-pack\n-40 CENT\n3.99\n4.39\n4x330 ml\nl = 3.02\nSpeciaalbier 4-pack",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91224829_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/speciaalbier-4-pack-91224829.html",
@@ -893,8 +893,8 @@
    }
   },
   {
-   "tekst": "SCHULTENBRÄU\n\nBockbier\nOP=OP\n0.99\n330 ml\nBockbier",
-   "img": "https://s7g10.scene7.com/is/image/aldinord/product_1244767_main_cms_1_nl_nl_bockbier_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
+   "tekst": "SCHULTENBRÄU\n\nBockbier\n0.99\n330 ml\nl = 3.00\nBockbier",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/kerstspecial2026/Nieuw/Product_1244767_Main_CMS_1_nl_nl_bockbier_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/bockbier-1244767.html",
    "sectie": "Speciaalbier 4-pack",
@@ -923,7 +923,7 @@
    }
   },
   {
-   "tekst": "POWER FORCE\n\nDikbleek eucalyptus\nOP=OP\n0.69\n750 ml\nDikbleek eucalyptus",
+   "tekst": "POWER FORCE\n\nDikbleek eucalyptus\nOP=OP\n0.69\n750 ml\nl = 0.92\nDikbleek eucalyptus",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1207152_main_cms_2_nl_nl_dikbleek_eucalyptus_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/dikbleek-eucalyptus-1207152.html",
@@ -993,7 +993,7 @@
    }
   },
   {
-   "tekst": "Extra mager rundergehakt\nOP=OP\n9.99\n750 g\nExtra mager rundergehakt",
+   "tekst": "Extra mager rundergehakt\nOP=OP\n9.99\n750 g\nkg = 13.32\nExtra mager rundergehakt",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1245118_main_cms_6_nl_nl_extra_mager_rundergehakt_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/extra-mager-rundergehakt-1245118.html",
@@ -1013,7 +1013,7 @@
    }
   },
   {
-   "tekst": "Gehaktschnitzels\nOP=OP\n1.49\n2 stuks, 200 g\nGehaktschnitzels",
+   "tekst": "Gehaktschnitzels\nOP=OP\n1.49\n2 stuks, 200 g\nkg = 7.45\nGehaktschnitzels",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91235171_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/gehaktschnitzels-91235171.html",
@@ -1033,7 +1033,7 @@
    }
   },
   {
-   "tekst": "GUT DREI EICHEN\n\nThüringer braadworsten\nOP=OP\n6.49\n1 kg\nThüringer braadworsten",
+   "tekst": "GUT DREI EICHEN\n\nThüringer braadworsten\nOP=OP\n6.49\n1 kg\nkg = 6.49\nThüringer braadworsten",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1229956_main_cms_10_nl_nl_thuringer_braadworsten_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/thuringer-braadworsten-1229956.html",
@@ -1043,7 +1043,7 @@
    }
   },
   {
-   "tekst": "Gehaktballen\n4.99\n480 g\nGehaktballen",
+   "tekst": "Gehaktballen\n4.99\n480 g\nkg = 10.40\nGehaktballen",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1244075_main_cms_1_nl_nl_gehaktballen_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/gehaktballen-1244075.html",
@@ -1063,7 +1063,7 @@
    }
   },
   {
-   "tekst": "Gemarineerde zalmfilets\nOP=OP\n5.79\n2 stuks, 250 g\nGemarineerde zalmfilets",
+   "tekst": "Gemarineerde zalmfilets\nOP=OP\n5.79\n2 stuks, 250 g\nkg = 23.16\nGemarineerde zalmfilets",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1203643_main_cms_2_nl_nl_gemarineerde_zalmfilets_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/gemarineerde-zalmfilets-1203643.html",
@@ -1083,7 +1083,7 @@
    }
   },
   {
-   "tekst": "CAMPINA\n\nMagere of volle kwark\nOP=OP\n1.49\n500 g\nMagere of volle kwark",
+   "tekst": "CAMPINA\n\nMagere of volle kwark\nOP=OP\n1.49\n500 g\nkg = 2.98\nMagere of volle kwark",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91225667_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/magere-of-volle-kwark-91225667.html",
@@ -1113,7 +1113,7 @@
    }
   },
   {
-   "tekst": "CALVÉ\n\nSaus\nOP=OP\n1.49\n250 ml\nSaus",
+   "tekst": "CALVÉ\n\nSaus\nOP=OP\n1.49\n250 ml\nl = 5.96\nSaus",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91238361_Main_CMS_3_nl_nl_saus_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/saus-91238361.html",
@@ -1153,7 +1153,7 @@
    }
   },
   {
-   "tekst": "TOPKING\n\nKaastengels\nOP=OP\n2.99\n10 stuks, 150 g\nKaastengels",
+   "tekst": "TOPKING\n\nKaastengels\nOP=OP\n2.99\n10 stuks, 150 g\nkg = 19.93\nKaastengels",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91236760_Main_CMS_1_nl_nl_kaastengels_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/kaastengels-91236760.html",
@@ -1163,7 +1163,7 @@
    }
   },
   {
-   "tekst": "OLA\n\nViennetta\nOP=OP\n0.89\n650 ml\nViennetta",
+   "tekst": "OLA\n\nViennetta\nOP=OP\n0.89\n650 ml\nl = 1.37\nViennetta",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91224279_Main_CMS_1_nl_nl_viennetta_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/viennetta-91224279.html",
@@ -1173,7 +1173,7 @@
    }
   },
   {
-   "tekst": "Toffifee kerst\nOP=OP\n4.49\n375 g\nToffifee kerst",
+   "tekst": "Toffifee kerst\nOP=OP\n4.49\n375 g\nkg = 11.97\nToffifee kerst",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1243279_main_cms_1_nl_nl_toffifee_kerst_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/toffifee-kerst-1243279.html",
@@ -1183,7 +1183,7 @@
    }
   },
   {
-   "tekst": "TYRRELLS\n\nChips\nOP=OP\n1.89\n150 g\nChips",
+   "tekst": "TYRRELLS\n\nChips\nOP=OP\n1.89\n150 g\nkg = 12.60\nChips",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91243911_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/chips-91243911.html",
@@ -1203,7 +1203,7 @@
    }
   },
   {
-   "tekst": "TUC\n\nMini-bites\nOP=OP\n0.99\n100 g\nMini-bites",
+   "tekst": "TUC\n\nMini-bites\nOP=OP\n0.99\n100 g\nkg = 9.90\nMini-bites",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91237818_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/mini-bites-91237818.html",
@@ -1213,7 +1213,7 @@
    }
   },
   {
-   "tekst": "DOUWE EGBERTS\n\nFilterkoffie\nOP=OP\n6.49\n500 g\nFilterkoffie",
+   "tekst": "DOUWE EGBERTS\n\nFilterkoffie\nOP=OP\n6.49\n500 g\nkg = 12.98\nFilterkoffie",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91207709_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/filterkoffie-91207709.html",
@@ -1233,7 +1233,7 @@
    }
   },
   {
-   "tekst": "Coca-Cola\nOP=OP\n1.49\n1l\nCoca-Cola",
+   "tekst": "Coca-Cola\nOP=OP\n1.49\n1l\nl = 1.49\nCoca-Cola",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1238297_main_cms_11_nl_nl_coca_cola_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/coca-cola-1238297.html",
@@ -1243,7 +1243,7 @@
    }
   },
   {
-   "tekst": "LIPTON\n\nIce tea\nTOT -50%\n1.69\n3.39\n1.5 l\nIce tea",
+   "tekst": "LIPTON\n\nIce tea\nTOT -50%\n1.69\n3.39\n1.5 l\nl = 1.13\nIce tea",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91216190_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/ice-tea-91216190.html",
@@ -1263,7 +1263,7 @@
    }
   },
   {
-   "tekst": "DOVE\n\nDeodorant\nTOT -54%\n1.99\n4.39\n150 ml\n= 1.99\nDeodorant",
+   "tekst": "DOVE\n\nDeodorant\nTOT -54%\n1.99\n4.39\n150 ml\nl = 13.27\nDeodorant",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91216616_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/deodorant-91216616.html",
@@ -1283,7 +1283,7 @@
    }
   },
   {
-   "tekst": "UNICURA\n\nHandzeep\nOP=OP\n1.49\n250 ml\nHandzeep",
+   "tekst": "UNICURA\n\nHandzeep\nOP=OP\n1.49\n250 ml\nl = 5.96\nHandzeep",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91225426_Main_CMS_3_nl_nl_handzeep_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/handzeep-91225426.html",
@@ -1593,7 +1593,7 @@
    }
   },
   {
-   "tekst": "Mini-komkommers\nOP=OP\n1.49\n500 g\nMini-komkommers",
+   "tekst": "Mini-komkommers\nOP=OP\n1.49\n500 g\nkg = 2.98\nMini-komkommers",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1243511_main_cms_1_nl_nl_mini_komkommers_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/mini-komkommers-1243511.html",
@@ -1613,7 +1613,7 @@
    }
   },
   {
-   "tekst": "Gemarineerde slavinken\n-21%\n2.99\n3.79\n4 stuks, 400 g\nGemarineerde slavinken",
+   "tekst": "Gemarineerde slavinken\n-21%\n2.99\n3.79\n4 stuks, 400 g\nkg = 7.48\nGemarineerde slavinken",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1243405_main_cms_1_nl_nl_gemarineerde_slavinken_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/gemarineerde-slavinken-1243405.html",
@@ -1643,7 +1643,7 @@
    }
   },
   {
-   "tekst": "DAYLICIOUS\n\nPannenkoeken\n-25%\n1.49\n1.99\nInhoud: 8 stuks, 600 g\nPannenkoeken",
+   "tekst": "DAYLICIOUS\n\nPannenkoeken\n-25%\n1.49\n1.99\nInhoud: 8 stuks, 600 g\nkg = 2.48\nPannenkoeken",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1218663_main_cms_4_nl_nl_pannenkoeken_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/pannenkoeken-1218663.html",
@@ -1653,7 +1653,7 @@
    }
   },
   {
-   "tekst": "UNOX\n\nRagout champignon of kip\nOP=OP\n1.79\n400 g\nRagout champignon of kip",
+   "tekst": "UNOX\n\nRagout champignon of kip\nOP=OP\n1.79\n400 g\nkg = 4.48\nRagout champignon of kip",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91240076_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/ragout-champignon-of-kip-91240076.html",
@@ -1683,7 +1683,7 @@
    }
   },
   {
-   "tekst": "HERO\n\nDessertsaus\nOP=OP\n1.49\n125 ml\nDessertsaus",
+   "tekst": "HERO\n\nDessertsaus\nOP=OP\n1.49\n125 ml\nl = 11.92\nDessertsaus",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91245791_Main_CMS_2_nl_nl_dessertsaus_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/dessertsaus-91245791.html",
@@ -1693,7 +1693,7 @@
    }
   },
   {
-   "tekst": "TROLLI\n\nKerstmix\nOP=OP\n1.89\n10x200 g\nKerstmix",
+   "tekst": "TROLLI\n\nKerstmix\nOP=OP\n1.89\n10x200 g\nkg = 0.95\nKerstmix",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1243914_main_cms_1_nl_nl_kerstmix_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/kerstmix-1243914.html",
@@ -1773,7 +1773,7 @@
    }
   },
   {
-   "tekst": "APPELSIENTJE\n\n100% sap\nOP=OP\n1.99\n1 l\n100% sap",
+   "tekst": "APPELSIENTJE\n\n100% sap\nOP=OP\n1.99\n1 l\nl = 1.99\n100% sap",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91239584_Main_CMS_2_nl_nl_100_sap_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/100percent-sap-91239584.html",
@@ -1783,7 +1783,7 @@
    }
   },
   {
-   "tekst": "OCEAN SPRAY\n\nCranberrydrink\nOP=OP\n1.79\n1 l\nCranberrydrink",
+   "tekst": "OCEAN SPRAY\n\nCranberrydrink\nOP=OP\n1.79\n1 l\nl = 1.79\nCranberrydrink",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91243631_Main_CMS_2_nl_nl_cranberrydrink_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/cranberrydrink-91243631.html",
@@ -1793,7 +1793,7 @@
    }
   },
   {
-   "tekst": "GUINNESS\n\nDraught stout\nOP=OP\n1.99\n440 ml\nDraught stout",
+   "tekst": "GUINNESS\n\nDraught stout\nOP=OP\n1.99\n440 ml\nl = 4.52\nDraught stout",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1245449_main_cms_1_nl_nl_draught_stout_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/draught-stout-1245449.html",
@@ -1803,7 +1803,7 @@
    }
   },
   {
-   "tekst": "HEINEKEN\n\nPremium pilsener 6-pack\nOP=OP\n5.99\n6x0.5 l\nPremium pilsener 6-pack",
+   "tekst": "HEINEKEN\n\nPremium pilsener 6-pack\nOP=OP\n5.99\n6x0.5 l\nl = 2.00\nPremium pilsener 6-pack",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1245448_main_cms_3_nl_nl_premium_pilsener_6_pack_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/premium-pilsener-6-pack-1245448.html",
@@ -1813,7 +1813,7 @@
    }
   },
   {
-   "tekst": "SMIRNOFF OF JOHNNY WALKER\n\nCrush of whisky cola\nVANAF\n2.49\n250 ml\nCrush of whisky cola",
+   "tekst": "SMIRNOFF OF JOHNNY WALKER\n\nCrush of whisky cola\nVANAF\n2.49\n250 ml\nl = 9.96\nCrush of whisky cola",
    "img": "https://s7g10.scene7.com/is/image/aldinord/91245987_week50?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/crush-of-whisky-cola-91245987.html",
@@ -1823,7 +1823,7 @@
    }
   },
   {
-   "tekst": "Destop turbo\nOP=OP\n2.99\n500 ml\nDestop turbo",
+   "tekst": "Destop turbo\nOP=OP\n2.99\n500 ml\nl = 5.98\nDestop turbo",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1243680_Main_CMS_1_nl_nl_destop_turbo_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/destop-turbo-1243680.html",
@@ -1903,7 +1903,7 @@
    }
   },
   {
-   "tekst": "Vogelvoederschijf\nOP=OP\n2.99\n460 g\nkg = 6.64\nVogelvoederschijf",
+   "tekst": "Vogelvoederschijf\nOP=OP\n2.99\n460 g\nkg = 6.50\nVogelvoederschijf",
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_1230997_Main_CMS_3_nl_nl_vogelvoederschijf_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/vogelvoederschijf-1230997.html",
@@ -1923,7 +1923,7 @@
    }
   },
   {
-   "tekst": "Wintervoedselpakket\nOP=OP\n2.99\n600 g- 1 kg.\nkg = 2.99\nWintervoedselpakket",
+   "tekst": "Wintervoedselpakket\nOP=OP\n2.99\n600 g- 1 kg.\nWintervoedselpakket",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1238711_main_cms_12_nl_nl_wintervoedselpakket_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/wintervoedselpakket-1238711.html",
@@ -2193,7 +2193,7 @@
    }
   },
   {
-   "tekst": "DECOCRAFT\n\nEffectspray\nOP=OP\n3.99\n400 ml\nEffectspray",
+   "tekst": "DECOCRAFT\n\nEffectspray\nOP=OP\n3.99\n400 ml\nl = 9.98\nEffectspray",
    "img": "https://s7g10.scene7.com/is/image/aldinord/product_1245827_main_cms_5_nl_nl_effectspray_cw01_2024?bfc=on&wid=1440&fmt=webp-alpha",
    "alt": "",
    "href": "https://www.aldi.nl/product/effectspray-1245827.html",
