@@ -1,6 +1,6 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 160,
+ "aantal": 166,
  "kaarten": [
   {
    "tekst": "1+1 gratis\nAlle Crosta Mollica\nBijv. Pizza Stromboli, 2 dozen à 447 gram van 12.98 voor 6.49.\n t/m 15 dec\n6.\n49\n12.98",
@@ -43,11 +43,41 @@
    }
   },
   {
+   "tekst": "3 voor 2.50\nKies & Mix Feestelijk PLUS Mini stollen\n t/m 5 jan\n2.\n50\n2.97 - 3.57",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_209_M/f04faad339ceaf4b0dc197e7fc136d40/4457_209.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4457-209",
+   "sectie": "Kerst",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "2 voor 5.99\nFeestelijk PLUS (Kies & Mix) Mousse\n t/m 19 jan\n5.\n99\n7.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_163_M/baf40a7861654ec3d97104c4be68031f/4459_163.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4459-163",
+   "sectie": "Kies & Mix Feestelijk PLUS Mini stollen",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "PLUS Watermeloen eetrijp\nPer 1 st\n1.\n99\n3.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/828703_M/82fcae0450476adfe0ad9fc396bfc312/828703.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "PLUS Watermeloen eetrijp",
+   "href": "https://www.plus.nl/product/plus-watermeloen-eetrijp-stuk-1-st-828703",
+   "sectie": "Aardappelen, groente, fruit",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "Kanzi, Pink lady en Cosmic crisp Handappels\n2.\n49\n3.19 - 3.49",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_183_M/3470729518d93c57cf73d7ea1e81f519/4459_183.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4459-183",
-   "sectie": "Aardappelen, groente, fruit",
+   "sectie": "PLUS Watermeloen eetrijp",
    "attrs": {
     "data-container": ""
    }
@@ -353,7 +383,7 @@
    }
   },
   {
-   "tekst": "500 gram 4.99\nPLUS Varkensfiletrollade gekruid\nPer 750 gram\n6.\n46\n9.99",
+   "tekst": "500 gram 4.99\nPLUS Varkensfiletrollade gekruid\nPer 750 gram\n7.\n48\n9.99",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/797955_M/5497c77a4d24737cd42adf0037fe8acf/797955.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "PLUS Boerentrots Beter leven Varkensfiletrollade gekruid Kg 750 GR",
    "href": "https://www.plus.nl/product/plus-varkensfiletrollade-gekruid-kg-750-g-797955",
@@ -553,16 +583,6 @@
    }
   },
   {
-   "tekst": "2 voor 5.99\nFeestelijk PLUS (Kies & Mix) Mousse\n t/m 19 jan\n5.\n99\n7.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_163_M/baf40a7861654ec3d97104c4be68031f/4459_163.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4459-163",
-   "sectie": "PLUS Kies & Mix Toetjes Italiaanse stijl",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "1+1 gratis\nAlle Koopmans Bakmixen\nBijv. Fijne cake bakmix\n1.\n89\n3.78",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_113_M/74442da3869bda3b9f0182a5b2f99719/4459_113.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
@@ -653,7 +673,7 @@
    }
   },
   {
-   "tekst": "2 voor 6.00\nPLUS Korenlanders Kies & Mix Koek, cake en chocolade\n t/m 12 jan\n6.\n00\n6.38 - 7.98",
+   "tekst": "2 voor 6.00\nPLUS Korenlanders Kies & Mix Koek, cake en chocolade\n t/m 19 jan\n6.\n00\n6.38 - 7.98",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4456_146_M/9c38efb160aa9a0fa87d481f43701215/4456_146.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4456-146",
@@ -678,16 +698,6 @@
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-200",
    "sectie": "PLUS Kies & Mix Mini gebakjes",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "3 voor 2.50\nKies & Mix Feestelijk PLUS Mini stollen\n t/m 5 jan\n2.\n50\n2.97 - 3.57",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_209_M/f04faad339ceaf4b0dc197e7fc136d40/4457_209.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4457-209",
-   "sectie": "PLUS Kies & Mix American Bakery Cookies, vanille- of chocolade muffins",
    "attrs": {
     "data-container": ""
    }
@@ -943,11 +953,61 @@
    }
   },
   {
+   "tekst": "Les Etoiles de Doisy Sauternes\nPer 375 ml\n13.\n49\n17.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183897_M/8f1a813027f44e1fe1a2bb8971a3a929/183897.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Les Etoiles de Doisy Sauternes",
+   "href": "https://www.plus.nl/product/les-etoiles-de-doisy-sauternes-fles-375-ml-183897",
+   "sectie": "Bacardi Rum, Smirnoff en Wyborowa Vodka",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Heritage de Chasse Haut Medoc\nPer 750 ml\n9.\n99\n13.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183900_M/dc60d1a2978b61aca126bc695be1017e/183900.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Heritage de Chasse Haut Medoc",
+   "href": "https://www.plus.nl/product/heritage-de-chasse-haut-medoc-fles-750-ml-183900",
+   "sectie": "Les Etoiles de Doisy Sauternes",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Colò Primitivo Puglia IGP velvet\nPer 750 ml\n8.\n99\n11.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183903_M/ebed1b433b680344905262c26ffbb4e4/183903.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Colò Primitivo Puglia IGP velvet",
+   "href": "https://www.plus.nl/product/colo-primitivo-puglia-igp-velvet-fles-750-ml-183903",
+   "sectie": "Heritage de Chasse Haut Medoc",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Chateau de l'Horte Blanquette de Limoux brut\nPer 750 ml\n8.\n99\n11.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183906_M/10d6e76c036d2e3200bcbc8630321f98/183906.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Chateau de l'Horte Blanquette de Limoux brut",
+   "href": "https://www.plus.nl/product/chateau-de-l-horte-blanquette-de-limoux-brut-fles-750-ml-183906",
+   "sectie": "Colò Primitivo Puglia IGP velvet",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Villa Belvedere Amarone della Valpolicella DOCG\nPer 750 ml\n9.\n99\n13.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/598079_M/b3dae2495c4e2f274375ad2b8b2348dd/598079.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/product/villa-belvedere-amarone-della-valpolicella-docg-fles-750-ml-598079",
+   "sectie": "Chateau de l'Horte Blanquette de Limoux brut",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "7.00 korting\nJack Daniels Tennessee\nPer 1000 ml\nBekijk beschikbaarheid\n33.\n99\n40.99",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/326489_M/51efad2c4e800c9c3ce369d9152638f9/326489.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/product/jack-daniels-tennessee-fles-1000-ml-326489",
-   "sectie": "Bacardi Rum, Smirnoff en Wyborowa Vodka",
+   "sectie": "Villa Belvedere Amarone della Valpolicella DOCG",
    "attrs": {
     "data-container": ""
    }
@@ -984,7 +1044,7 @@
   },
   {
    "tekst": "1.00 korting\nWijn top 5 December\nBijv. Chardonnay Barrel Reserve\n t/m 31 dec\n7.\n99\n8.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_176_M/106b6643f50a5dd728887c53616ca3e2/4457_176.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_176_M/a8fffef065f43f849505f77d6f8c3d93/4457_176.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-176",
    "sectie": "Wijn van de maand December Chateau de l'Horte Reservé Spéciale",
@@ -1025,7 +1085,7 @@
   {
    "tekst": "10 % korting\nLarnaudie Cuisse de canard\nPer 1240 g\n17.\n99\n19.99",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/408615_M/7446b65658128aba245ccfb7ce6c2f4e/408615.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
+   "alt": "Larnaudie Cuisse de canard",
    "href": "https://www.plus.nl/product/larnaudie-cuisse-de-canard-doos-1240-g-408615",
    "sectie": "Sauzen, soepen, conserven, smaakmakers",
    "attrs": {
@@ -1433,7 +1493,7 @@
    }
   },
   {
-   "tekst": "OP=OP\nPage Compleet Schoon en Sensitive\n7.\n99\n16.99",
+   "tekst": "OP=OP\nPage Compleet Schoon en Sensitive\n6.\n99\n16.99",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/26aOs1fv2z2zoGeM5jfKFn/0194ab25844de983cd83e76039605054/PLUS_Glazen-2025_APP_2-Zegels_Retina.png?h=50",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4459-69",

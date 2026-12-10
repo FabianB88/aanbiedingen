@@ -1,7 +1,127 @@
 {
  "url": "https://www.aldi-sued.de/de/angebote.html",
- "aantal": 45,
+ "aantal": 57,
  "kaarten": [
+  {
+   "tekst": "ALDI\n\nÄpfel süß-säuerlich 1 kg\n\n1,59 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1b68ee54-e786-4c10-a7b9-d07d6958bcdc/pfel%20ssuerlich%201%20kg",
+   "alt": "Äpfel süß-säuerlich 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/aldi-aepfel-suess-saeuerlich-1-kg-000000000000778363",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nTrauben hell, kernlos 500 g\n\n500 g\n\n(4,38 €/1 kg)\n\n2,19 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/83467011-b5d6-4500-9984-e125bd787924/Trauben%20hell%20kernlos%20500%20g",
+   "alt": "Trauben hell, kernlos 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-trauben-hell-kernlos-500-g-000000000000228798",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nRiesen-Orangen 4 kg\n\n4 kg\n\n(1,25 €/1 kg)\n\n4,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/fa84055b-1dd7-4dde-b359-2bea01832350/RiesenOrangen%204%20kg",
+   "alt": "Riesen-Orangen 4 kg",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-riesen-orangen-4-kg-000000000000230816",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nMaronen 500 g\n\n500 g\n\n(4,98 €/1 kg)\n\n2,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/20be20a2-a361-4347-8a0f-4360671cd711/Maronen%20500%20g",
+   "alt": "Maronen 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-maronen-500-g-000000000000287025",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kühlung\n\nGOLDEN SEAFOOD\n\nNorwegische Lachsfiletportionen 500 g\n\n500 g\n\n(14,98 €/1 kg)\n\nSpare 21 %\n7,49 €²9,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/9d5b1590-e5a9-4814-acbb-07ae1b67cd8e/Norwegische%20Lachsfiletportionen%20500%20g",
+   "alt": "Norwegische Lachsfiletportionen 500 g",
+   "href": "https://www.aldi-sued.de/produkt/golden-seafood-norwegische-lachsfiletportionen-500-g-000000000000211003",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kühlung\n\nBIO\n\nBio-Rinder-Gulasch 400 g\n\n400 g\n\n(14,98 €/1 kg)\n\nSpare 23 %\n5,99 €²7,79 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/3de6dab8-6562-428f-94a8-d17a85a7697d/BioRinderGulasch%20400%20g",
+   "alt": "Bio-Rinder-Gulasch 400 g",
+   "href": "https://www.aldi-sued.de/produkt/bio-bio-rinder-gulasch-400-g-000000000000211573",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Zespri Kiwi grün, Stück\n\n0,24 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e697bf8d-5778-4f0e-9bb3-6c5f26ad8558/Zespri%20Kiwi%20grn%20Stck",
+   "alt": "Zespri Kiwi grün, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-zespri-kiwi-gruen-stueck-000000000000229338",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Gurke, Stück\n\n0,59 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/93273ca9-ede9-40c6-ab4b-b9f1033e5819/Gurke%20Stck",
+   "alt": "Gurke, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-gurke-stueck-000000000000229921",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Erdbeeren 250 g\n\n250 g\n\n(11,16 €/1 kg)\n\n2,79 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1ae4debe-aeca-4b5d-8fc9-9c7eceaf5c78/Erdbeeren%20250%20g",
+   "alt": "Erdbeeren 250 g",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-erdbeeren-250-g-000000000000230398",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kleine Schätze Zitronen, Stück\n\n0,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/74e90d29-4d59-4d78-b28d-c6999e3e3c7a/Kleine%20Schtze%20Zitronen%20Stck",
+   "alt": "Kleine Schätze Zitronen, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-kleine-schaetze-zitronen-stueck-000000000000230672",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Paprika rot, lose\n\n3,49 €/1 kg",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1babcf21-3da8-4f8a-8b09-521e85099b2d/Paprika%20rot%20lose",
+   "alt": "Paprika rot, lose",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-paprika-rot-lose-000000000000230741",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "ALDI DE\n\nSuppengemüse 800 g\n\n800 g\n\n(1,61 €/1 kg)\n\nSpare 35 %\n1,29 €²1,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/34f3fa36-6ee1-4d1a-bb9e-3becf6dc490d/Suppengemse%20800%20g",
+   "alt": "Suppengemüse 800 g",
+   "href": "https://www.aldi-sued.de/produkt/aldi-de-suppengemuese-800-g-000000000000231324",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
   {
    "tekst": "Verfügbar seit 07.12.2026\n\nSYLVIE MEIS\n\nDamen Loungewear-Set, Creme, S 36/38\n\n24,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/60868da2-b66b-4fd2-af23-d11f94534b14/Damen%20LoungewearSet%20Creme%20S%203638",
@@ -123,7 +243,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\nAktion\n\nSODASTREAM\n\nWassersprudler Crystal\n\n59,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\nAktion\n\nSODASTREAM\n\nWassersprudler Crystal\n\n59,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/4eb2fa14-d919-4c8f-8e3c-b46433c6e0fe/Wassersprudler%20Crystal",
    "alt": "Wassersprudler Crystal",
    "href": "https://www.aldi-sued.de/produkt/sodastream-wassersprudler-crystal-000000000000607067",
@@ -133,7 +253,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nBAUHN\n\nPremium Over-Ear-Kopfhörer, Schwarz\n\n14,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nBAUHN\n\nPremium Over-Ear-Kopfhörer, Schwarz\n\n14,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/d6fd6aee-0c5f-4060-9669-6ff1764bb648/Premium%20OverEarKopfhrer%20Schwarz",
    "alt": "Premium Over-Ear-Kopfhörer, Schwarz",
    "href": "https://www.aldi-sued.de/produkt/bauhn-premium-over-ear-kopfhoerer-schwarz-000000000753263001",
@@ -143,7 +263,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nSEVERIN\n\nStaubsauger mit Beutel\n\n89,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nSEVERIN\n\nStaubsauger mit Beutel\n\n89,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c2b00e8f-b62d-4b8e-91ff-54cbb2e632a4/Staubsauger%20mit%20Beutel",
    "alt": "Staubsauger mit Beutel",
    "href": "https://www.aldi-sued.de/produkt/severin-staubsauger-mit-beutel-000000000000756944",
@@ -153,7 +273,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nUP2FASHION MEN\n\nMerino-Pullover, Herren, Schwarz, M\n\n17,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nUP2FASHION MEN\n\nMerino-Pullover, Herren, Schwarz, M\n\n17,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/daf1651a-53b7-4d58-9c0e-e1821dc8273f/MerinoPullover%20Herren%20Schwarz%20M",
    "alt": "Merino-Pullover, Herren, Schwarz, M",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-men-merino-pullover-herren-schwarz-m-000000000739808001",
@@ -163,7 +283,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nPOKÉMON\n\nPokemon Plüsch Rucksack, Pikachu\n\n14,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nPOKÉMON\n\nPokemon Plüsch Rucksack, Pikachu\n\n14,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/82faa461-279e-4bc2-94b4-169b7e82906d/Pokemon%20Plsch%20Rucksack%20Pikachu",
    "alt": "Pokemon Plüsch Rucksack, Pikachu",
    "href": "https://www.aldi-sued.de/produkt/pokemon-pokemon-pluesch-rucksack-pikachu-000000000747618001",
@@ -173,7 +293,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nBAUHN\n\nKaraoke-Lautsprecher-Set, Schwarz\n\n11,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nBAUHN\n\nKaraoke-Lautsprecher-Set, Schwarz\n\n11,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c531bd66-fbc6-4dfb-b6e6-f03dd04da472/KaraokeLautsprecherSet%20Schwarz",
    "alt": "Karaoke-Lautsprecher-Set, Schwarz",
    "href": "https://www.aldi-sued.de/produkt/bauhn-karaoke-lautsprecher-set-schwarz-000000000751990001",
@@ -183,7 +303,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nUP2FASHION WOMEN\n\nWinter-Accessoires 3er-Set, Damen, Weiß\n\n9,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nUP2FASHION WOMEN\n\nWinter-Accessoires 3er-Set, Damen, Weiß\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/460aa1b6-08b3-4b24-a86e-21e83075f5d5/WinterAccessoires%203erSet%20Damen%20Wei",
    "alt": "Winter-Accessoires 3er-Set, Damen, Weiß",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-women-winter-accessoires-3er-set-damen-weiss-000000000755937002",
@@ -193,7 +313,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nUP2FASHION BASICS\n\nPantoffeln, Herren, Braun, 41\n\n7,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nUP2FASHION BASICS\n\nPantoffeln, Herren, Braun, 41\n\n7,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c12377e2-6969-4764-833b-78cd50fbe3c3/Pantoffeln%20Herren%20Braun%2041",
    "alt": "Pantoffeln, Herren, Braun, 41",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-basics-pantoffeln-herren-braun-41-000000000761641011",
@@ -203,7 +323,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nMitnehm-/Knautsch-Soundbücher, Mit Tieren\n\n4,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nMitnehm-/Knautsch-Soundbücher, Mit Tieren\n\n4,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/756fd309-df12-438c-9617-c0e0aa924969/MitnehmKnautschSoundbcher%20Mit%20Tieren",
    "alt": "Mitnehm-/Knautsch-Soundbücher, Mit Tieren",
    "href": "https://www.aldi-sued.de/produkt/no-brand-mitnehm-knautsch-soundbuecher-mit-tieren-000000000766679001",
@@ -213,7 +333,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 10.12.2026\n\nMATTEL\n\nWeihnachts-Spielzeug, MTruck 1:64\n\n4,99 €¹",
+   "tekst": "Verfügbar seit 10.12.2026\n\nMATTEL\n\nWeihnachts-Spielzeug, MTruck 1:64\n\n4,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/ad96015a-2760-4611-ab8e-38ef7211ca15/WeihnachtsSpielzeug%20MTruck%20164",
    "alt": "Weihnachts-Spielzeug, MTruck 1:64",
    "href": "https://www.aldi-sued.de/produkt/mattel-weihnachts-spielzeug-mtruck-1-64-000000000790874001",
