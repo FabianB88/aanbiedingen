@@ -3,46 +3,6 @@
  "aantal": 57,
  "kaarten": [
   {
-   "tekst": "ALDI\n\nÄpfel süß-säuerlich 1 kg\n\n1,59 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1b68ee54-e786-4c10-a7b9-d07d6958bcdc/pfel%20ssuerlich%201%20kg",
-   "alt": "Äpfel süß-säuerlich 1 kg",
-   "href": "https://www.aldi-sued.de/produkt/aldi-aepfel-suess-saeuerlich-1-kg-000000000000778363",
-   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "NATUR LIEBLINGE\n\nTrauben hell, kernlos 500 g\n\n500 g\n\n(4,38 €/1 kg)\n\n2,19 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/83467011-b5d6-4500-9984-e125bd787924/Trauben%20hell%20kernlos%20500%20g",
-   "alt": "Trauben hell, kernlos 500 g",
-   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-trauben-hell-kernlos-500-g-000000000000228798",
-   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "NATUR LIEBLINGE\n\nRiesen-Orangen 4 kg\n\n4 kg\n\n(1,25 €/1 kg)\n\n4,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/fa84055b-1dd7-4dde-b359-2bea01832350/RiesenOrangen%204%20kg",
-   "alt": "Riesen-Orangen 4 kg",
-   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-riesen-orangen-4-kg-000000000000230816",
-   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "NATUR LIEBLINGE\n\nMaronen 500 g\n\n500 g\n\n(4,98 €/1 kg)\n\n2,49 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/20be20a2-a361-4347-8a0f-4360671cd711/Maronen%20500%20g",
-   "alt": "Maronen 500 g",
-   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-maronen-500-g-000000000000287025",
-   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
    "tekst": "Kühlung\n\nGOLDEN SEAFOOD\n\nNorwegische Lachsfiletportionen 500 g\n\n500 g\n\n(14,98 €/1 kg)\n\nSpare 21 %\n7,49 €²9,49 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/9d5b1590-e5a9-4814-acbb-07ae1b67cd8e/Norwegische%20Lachsfiletportionen%20500%20g",
    "alt": "Norwegische Lachsfiletportionen 500 g",
@@ -63,60 +23,100 @@
    }
   },
   {
-   "tekst": "Zespri Kiwi grün, Stück\n\n0,24 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e697bf8d-5778-4f0e-9bb3-6c5f26ad8558/Zespri%20Kiwi%20grn%20Stck",
-   "alt": "Zespri Kiwi grün, Stück",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-zespri-kiwi-gruen-stueck-000000000000229338",
+   "tekst": "Kühlung\n\nNUR NUR NATUR\n\nBio-Landhähnchen Flügel 350 g, Natur\n\n350 g\n\n(6,83 €/1 kg)\n\nSpare 20 %\n2,39 €²2,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/93a600c6-c663-4e14-8401-852b4888d1b5/BioLandhhnchen%20Flgel%20350%20g%20Natur",
+   "alt": "Bio-Landhähnchen Flügel 350 g, Natur",
+   "href": "https://www.aldi-sued.de/produkt/nur-nur-natur-bio-landhaehnchen-fluegel-350-g-natur-000000000525617001",
    "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Gurke, Stück\n\n0,59 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/93273ca9-ede9-40c6-ab4b-b9f1033e5819/Gurke%20Stck",
-   "alt": "Gurke, Stück",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-gurke-stueck-000000000000229921",
+   "tekst": "Kühlung\n\nNUR NUR NATUR\n\nBio-Landhähnchen Flügel 350 g, Gewürzt\n\n350 g\n\n(6,83 €/1 kg)\n\nSpare 20 %\n2,39 €²2,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/86ada903-6a85-4478-af65-18399561f051/BioLandhhnchen%20Flgel%20350%20g%20Gewrzt",
+   "alt": "Bio-Landhähnchen Flügel 350 g, Gewürzt",
+   "href": "https://www.aldi-sued.de/produkt/nur-nur-natur-bio-landhaehnchen-fluegel-350-g-gewuerzt-000000000525617002",
    "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Erdbeeren 250 g\n\n250 g\n\n(11,16 €/1 kg)\n\n2,79 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1ae4debe-aeca-4b5d-8fc9-9c7eceaf5c78/Erdbeeren%20250%20g",
-   "alt": "Erdbeeren 250 g",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-erdbeeren-250-g-000000000000230398",
+   "tekst": "Kühlung\n\nGOURMET FINEST CUISINE\n\nSpareribs mariniert 600 g, Honey BBQ\n\n600 g\n\n(9,98 €/1 kg)\n\nSpare 25 %\n5,99 €²7,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/23803969-ad2d-494e-8f6e-614c923a52d2/Spareribs%20mariniert%20600%20g%20Honey%20BBQ",
+   "alt": "Spareribs mariniert 600 g, Honey BBQ",
+   "href": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-spareribs-mariniert-600-g-honey-bbq-000000000763274001",
    "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Kleine Schätze Zitronen, Stück\n\n0,49 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/74e90d29-4d59-4d78-b28d-c6999e3e3c7a/Kleine%20Schtze%20Zitronen%20Stck",
-   "alt": "Kleine Schätze Zitronen, Stück",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-kleine-schaetze-zitronen-stueck-000000000000230672",
+   "tekst": "Kühlung\n\nGOURMET FINEST CUISINE\n\nSpareribs mariniert 600 g, Sweet Chili\n\n600 g\n\n(9,98 €/1 kg)\n\nSpare 25 %\n5,99 €²7,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/18920d39-f996-44ff-abca-346ee704ae51/Spareribs%20mariniert%20600%20g%20Sweet%20Chili",
+   "alt": "Spareribs mariniert 600 g, Sweet Chili",
+   "href": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-spareribs-mariniert-600-g-sweet-chili-000000000763274002",
    "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Paprika rot, lose\n\n3,49 €/1 kg",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1babcf21-3da8-4f8a-8b09-521e85099b2d/Paprika%20rot%20lose",
-   "alt": "Paprika rot, lose",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-paprika-rot-lose-000000000000230741",
+   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nSuppenfleisch vom Rind 500 g\n\n500 g\n\n(12,98 €/1 kg)\n\nSpare 16 %\n6,49 €²7,79 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/9b95d6a7-de77-4dbd-9f34-2a8f8b56fc97/Suppenfleisch%20vom%20Rind%20500%20g",
+   "alt": "Suppenfleisch vom Rind 500 g",
+   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-suppenfleisch-vom-rind-500-g-000000000000550932",
    "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "ALDI DE\n\nSuppengemüse 800 g\n\n800 g\n\n(1,61 €/1 kg)\n\nSpare 35 %\n1,29 €²1,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/34f3fa36-6ee1-4d1a-bb9e-3becf6dc490d/Suppengemse%20800%20g",
-   "alt": "Suppengemüse 800 g",
-   "href": "https://www.aldi-sued.de/produkt/aldi-de-suppengemuese-800-g-000000000000231324",
+   "tekst": "Kühlung\n\n· FAIR&GUT ·\n\nHähnchen-Hackfleisch mild gewürzt 400 g\n\n400 g\n\n(7,23 €/1 kg)\n\nSpare 17 %\n2,89 €²3,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c128c006-60cf-475a-9bd7-a730d708a7d3/HhnchenHackfleisch%20mild%20gewrzt%20400%20g",
+   "alt": "Hähnchen-Hackfleisch mild gewürzt 400 g",
+   "href": "https://www.aldi-sued.de/produkt/-fair-gut-haehnchen-hackfleisch-mild-gewuerzt-400-g-000000000000685231",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Kühlung\n\nMEINE METZGEREI\n\nSchweine-Gyros 500 g\n\n500 g\n\n(5,98 €/1 kg)\n\nSpare 21 %\n2,99 €²3,79 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c7e5bbc1-ef1b-4947-b421-c7fc29f1e28c/SchweineGyros%20500%20g",
+   "alt": "Schweine-Gyros 500 g",
+   "href": "https://www.aldi-sued.de/produkt/meine-metzgerei-schweine-gyros-500-g-000000000000725047",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Vegan\n\nBIO\n\nSnack-Maronen 100 g\n\n100 g\n\n(15,90 €/1 kg)\n\nSpare 33 %\n1,59 €²2,39 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/46097f2e-c534-42a9-9f7d-16f629031a14/SnackMaronen%20100%20g",
+   "alt": "Snack-Maronen 100 g",
+   "href": "https://www.aldi-sued.de/produkt/bio-snack-maronen-100-g-000000000000153268",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Bio-Glühwein 0,75 l\n\n750 ml\n\n(2,65 €/1 l)\n\nSpare 33 %\n1,99 €²2,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/482da525-3b17-46c9-ab22-e8201eb7cfe4/BioGlhwein%20075%20l",
+   "alt": "Bio-Glühwein 0,75 l",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-bio-gluehwein-0-75-l-000000000000183357",
+   "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "BACK FAMILY\n\nVanillinzucker 120 g\n\n120 g\n\n(3,25 €/1 kg)\n\n0,39 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/888763b2-ddee-4c02-ad1b-f4ff46213d82/Vanillinzucker%20120%20g",
+   "alt": "Vanillinzucker 120 g",
+   "href": "https://www.aldi-sued.de/produkt/back-family-vanillinzucker-120-g-000000000000187036",
    "sectie": "WOCHENANGEBOTE MO., 7.12. – SA., 12.12.",
    "attrs": {
     "data-track-type": "internal"
@@ -343,7 +343,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nDANONE\n\nFruchtzwerge 600 g\n\n600 g\n\n(4,82 €/1 kg)\n\n2,89 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nKühlung\nAktion\n\nDANONE\n\nFruchtzwerge 600 g\n\n600 g\n\n(4,82 €/1 kg)\n\n2,89 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/28b17f9b-99f3-4385-90ca-7cf0675195d8/Fruchtzwerge%20600%20g",
    "alt": "Fruchtzwerge 600 g",
    "href": "https://www.aldi-sued.de/produkt/danone-fruchtzwerge-600-g-000000000000202365",
@@ -353,7 +353,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nPRESIDENT\n\nMeersalzbutter 250 g\n\n250 g\n\n(9,96 €/1 kg)\n\n2,49 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nKühlung\nAktion\n\nPRESIDENT\n\nMeersalzbutter 250 g\n\n250 g\n\n(9,96 €/1 kg)\n\n2,49 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1ab4eb5c-8dbc-4bdb-8f4d-20a9694c2059/Meersalzbutter%20250%20g",
    "alt": "Meersalzbutter 250 g",
    "href": "https://www.aldi-sued.de/produkt/president-meersalzbutter-250-g-000000000000202402",
@@ -363,7 +363,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nZUM DORFKRUG\n\nPudding 375 g, Schokolade\n\n375 g\n\n(5,31 €/1 kg)\n\n1,99 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nKühlung\nAktion\n\nZUM DORFKRUG\n\nPudding 375 g, Schokolade\n\n375 g\n\n(5,31 €/1 kg)\n\n1,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/7c10b4da-86a3-4b4c-b05e-9690d2891444/Pudding%20375%20g%20Schokolade",
    "alt": "Pudding 375 g, Schokolade",
    "href": "https://www.aldi-sued.de/produkt/zum-dorfkrug-pudding-375-g-schokolade-000000000770146001",
@@ -373,7 +373,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nGOURMET FINEST CUISINE\n\nProsciutto Crudo Grande Riserva 150 g\n\n150 g\n\n(19,93 €/1 kg)\n\n2,99 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nKühlung\nAktion\n\nGOURMET FINEST CUISINE\n\nProsciutto Crudo Grande Riserva 150 g\n\n150 g\n\n(19,93 €/1 kg)\n\n2,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b610f212-416c-46db-910d-2c332bf17672/Prosciutto%20Crudo%20Grande%20Riserva%20150%20g",
    "alt": "Prosciutto Crudo Grande Riserva 150 g",
    "href": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-prosciutto-crudo-grande-riserva-150-g-000000000000533051",
@@ -383,7 +383,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nMUMM\n\nSekt 750 ml, Dry\n\n750 ml\n\n(5,32 €/1 l)\n\n3,99 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nAktion\n\nMUMM\n\nSekt 750 ml, Dry\n\n750 ml\n\n(5,32 €/1 l)\n\n3,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/488e7d9c-b516-4382-9f34-ef0a1d5af9a5/Sekt%20750%20ml%20%20Dry",
    "alt": "Sekt 750 ml,  Dry",
    "href": "https://www.aldi-sued.de/produkt/mumm-sekt-750-ml-dry-000000000182908001",
@@ -393,7 +393,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nTEEKANNE\n\nWintertee, Sternenleuchten 50 g\n\n50 g\n\n(31,80 €/1 kg)\n\n1,59 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nAktion\n\nTEEKANNE\n\nWintertee, Sternenleuchten 50 g\n\n50 g\n\n(31,80 €/1 kg)\n\n1,59 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b2f8d029-e25d-4616-9ede-bd2095b6ce35/Wintertee%20Sternenleuchten%2050%20g",
    "alt": "Wintertee, Sternenleuchten 50 g",
    "href": "https://www.aldi-sued.de/produkt/teekanne-wintertee-sternenleuchten-50-g-000000000183392002",
@@ -403,7 +403,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nNORDSEE\n\nBackfisch 310 g\n\n310 g\n\n(12,23 €/1 kg)\n\n3,79 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nKühlung\nAktion\n\nNORDSEE\n\nBackfisch 310 g\n\n310 g\n\n(12,23 €/1 kg)\n\n3,79 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/9fb939b0-5c96-4419-a676-72becf40596e/Backfisch%20310%20g",
    "alt": "Backfisch 310 g",
    "href": "https://www.aldi-sued.de/produkt/nordsee-backfisch-310-g-000000000508598001",
@@ -413,7 +413,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nJUST SPICES\n\nGewürzmischung, Kartoffel Allrounder 60 g\n\n60 g\n\n(49,83 €/1 kg)\n\n2,99 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nAktion\n\nJUST SPICES\n\nGewürzmischung, Kartoffel Allrounder 60 g\n\n60 g\n\n(49,83 €/1 kg)\n\n2,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0e061ab8-b90e-4498-a42a-bdfdab049bf8/Gewrzmischung%20Kartoffel%20Allrounder%2060%20g",
    "alt": "Gewürzmischung, Kartoffel Allrounder 60 g",
    "href": "https://www.aldi-sued.de/produkt/just-spices-gewuerzmischung-kartoffel-allrounder-60-g-000000000627070005",
@@ -423,7 +423,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nCOCA-COLA\n\nCoca-Cola 2 l, Regular\n\n2 l\n\n(0,65 €/1 l)\n\n1,29 €¹\n+ 0,25 € Pfand EINWEG",
+   "tekst": "Verfügbar seit 11.12.2026\nAktion\n\nCOCA-COLA\n\nCoca-Cola 2 l, Regular\n\n2 l\n\n(0,65 €/1 l)\n\n1,29 €¹\n+ 0,25 € Pfand EINWEG",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/30ae9279-9214-41ce-ba8b-75ca390f85ac/CocaCola%202%20l%20Regular",
    "alt": "Coca-Cola 2 l, Regular",
    "href": "https://www.aldi-sued.de/produkt/coca-cola-coca-cola-2-l-regular-000000000675818001",
@@ -433,7 +433,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nAktion\n\nMAILLE\n\nDijon-Senf, á l' Ancienne\n\n200 ml\n\n(9,95 €/1 l)\n\n1,99 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nAktion\n\nMAILLE\n\nDijon-Senf, á l' Ancienne\n\n200 ml\n\n(9,95 €/1 l)\n\n1,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e69d4d98-b7c9-43a9-bf14-8cfce511e632/DijonSenf%20%20l%20Ancienne",
    "alt": "Dijon-Senf, á l' Ancienne",
    "href": "https://www.aldi-sued.de/produkt/maille-dijon-senf-a-l-ancienne-000000000734556004",
@@ -443,7 +443,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 11.12.2026\nKühlung\nAktion\n\nBERGADER\n\nGipfelkäse 250 g, Mild\n\n250 g\n\n(11,96 €/1 kg)\n\n2,99 €¹",
+   "tekst": "Verfügbar seit 11.12.2026\nKühlung\nAktion\n\nBERGADER\n\nGipfelkäse 250 g, Mild\n\n250 g\n\n(11,96 €/1 kg)\n\n2,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/4adb7642-6d6a-4dd0-a210-5e2389017d26/Gipfelkse%20250%20g%20Mild",
    "alt": "Gipfelkäse 250 g, Mild",
    "href": "https://www.aldi-sued.de/produkt/bergader-gipfelkaese-250-g-mild-000000000742922001",

@@ -383,10 +383,10 @@
    }
   },
   {
-   "tekst": "500 gram 4.99\nPLUS Varkensfiletrollade gekruid\nPer 750 gram\n7.\n48\n9.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/797955_M/5497c77a4d24737cd42adf0037fe8acf/797955.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "PLUS Boerentrots Beter leven Varkensfiletrollade gekruid Kg 750 GR",
-   "href": "https://www.plus.nl/product/plus-varkensfiletrollade-gekruid-kg-750-g-797955",
+   "tekst": "500 gram 4.99\nPLUS Boerentrots Varkensfilletrollade gekruid\n4.\n99\n6.66 - 7.72",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_141_M/c2bc63e7fb34a53fa624d0bd70f50fb2/4459_141.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4459-141",
    "sectie": "PLUS Gemengd gehakt",
    "attrs": {
     "data-container": ""
@@ -933,11 +933,21 @@
    }
   },
   {
+   "tekst": "1.00 korting\nFritz & Frieda DAC Grüner Veltliner\nPer 750 ml\n t/m 29 dec\n6.\n98\n7.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/381052_M/2d6292264c347cac9f295f25d3fbf008/381052.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/product/fritz-frieda-dac-gruner-veltliner-fles-750-ml-381052",
+   "sectie": "Hardy's",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "Les Beauchamps\n5.\n99\n6.99",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_136_M/add06744d708fcf0ee0418cb29469d40/4459_136.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4459-136",
-   "sectie": "Hardy's",
+   "sectie": "Fritz & Frieda DAC Grüner Veltliner",
    "attrs": {
     "data-container": ""
    }
@@ -995,7 +1005,7 @@
   {
    "tekst": "Villa Belvedere Amarone della Valpolicella DOCG\nPer 750 ml\n9.\n99\n13.29",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/598079_M/b3dae2495c4e2f274375ad2b8b2348dd/598079.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
+   "alt": "Villa Belvedere Amarone della Valpolicella DOCG",
    "href": "https://www.plus.nl/product/villa-belvedere-amarone-della-valpolicella-docg-fles-750-ml-598079",
    "sectie": "Chateau de l'Horte Blanquette de Limoux brut",
    "attrs": {
@@ -1083,21 +1093,11 @@
    }
   },
   {
-   "tekst": "10 % korting\nLarnaudie Cuisse de canard\nPer 1240 g\n17.\n99\n19.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/408615_M/7446b65658128aba245ccfb7ce6c2f4e/408615.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Larnaudie Cuisse de canard",
-   "href": "https://www.plus.nl/product/larnaudie-cuisse-de-canard-doos-1240-g-408615",
-   "sectie": "Sauzen, soepen, conserven, smaakmakers",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "30 % korting\nHeinz Pastasauzen\nBijv. Tomato pasta sauce traditional\n2.\n65\n3.79",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_154_M/61625c293474b75d8a2fa44f21b2a008/4459_154.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4459-154",
-   "sectie": "Larnaudie Cuisse de canard",
+   "sectie": "Sauzen, soepen, conserven, smaakmakers",
    "attrs": {
     "data-container": ""
    }
