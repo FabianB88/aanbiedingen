@@ -1,6 +1,6 @@
 {
  "url": "https://www.jumbo.com/aanbiedingen/nu",
- "aantal": 35,
+ "aantal": 79,
  "kaarten": [
   {
    "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m di 5 jan",
@@ -436,6 +436,539 @@
     "data-testid": "promotion-card-15",
     "data-v-bb725044": "",
     "data-v-826ac64e": "",
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "voor 2,99\nCroma\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_35.png",
+   "alt": "Croma",
+   "href": "https://www.jumbo.com/aanbiedingen/croma/3023229",
+   "sectie": "Alle verse afbak borrel- of buitenlandse broden",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-0"
+   }
+  },
+  {
+   "tekst": "2 voor 3,49\nCampina vla\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_32.png",
+   "alt": "Campina vla",
+   "href": "https://www.jumbo.com/aanbiedingen/campina-vla/3023254",
+   "sectie": "Jumbo's desserts",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-2"
+   }
+  },
+  {
+   "tekst": "2 voor 2,49\nArla Protein\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_28.png",
+   "alt": "Arla Protein",
+   "href": "https://www.jumbo.com/aanbiedingen/arla-protein/3023284",
+   "sectie": "Campina vla",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-3"
+   }
+  },
+  {
+   "tekst": "2 voor 4,99\nCampina roomboter\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_31.png",
+   "alt": "Campina roomboter",
+   "href": "https://www.jumbo.com/aanbiedingen/campina-roomboter/3023285",
+   "sectie": "Arla Protein",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-4"
+   }
+  },
+  {
+   "tekst": "2 voor 2,99\nCampina kwark of yoghurt\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_30.png",
+   "alt": "Campina kwark of yoghurt",
+   "href": "https://www.jumbo.com/aanbiedingen/campina-kwark-of-yoghurt/3023304",
+   "sectie": "Melkunie pap",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-6"
+   }
+  },
+  {
+   "tekst": "2 voor 3,99\nJumbo Goudse kaas plakken\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_43.png",
+   "alt": "Jumbo Goudse kaas plakken",
+   "href": "https://www.jumbo.com/aanbiedingen/jumbo-goudse-kaas-plakken/3023305",
+   "sectie": "Campina, Optimel en Vifit",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-0"
+   }
+  },
+  {
+   "tekst": "2 voor 6,49\nAlle Jumbo carpaccio\n\nwo 9 t/m zo 20 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_21.png",
+   "alt": "Alle Jumbo carpaccio",
+   "href": "https://www.jumbo.com/aanbiedingen/alle-jumbo-carpaccio/3022116",
+   "sectie": "Wapenaer jong belegen 35+ plakken",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-4"
+   }
+  },
+  {
+   "tekst": "3 voor 6,00\nTapas\n\nwo 25 nov t/m di 5 jan",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2025/Kies%20en%20Mix/KM%20tapas%20Nieuw.png",
+   "alt": "Tapas",
+   "href": "https://www.jumbo.com/aanbiedingen/tapas/3024499",
+   "sectie": "Paturain rambol of Chavroux vijgen",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-8"
+   }
+  },
+  {
+   "tekst": "2 voor 5,00\nJumbo Filet of paté\n\ndo 1 t/m di 5 jan",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2025/Kies%20en%20Mix/KM_fps.png",
+   "alt": "Jumbo Filet of paté",
+   "href": "https://www.jumbo.com/aanbiedingen/jumbo-filet-of-pate/3013667",
+   "sectie": "Tapas",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-9"
+   }
+  },
+  {
+   "tekst": "2 voor 4,50\nJumbo brood en toast salades 200 gram\n\nwo 27 mei t/m di 5 jan",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2024/Kies%20en%20Mix/KM%20brood%20toast%204-24.png",
+   "alt": "Jumbo brood en toast salades 200 gram",
+   "href": "https://www.jumbo.com/aanbiedingen/jumbo-brood-en-toast-salades-200-gram/3018200",
+   "sectie": "Jumbo Filet of paté",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-10"
+   }
+  },
+  {
+   "tekst": "2 voor 5,00\nVoorverpakte vleeswaren\n\nwo 11 mrt t/m di 5 jan",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_vvpvlees.png",
+   "alt": "Voorverpakte vleeswaren",
+   "href": "https://www.jumbo.com/aanbiedingen/voorverpakte-vleeswaren/3013668",
+   "sectie": "Jumbo brood en toast salades 200 gram",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-11"
+   }
+  },
+  {
+   "tekst": "2 voor 3,99\nHeinz of Wijko sauzen\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_40.png",
+   "alt": "Heinz of Wijko sauzen",
+   "href": "https://www.jumbo.com/aanbiedingen/heinz-of-wijko-sauzen/3023199",
+   "sectie": "Alle HAK",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-1"
+   }
+  },
+  {
+   "tekst": "2 voor 4,99\nAlle Unox Knaks\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_93.png",
+   "alt": "Alle Unox Knaks",
+   "href": "https://www.jumbo.com/aanbiedingen/alle-unox-knaks/3023155",
+   "sectie": "Heinz of Wijko sauzen",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-2"
+   }
+  },
+  {
+   "tekst": "2 voor 4,99\nUnox soep\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_94.png",
+   "alt": "Unox soep",
+   "href": "https://www.jumbo.com/aanbiedingen/unox-soep/3023256",
+   "sectie": "Alle A-merk olijfolie of azijn",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-4"
+   }
+  },
+  {
+   "tekst": "Alleen online\nvoor 19,50",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Holies.png",
+   "alt": "Holie's Granola Protein Nuts, Low Carb Crunch en Muesli Chocolate",
+   "href": "",
+   "sectie": "Dr. Oetker",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "2 voor 2,49\nTrolli\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_92.png",
+   "alt": "Trolli",
+   "href": "https://www.jumbo.com/aanbiedingen/trolli/3023158",
+   "sectie": "Holie's Granola Protein Nuts, Low Carb Crunch en Muesli Chocolate",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-0"
+   }
+  },
+  {
+   "tekst": "2 voor 3,99\nMentos of Van Melle\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_57.png",
+   "alt": "Mentos of Van Melle",
+   "href": "https://www.jumbo.com/aanbiedingen/mentos-of-van-melle/3023207",
+   "sectie": "Maltesers, Celebrations of M&M's",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-2"
+   }
+  },
+  {
+   "tekst": "2 voor 2,99\nDoritos of Lay's Max\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_38.png",
+   "alt": "Doritos of Lay's Max",
+   "href": "https://www.jumbo.com/aanbiedingen/doritos-of-lays-max/3023272",
+   "sectie": "Côte d'Or",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-4"
+   }
+  },
+  {
+   "tekst": "2 voor 2,99\nCroky\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_34.png",
+   "alt": "Croky",
+   "href": "https://www.jumbo.com/aanbiedingen/croky/3023323",
+   "sectie": "Doritos of Lay's Max",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-5"
+   }
+  },
+  {
+   "tekst": "3 voor 5,00\nJumbo koek\n\nwo 11 mrt t/m di 5 jan",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/KMkoekV2.png",
+   "alt": "Jumbo koek",
+   "href": "https://www.jumbo.com/aanbiedingen/jumbo-koek/3013765",
+   "sectie": "Alle adventkalenders",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-17"
+   }
+  },
+  {
+   "tekst": "2 voor 5,00\nVerse noten\n\nwo 11 mrt t/m di 5 jan",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2025/Kies%20en%20Mix/KM_noten.png",
+   "alt": "Verse noten",
+   "href": "https://www.jumbo.com/aanbiedingen/verse-noten/3013643",
+   "sectie": "Jumbo koek",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-18"
+   }
+  },
+  {
+   "tekst": "2 voor 6,99\nJumbo's Dolce Gusto\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_49.png",
+   "alt": "Jumbo's Dolce Gusto",
+   "href": "https://www.jumbo.com/aanbiedingen/jumbos-dolce-gusto/3023293",
+   "sectie": "Jumbo's filterkoffie",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-1"
+   }
+  },
+  {
+   "tekst": "2 voor 4,49\nCoca-Cola vanilla, cherry, cafeïnevrij of creamy vanilla\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_33.png",
+   "alt": "Coca-Cola vanilla, cherry, cafeïnevrij of creamy vanilla",
+   "href": "https://www.jumbo.com/aanbiedingen/coca-cola-vanilla-cherry-cafeinevrij-of-creamy-vanilla/3023223",
+   "sectie": "Raak Zero siropen",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-1"
+   }
+  },
+  {
+   "tekst": "2 voor 3,99\nLipton\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_54.png",
+   "alt": "Lipton",
+   "href": "https://www.jumbo.com/aanbiedingen/lipton/3023278",
+   "sectie": "Coca-Cola vanilla, cherry, cafeïnevrij of creamy vanilla",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-2"
+   }
+  },
+  {
+   "tekst": "Alleen online\nvoor 29,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Red%20bull.png",
+   "alt": "Red Bull",
+   "href": "",
+   "sectie": "Spa Active",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "Alleen online\nvoor 14,95",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Redbull_cherry.png",
+   "alt": "Red Bull Editions",
+   "href": "",
+   "sectie": "Red Bull",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "1,00 korting\nOrbea Bubbels\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_59.png",
+   "alt": "Orbea Bubbels",
+   "href": "https://www.jumbo.com/aanbiedingen/orbea-bubbels/3023139",
+   "sectie": "Primitivo's",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-2"
+   }
+  },
+  {
+   "tekst": "voor 3,99\nTiempo & Tierra\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_91.png",
+   "alt": "Tiempo & Tierra",
+   "href": "https://www.jumbo.com/aanbiedingen/tiempo-tierra/3023172",
+   "sectie": "Jopen, Moersleutel of Frontaal",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-4"
+   }
+  },
+  {
+   "tekst": "2 voor 7,99\nWaterval\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_96.png",
+   "alt": "Waterval",
+   "href": "https://www.jumbo.com/aanbiedingen/waterval/3023205",
+   "sectie": "Pils van Hertog Jan, Jupiler, Bud of Corona",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-6"
+   }
+  },
+  {
+   "tekst": "2 voor 4,99\nChristkindl Gluhwein\n\nwo 2 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2049/Weekaanbiedingen-Week-49_57.png",
+   "alt": "Christkindl Gluhwein",
+   "href": "https://www.jumbo.com/aanbiedingen/christkindl-gluhwein/3022877",
+   "sectie": "Jumbo prosecco spumante",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-11"
+   }
+  },
+  {
+   "tekst": "OP=OP\nVanaf 4,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Afprijzingen/wa48_wijnen.png",
+   "alt": "Diverse wijnen",
+   "href": "",
+   "sectie": "Christkindl Gluhwein",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "OP=OP\nVanaf 4,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Bierenv2.png",
+   "alt": "Diverse bieren",
+   "href": "",
+   "sectie": "Diverse wijnen",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "Alleen online\nvoor 18,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Heineken0.0%20(1).png",
+   "alt": "Heineken 0.0",
+   "href": "",
+   "sectie": "Leffe Blond Blik 4x6-pack",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "Alleen online\nvoor 18,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Amstel.png",
+   "alt": "Amstel",
+   "href": "",
+   "sectie": "Heineken 0.0",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "Alleen online\nvoor 19,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2025/Omdozen/HeinekenTray.png",
+   "alt": "Heineken",
+   "href": "",
+   "sectie": "Ontvang een gratis glas bij een Stella artikel",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "Alleen online\nvoor 23,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2024/HJ-tray.png",
+   "alt": "Hertog Jan",
+   "href": "",
+   "sectie": "Heineken",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "Alleen online\nvoor 17,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Grolsch%20omdoos%20v2.png",
+   "alt": "Tray Grolsch pils blik",
+   "href": "",
+   "sectie": "Hertog Jan",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "3 voor 6,99\nAlle Always\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_16.png",
+   "alt": "Alle Always",
+   "href": "https://www.jumbo.com/aanbiedingen/alle-always/3023171",
+   "sectie": "Alle Häagen-Dazs",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-0"
+   }
+  },
+  {
+   "tekst": "2 voor 18,99\nAlle Pampers\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_25.png",
+   "alt": "Alle Pampers",
+   "href": "https://www.jumbo.com/aanbiedingen/alle-pampers/3023157",
+   "sectie": "Alle Seepje, Borotalco, Odorex of Sanicur",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-0"
+   }
+  },
+  {
+   "tekst": "Alleen online\n2 voor 40,00",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Pampers.png",
+   "alt": "Pampers duo verpakkingen",
+   "href": "",
+   "sectie": "Nestlé Kids",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "voor 9,99\nPage\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_60.png",
+   "alt": "Page",
+   "href": "https://www.jumbo.com/aanbiedingen/page/3023341",
+   "sectie": "Pampers duo verpakkingen",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-0"
+   }
+  },
+  {
+   "tekst": "voor 4,99\nJumbo toiletpapier 4-laags\n\nwo 9 t/m zo 13 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_104.png",
+   "alt": "Jumbo toiletpapier 4-laags",
+   "href": "https://www.jumbo.com/aanbiedingen/jumbo-toiletpapier-4-laags/3024619",
+   "sectie": "Page",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-1"
+   }
+  },
+  {
+   "tekst": "Alleen in de slijterij\n10,00 korting",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_42.png",
+   "alt": "Hennesy Cognac of Belvedere Vodka",
+   "href": "",
+   "sectie": "Alle HEMA kaarsen of geurkaarsen",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
+   "tekst": "Alleen in de slijterij\n5,00 korting",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_29.png",
+   "alt": "Baileys, Johnnie Walker Whisky, Captain Morgan Rum, Gordon's Gin of Smirnoff Vodka",
+   "href": "",
+   "sectie": "Hennesy Cognac of Belvedere Vodka",
+   "attrs": {
     "data-v-0d7607c7": ""
    }
   }
