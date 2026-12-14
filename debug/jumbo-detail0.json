@@ -1,10 +1,10 @@
 {
- "url": "https://www.jumbo.com/aanbiedingen/croma/3023229",
+ "url": "https://www.jumbo.com/aanbiedingen/jumbo-verse-friet/3023572",
  "kaarten": [
   {
-   "tekst": "Croma\n\nWikkel 500 gram of fles 750 ml\n\nvoor 2,99\nGeldig van wo 9 t/m zo 13 dec\nBij boodschappen bestellen geldt de aanbieding voor bezorg- en ophaalmomenten op wo 9 t/m zo 13 dec.",
-   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_35.png",
-   "alt": "Croma",
+   "tekst": "Jumbo verse friet\n\nZak 1 kilo\n\nvoor 1,89\nGeldig van ma 14 t/m zo 20 dec\nBij boodschappen bestellen geldt de aanbieding voor bezorg- en ophaalmomenten op ma 14 t/m zo 20 dec.",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_68.png",
+   "alt": "Jumbo verse friet",
    "href": "",
    "sectie": "Wat eten we?",
    "attrs": {
@@ -15,21 +15,31 @@
    }
   },
   {
-   "tekst": "Croma Bakken en Braden Voordeelfles 750 ml\nvoor 2,99\nOude prijs: € 4,99\n4,99\nNieuwe prijs: € 2,99\n2\n99\n€ 3,99 per liter\n3,99/liter",
-   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/17042026_1776394386387_1776394399658_225742_FLS_08719200017597_C1N1.png",
+   "tekst": "Jumbo Verse Boerenfriet met Schil 1 kg\n\n1 KG\n\nvoor 1,89\nOude prijs: € 2,89\n2,89\nNieuwe prijs: € 1,89\n1\n89\n€ 1,89 per kilo\n1,89/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058482361_1789058488196_8718452802425_1.png",
    "alt": "",
-   "href": "https://www.jumbo.com/producten/croma-bakken-en-braden-voordeelfles-750-ml-225742FLS",
-   "sectie": "Croma",
+   "href": "https://www.jumbo.com/producten/jumbo-verse-boerenfriet-met-schil-1-kg-547486ZK",
+   "sectie": "Jumbo verse friet",
    "attrs": {
     "data-v-57ee4c03": ""
    }
   },
   {
-   "tekst": "Croma Bakken en Braden Voordeelpak 500 g\nvoor 2,99\nOude prijs: € 3,75\n3,75\nNieuwe prijs: € 2,99\n2\n99\n€ 5,98 per kilo\n5,98/kilo",
-   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/12032026_1773283773580_1773283785487_576334_PAK_08719200263116_C1N1.png",
+   "tekst": "Jumbo Verse Franse Friet 1 kg\n\n1 kg\n\nvoor 1,89\nOude prijs: € 2,89\n2,89\nNieuwe prijs: € 1,89\n1\n89\n€ 1,89 per kilo\n1,89/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058483240_1789058488644_8718452802401_1.png",
    "alt": "",
-   "href": "https://www.jumbo.com/producten/croma-bakken-en-braden-voordeelpak-500-g-576334PAK",
-   "sectie": "Croma Bakken en Braden Voordeelfles 750 ml",
+   "href": "https://www.jumbo.com/producten/jumbo-verse-franse-friet-1-kg-546040ZK",
+   "sectie": "Jumbo Verse Boerenfriet met Schil 1 kg",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Jumbo Verse Friet 1 kg\n\n1 KG\n\nvoor 1,89\nOude prijs: € 2,65\n2,65\nNieuwe prijs: € 1,89\n1\n89\n€ 1,89 per kilo\n1,89/kilo",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058483307_1789058489210_8718452802418_1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/jumbo-verse-friet-1-kg-546049ZK",
+   "sectie": "Jumbo Verse Franse Friet 1 kg",
    "attrs": {
     "data-v-57ee4c03": ""
    }

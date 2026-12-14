@@ -1,9 +1,129 @@
 {
  "url": "https://www.aldi-sued.de/de/angebote.html",
- "aantal": 31,
+ "aantal": 43,
  "kaarten": [
   {
-   "tekst": "Verfügbar ab 14.12.2026\n\nUP2FASHION MEN\n\nHerren Flanell-Pyjama, Marineblau/Beige, M\n\n12,99 €¹",
+   "tekst": "NATUR LIEBLINGE\n\nKnoblauch 200 g\n\n200 g\n\n(3,45 €/1 kg)\n\n0,69 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2010c62c-133c-4db8-8411-97815c5f14b6/Knoblauch%20200%20g",
+   "alt": "Knoblauch 200 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-knoblauch-200-g-000000000000229350",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nDatteltomaten 500 g\n\n500 g\n\n(2,78 €/1 kg)\n\nSpare 15 %\n1,39 €²1,65 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/3edcecd0-84ed-4e56-9ff6-fd6bf8e22c91/Datteltomaten%20500%20g",
+   "alt": "Datteltomaten 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-datteltomaten-500-g-000000000000230372",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "BIO NATURLAND\n\nBio-Mandarinen 750 g\n\n750 g\n\n(3,19 €/1 kg)\n\n2,39 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/139b0c41-9dda-41a7-8951-4878c1f924a6/BioMandarinen%20750%20g",
+   "alt": "Bio-Mandarinen 750 g",
+   "href": "https://www.aldi-sued.de/produkt/bio-naturland-bio-mandarinen-750-g-000000000000484273",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "BIO NATURLAND\n\nBio Rote Bete vakuumiert 500 g\n\n500 g\n\n(2,58 €/1 kg)\n\n1,29 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/aa585ac2-0af4-4464-a3d4-25c975cad370/Bio%20Rote%20Bete%20vakuumiert%20500%20g",
+   "alt": "Bio Rote Bete vakuumiert 500 g",
+   "href": "https://www.aldi-sued.de/produkt/bio-naturland-bio-rote-bete-vakuumiert-500-g-000000000000508033",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nRosenkohl 750 g\n\n750 g\n\n(1,32 €/1 kg)\n\n0,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0b42aaee-c859-4096-b27c-f90a513db909/Rosenkohl%20750%20g",
+   "alt": "Rosenkohl 750 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-rosenkohl-750-g-000000000000523203",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nSpeisezwiebeln gelb 1,5 kg\n\n1,5 kg\n\n(0,93 €/1 kg)\n\n1,39 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/fafbd652-5dfb-4781-904d-515ec14aa2b2/Speisezwiebeln%20gelb%2015%20kg",
+   "alt": "Speisezwiebeln gelb 1,5 kg",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-speisezwiebeln-gelb-1-5-kg-000000000000537014",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "BIO NATURLAND\n\nBio Naturland Pastinaken 400 g\n\n400 g\n\n(4,23 €/1 kg)\n\n1,69 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6b9ef1f4-af6a-43d3-a05f-b4c598f47162/Bio%20Naturland%20Pastinaken%20400%20g",
+   "alt": "Bio Naturland Pastinaken 400 g",
+   "href": "https://www.aldi-sued.de/produkt/bio-naturland-bio-naturland-pastinaken-400-g-000000000000619533",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nRadieschen 250 g Beutel\n\n250 g\n\n(2,76 €/1 kg)\n\n0,69 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/15a95f08-0280-477e-9cdf-a22c40169a08/Radieschen%20250%20g%20Beutel",
+   "alt": "Radieschen 250 g Beutel",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-radieschen-250-g-beutel-000000000000699105",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "BIO\n\nBio Zucchini 500 g\n\n500 g\n\n(2,98 €/1 kg)\n\n1,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2a67d9e9-ca95-4f0c-86a6-12bb4efbe030/Bio%20Zucchini%20500%20g",
+   "alt": "Bio Zucchini 500 g",
+   "href": "https://www.aldi-sued.de/produkt/bio-bio-zucchini-500-g-000000000000228039",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "ALDI KLEINE SCHÄTZE\n\nPassionsfrüchte, Stück\n\n0,89 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/7365f08b-75d4-4e23-b7c5-597a7a7da4e3/Passionsfrchte%20Stck",
+   "alt": "Passionsfrüchte, Stück",
+   "href": "https://www.aldi-sued.de/produkt/aldi-kleine-schaetze-passionsfruechte-stueck-000000000000228626",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Zespri Kiwi Sungold, Stück\n\n0,59 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6035c9e7-6136-411c-81b9-a12b201ce4f7/Zespri%20Kiwi%20Sungold%20Stck",
+   "alt": "Zespri Kiwi Sungold, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-zespri-kiwi-sungold-stueck-000000000000230597",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NUR NUR NATUR\n\nBio Speisekartoffeln festkochend 1,5 kg\n\n1,5 kg\n\n(1,13 €/1 kg)\n\nSpare 15 %\n1,69 €²1,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/eafd3f11-f10a-4007-80ff-2cf00abcbc21/Bio%20Speisekartoffeln%20festkochend%2015%20kg",
+   "alt": "Bio Speisekartoffeln festkochend 1,5 kg",
+   "href": "https://www.aldi-sued.de/produkt/nur-nur-natur-bio-speisekartoffeln-festkochend-1-5-kg-000000000000606061",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Verfügbar seit 14.12.2026\n\nUP2FASHION MEN\n\nHerren Flanell-Pyjama, Marineblau/Beige, M\n\n12,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/f034665b-09bc-4588-a1a5-5e0e3bcc2a89/Herren%20FlanellPyjama%20MarineblauBeige%20M",
    "alt": "Herren Flanell-Pyjama, Marineblau/Beige, M",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-men-herren-flanell-pyjama-marineblau-beige-m-000000000754288005",
@@ -13,7 +133,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 14.12.2026\nAktion\n\nJACOBS\n\nBarista Kaffee 1 kg, Espresso\n\n1 kg\n\n(12,99 €/1 kg)\n\n12,99 €¹",
+   "tekst": "Verfügbar seit 14.12.2026\nAktion\n\nJACOBS\n\nBarista Kaffee 1 kg, Espresso\n\n1 kg\n\n(12,99 €/1 kg)\n\n12,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e77102b2-8e47-4d3c-8f4b-bea7bfaeeb21/Barista%20Kaffee%201%20kg%20Espresso",
    "alt": "Barista Kaffee 1 kg, Espresso",
    "href": "https://www.aldi-sued.de/produkt/jacobs-barista-kaffee-1-kg-espresso-000000000000185123",
@@ -23,7 +143,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 14.12.2026\nKühlung\nAktion\n\nEMMI\n\nRaclette Famous Selection 300 g\n\n300 g\n\n(13,30 €/1 kg)\n\n3,99 €¹",
+   "tekst": "Verfügbar seit 14.12.2026\nKühlung\nAktion\n\nEMMI\n\nRaclette Famous Selection 300 g\n\n300 g\n\n(13,30 €/1 kg)\n\n3,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/8fa9e3ec-1087-4c94-b0cd-e7b33441af51/Raclette%20Famous%20Selection%20300%20g",
    "alt": "Raclette Famous Selection 300 g",
    "href": "https://www.aldi-sued.de/produkt/emmi-raclette-famous-selection-300-g-000000000000297068",
@@ -33,7 +153,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 14.12.2026\n\nCROFTON\n\nTitan Pfanne mit Deckel 24 cm\n\n19,99 €¹",
+   "tekst": "Verfügbar seit 14.12.2026\n\nCROFTON\n\nTitan Pfanne mit Deckel 24 cm\n\n19,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/157519ae-ba3d-400f-8fc6-7a9d0facb2e2/Titan%20Pfanne%20mit%20Deckel%2024%20cm",
    "alt": "Titan Pfanne mit Deckel 24 cm",
    "href": "https://www.aldi-sued.de/produkt/crofton-titan-pfanne-mit-deckel-24-cm-000000000000750947",
@@ -43,7 +163,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 14.12.2026\n\nGARDENLINE\n\nOrchideen-Schale, Bronze\n\n19,99 €¹",
+   "tekst": "Verfügbar seit 14.12.2026\n\nGARDENLINE\n\nOrchideen-Schale, Bronze\n\n19,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/734bbad2-05f1-4c3f-ac12-002d2b6c76b7/OrchideenSchale%20Bronze",
    "alt": "Orchideen-Schale, Bronze",
    "href": "https://www.aldi-sued.de/produkt/gardenline-orchideen-schale-bronze-000000000000764282",
@@ -53,7 +173,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 14.12.2026\n\nCRANE\n\nDamen und Herren Winter-Handschuhe, Grau, S\n\n5,99 €¹",
+   "tekst": "Verfügbar seit 14.12.2026\n\nCRANE\n\nDamen und Herren Winter-Handschuhe, Grau, S\n\n5,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/03c36dbd-e57e-41d7-942f-19b78e96da10/Damen%20und%20Herren%20WinterHandschuhe%20Grau%20S",
    "alt": "Damen und Herren Winter-Handschuhe, Grau, S",
    "href": "https://www.aldi-sued.de/produkt/crane-damen-und-herren-winter-handschuhe-grau-s-000000000739515001",
@@ -63,7 +183,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 14.12.2026\n\nUP2FASHION BASICS\n\nFilzhausschuhe, Damen, Rosa, 38\n\n6,99 €¹",
+   "tekst": "Verfügbar seit 14.12.2026\n\nUP2FASHION BASICS\n\nFilzhausschuhe, Damen, Rosa, 38\n\n6,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/ec960541-cb16-4913-b1c1-4e49a997e834/Filzhausschuhe%20Damen%20Rosa%2038",
    "alt": "Filzhausschuhe, Damen, Rosa, 38",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-basics-filzhausschuhe-damen-rosa-38-000000000747640006",
@@ -73,7 +193,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 14.12.2026\n\nFUNKO\n\nPOP Figur, Stitch, Stitch Rainbow\n\n9,99 €¹",
+   "tekst": "Verfügbar seit 14.12.2026\n\nFUNKO\n\nPOP Figur, Stitch, Stitch Rainbow\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0725fca3-7f44-4afb-b29f-5eceb63470b7/POP%20Figur%20Stitch%20Stitch%20Rainbow",
    "alt": "POP Figur, Stitch, Stitch Rainbow",
    "href": "https://www.aldi-sued.de/produkt/funko-pop-figur-stitch-stitch-rainbow-000000000748450004",
@@ -83,7 +203,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 14.12.2026\n\nArtefakt Holz-Puzzle, Fuchs\n\n9,99 €¹",
+   "tekst": "Verfügbar seit 14.12.2026\n\nArtefakt Holz-Puzzle, Fuchs\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a6ed052e-c6d9-45e0-aae6-b063fa714f69/Artefakt%20HolzPuzzle%20Fuchs",
    "alt": "Artefakt Holz-Puzzle, Fuchs",
    "href": "https://www.aldi-sued.de/produkt/no-brand-artefakt-holz-puzzle-fuchs-000000000753613001",
