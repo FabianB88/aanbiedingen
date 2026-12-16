@@ -1,19 +1,9 @@
 {
  "url": "https://www.lidl.nl/c/black-week/s10080642",
- "aantal": 71,
+ "aantal": 48,
  "kaarten": [
   {
-   "tekst": "4.2\n(83)\n4.2 van 5 sterren (83 totale beoordelingen)\nCRIVIT\nDames skibroek Classic\n23.99\n-16%\n19.99",
-   "img": "https://www.lidl.nl/assets/gcp911c14a136e44a519b88dd96ab0aaafd.png",
-   "alt": "schwarz",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "5\n(1)\n5 van 5 sterren (1 totale beoordelingen)\nCRIVIT\nDames ski-jas Glamour\nMega deal!\n39.99\n-25%\n29.99",
+   "tekst": "5\n(2)\n5 van 5 sterren (2 totale beoordelingen)\nCRIVIT\nDames ski-jas Glamour\nMega deal!\n39.99\n-25%\n29.99",
    "img": "https://www.lidl.nl/assets/gcpbd880dbe7c734ae98854ef275927eae1.png",
    "alt": "schwarz",
    "href": "",
@@ -23,7 +13,17 @@
    }
   },
   {
-   "tekst": "4.8\n(53)\n4.8 van 5 sterren (53 totale beoordelingen)\nCRIVIT\nSkisokken, 1 paar (Grijs, 41/42)\nMega deal!\n5.99\n-33%\n3.99",
+   "tekst": "4.2\n(86)\n4.2 van 5 sterren (86 totale beoordelingen)\nCRIVIT\nDames skibroek Classic\n23.99\n-16%\n19.99",
+   "img": "https://www.lidl.nl/assets/gcp911c14a136e44a519b88dd96ab0aaafd.png",
+   "alt": "schwarz",
+   "href": "",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(55)\n4.8 van 5 sterren (55 totale beoordelingen)\nCRIVIT\nSkisokken, 1 paar\nMega deal!\n5.99\n-33%\n3.99",
    "img": "https://www.lidl.nl/assets/gcp76d16e9327fc4a68aca4db8efc5083fe.png",
    "alt": "grau",
    "href": "",
@@ -33,7 +33,7 @@
    }
   },
   {
-   "tekst": "4.8\n(90)\n4.8 van 5 sterren (90 totale beoordelingen)\nCRIVIT\nKinder skibroek\nMega deal!\n17.99\n-27%\n12.99",
+   "tekst": "4.8\n(91)\n4.8 van 5 sterren (91 totale beoordelingen)\nCRIVIT\nKinder skibroek\nMega deal!\n17.99\n-27%\n12.99",
    "img": "https://www.lidl.nl/assets/gcp1fff066800224e1c93764c6ff1e772a2.png",
    "alt": "hellblau",
    "href": "",
@@ -43,7 +43,7 @@
    }
   },
   {
-   "tekst": "4.7\n(66)\n4.7 van 5 sterren (66 totale beoordelingen)\nCRIVIT\nKinder skibroek\nMega deal!\n17.99\n-27%\n12.99",
+   "tekst": "4.7\n(70)\n4.7 van 5 sterren (70 totale beoordelingen)\nCRIVIT\nKinder skibroek\nMega deal!\n17.99\n-27%\n12.99",
    "img": "https://www.lidl.nl/assets/gcpecd60b157c6d4c9bb731828efe747fc5.png",
    "alt": "gelb",
    "href": "",
@@ -53,9 +53,9 @@
    }
   },
   {
-   "tekst": "4\n(100)\n4 van 5 sterren (100 totale beoordelingen)\nESMARA®\nDames flanellen pyjama\nMega deal!\n12.99\n-30%\n8.99",
-   "img": "https://www.lidl.nl/assets/gcpfa6fcecf1b62413db6be098112814542.png",
-   "alt": "rot",
+   "tekst": "4.8\n(22)\n4.8 van 5 sterren (22 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-multitool (Excl. accu en lader)\nMega deal!\n49.99\n-30%\n34.99\nOok in de winkel 14/12 - 20/12",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -63,7 +63,7 @@
    }
   },
   {
-   "tekst": "4.7\n(59)\n4.7 van 5 sterren (59 totale beoordelingen)\nCRIVIT\nHeren skibroek Classic\n23.99\n-16%\n19.99",
+   "tekst": "4.7\n(62)\n4.7 van 5 sterren (62 totale beoordelingen)\nCRIVIT\nHeren skibroek Classic\n23.99\n-16%\n19.99",
    "img": "https://www.lidl.nl/assets/gcpd944da68048446449f48a06615173ab9.png",
    "alt": "schwarz",
    "href": "",
@@ -73,17 +73,7 @@
    }
   },
   {
-   "tekst": "4.8\n(99)\n4.8 van 5 sterren (99 totale beoordelingen)\nCRIVIT\nDames snowboots, waterdicht\n21.99\n-18%\n17.99",
-   "img": "https://www.lidl.nl/assets/gcp8f6d9a0b536d4cf5a1ff5fac405dfd0b.png",
-   "alt": "schwarz",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4\n(83)\n4 van 5 sterren (83 totale beoordelingen)\nESMARA MEN\nHeren flanellen pyjama, lang\nMega deal!\n12.99\n-30%\n8.99",
+   "tekst": "4\n(86)\n4 van 5 sterren (86 totale beoordelingen)\nESMARA MEN\nHeren flanellen pyjama, lang (groen, L)\nMega deal!\n12.99\n-30%\n8.99",
    "img": "https://www.lidl.nl/assets/gcp7ed1cc14e62a460ab17ec4dcbe922a40.png",
    "alt": "grün",
    "href": "",
@@ -93,9 +83,19 @@
    }
   },
   {
-   "tekst": "4.9\n(52)\n4.9 van 5 sterren (52 totale beoordelingen)\nCRIVIT\nKinder skisokken\nMega deal!\n5.99\n-33%\n3.99",
-   "img": "https://www.lidl.nl/assets/gcpae3d6264df7542c595126d42873b1aa1.png",
-   "alt": "grau",
+   "tekst": "4.8\n(101)\n4.8 van 5 sterren (101 totale beoordelingen)\nCRIVIT\nDames snowboots, waterdicht\n21.99\n-18%\n17.99",
+   "img": "https://www.lidl.nl/assets/gcp8f6d9a0b536d4cf5a1ff5fac405dfd0b.png",
+   "alt": "schwarz",
+   "href": "",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4\n(104)\n4 van 5 sterren (104 totale beoordelingen)\nESMARA®\nDames flanellen pyjama\nMega deal!\n12.99\n-30%\n8.99",
+   "img": "https://www.lidl.nl/assets/gcpb0d200daf4d14bd0acfb3414181b7d47.png",
+   "alt": "grün",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -113,9 +113,9 @@
    }
   },
   {
-   "tekst": "4.8\n(18)\n4.8 van 5 sterren (18 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-multitool (Excl. accu en lader)\nMega deal!\n49.99\n-30%\n34.99\nOok in de winkel 14/12 - 20/12",
-   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
-   "alt": "Logo X20V TEAM",
+   "tekst": "4.9\n(57)\n4.9 van 5 sterren (57 totale beoordelingen)\nCRIVIT\nKinder skisokken (Grijs, 31-32)\nMega deal!\n5.99\n-33%\n3.99",
+   "img": "https://www.lidl.nl/assets/gcpae3d6264df7542c595126d42873b1aa1.png",
+   "alt": "grau",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -123,7 +123,7 @@
    }
   },
   {
-   "tekst": "4.7\n(38)\n4.7 van 5 sterren (38 totale beoordelingen)\nCRIVIT\nThermo-skipully - Voor dames of heren\nMega deal!\n9.99\n-20%\n7.99",
+   "tekst": "4.6\n(39)\n4.6 van 5 sterren (39 totale beoordelingen)\nCRIVIT\nThermo-skipully - Voor dames of heren\nMega deal!\n9.99\n-20%\n7.99",
    "img": "https://www.lidl.nl/assets/gcpc7561dd3145b4744b338478f5234193d.png",
    "alt": "schwarz",
    "href": "",
@@ -133,7 +133,7 @@
    }
   },
   {
-   "tekst": "4.7\n(23)\n4.7 van 5 sterren (23 totale beoordelingen)\nCRIVIT\nKinder skibril, frameloos\n11.99\n-16%\n9.99",
+   "tekst": "4.7\n(25)\n4.7 van 5 sterren (25 totale beoordelingen)\nCRIVIT\nKinder skibril, frameloos\n11.99\n-16%\n9.99",
    "img": "https://www.lidl.nl/assets/gcpce942f58bb214c219746c3dd4631a0f3.png",
    "alt": "schwarz",
    "href": "",
@@ -143,9 +143,9 @@
    }
   },
   {
-   "tekst": "4.6\n(71)\n4.6 van 5 sterren (71 totale beoordelingen)\nCRIVIT\nKinder ski-jas\nMega deal!\n23.99\n-37%\n14.99",
-   "img": "https://www.lidl.nl/assets/gcpdb0ebdda86e244a2b784786939b29be2.png",
-   "alt": "blau/navy",
+   "tekst": "4.8\n(5401)\n4.8 van 5 sterren (5401 totale beoordelingen)\nPARKSIDE®\n20 V Accu - 4 Ah\nMega deal!\n27.99\n-28%\n19.99\nOok in de winkel 14/12 - 20/12",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -153,7 +153,17 @@
    }
   },
   {
-   "tekst": "4.7\n(75)\n4.7 van 5 sterren (75 totale beoordelingen)\nCRIVIT\nHeren ski-jas Classic\n29.99\n-16%\n24.99\n+ 1",
+   "tekst": "4.8\n(5432)\n4.8 van 5 sterren (5432 totale beoordelingen)\nPARKSIDE®\n20 V Accuset - 2x 4 Ah\nBij losse aankoop: 39.98\n-12%\n34.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(76)\n4.7 van 5 sterren (76 totale beoordelingen)\nCRIVIT\nHeren ski-jas Classic\n29.99\n-16%\n24.99\n+ 1",
    "img": "https://www.lidl.nl/assets/gcp0265c660c46a45a7ae9065663430d3b5.png",
    "alt": "beige",
    "href": "",
@@ -163,9 +173,9 @@
    }
   },
   {
-   "tekst": "4.9\n(23)\n4.9 van 5 sterren (23 totale beoordelingen)\nESMARA MEN\nHeren kersttrui\nMega deal!\n12.99\n-23%\n9.99",
-   "img": "https://www.lidl.nl/assets/gcpc4b04bf5c329445cadc5e1f667ca2706.png",
-   "alt": "rot",
+   "tekst": "4.6\n(72)\n4.6 van 5 sterren (72 totale beoordelingen)\nCRIVIT\nKinder ski-jas\nMega deal!\n23.99\n-37%\n14.99",
+   "img": "https://www.lidl.nl/assets/gcpdb0ebdda86e244a2b784786939b29be2.png",
+   "alt": "blau/navy",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -173,7 +183,17 @@
    }
   },
   {
-   "tekst": "4.8\n(5152)\n4.8 van 5 sterren (5152 totale beoordelingen)\nPARKSIDE®\n20 V Accu - 4 Ah\nMega deal!\n27.99\n-28%\n19.99\nOok in de winkel 14/12 - 20/12",
+   "tekst": "4.9\n(26)\n4.9 van 5 sterren (26 totale beoordelingen)\nESMARA MEN\nHeren kersttrui\nMega deal!\n12.99\n-23%\n9.99",
+   "img": "https://www.lidl.nl/assets/gcp45d5f384ffc34e698481b4de0918143b.png",
+   "alt": "grün",
+   "href": "",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(6446)\n4.8 van 5 sterren (6446 totale beoordelingen)\nPARKSIDE®\n20 V Accu met lader - 4 Ah accu en 4,5 A snellader\nBij losse aankoop: 32.98\n-12%\n28.99",
    "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
    "alt": "Logo X20V TEAM",
    "href": "",
@@ -183,7 +203,7 @@
    }
   },
   {
-   "tekst": "4.8\n(95)\n4.8 van 5 sterren (95 totale beoordelingen)\nCRIVIT\nKinder ski-jas\nMega deal!\n23.99\n-37%\n14.99",
+   "tekst": "4.8\n(97)\n4.8 van 5 sterren (97 totale beoordelingen)\nCRIVIT\nKinder ski-jas\nMega deal!\n23.99\n-37%\n14.99",
    "img": "https://www.lidl.nl/assets/gcp18d260695eed44bebfff60e8e2ad7cd1.png",
    "alt": "pink/navy/hellblau",
    "href": "",
@@ -193,49 +213,9 @@
    }
   },
   {
-   "tekst": "4.5\n(73)\n4.5 van 5 sterren (73 totale beoordelingen)\nCRIVIT\nHeren snowboots, waterdicht (Marineblauw, 44)\n21.99\n-18%\n17.99",
-   "img": "https://www.lidl.nl/assets/gcp15cc4dbf19eb4e34bc388a99ce1d3e03.png",
-   "alt": "navy",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4.8\n(6161)\n4.8 van 5 sterren (6161 totale beoordelingen)\nPARKSIDE®\n20 V Accu met lader - 4 Ah accu en 4,5 A snellader\nBij losse aankoop: 32.98\n-12%\n28.99",
-   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
-   "alt": "Logo X20V TEAM",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4.8\n(5182)\n4.8 van 5 sterren (5182 totale beoordelingen)\nPARKSIDE®\n20 V Accuset - 2x 4 Ah\nBij losse aankoop: 39.98\n-12%\n34.99",
-   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
-   "alt": "Logo X20V TEAM",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4.7\n(110)\n4.7 van 5 sterren (110 totale beoordelingen)\nCRIVIT\nKinder snowboots\n17.99\n-16%\n14.99",
+   "tekst": "4.7\n(118)\n4.7 van 5 sterren (118 totale beoordelingen)\nCRIVIT\nKinder snowboots\n17.99\n-16%\n14.99",
    "img": "https://www.lidl.nl/assets/gcpb6f0c062bf614c0492bc92084d12ab8e.jpg",
    "alt": "navy/pink",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4.7\n(15)\n4.7 van 5 sterren (15 totale beoordelingen)\nESMARA MEN\nHeren kersthoodie\nMega deal!\n12.99\n-30%\n8.99",
-   "img": "https://www.lidl.nl/assets/gcp32cd8e9fb70d47bd9e739d93232fa2fd.png",
-   "alt": "grün",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -253,7 +233,37 @@
    }
   },
   {
-   "tekst": "4.8\n(474)\n4.8 van 5 sterren (474 totale beoordelingen)\nPARKSIDE®\n20 V Accu - 2 Ah\nMega deal!\n19.99\n-25%\n14.99",
+   "tekst": "5\n(1)\n5 van 5 sterren (1 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-slagmoersleutel - 1/2\", 1898 Nm (Excl. accu en lader)\nMega deal!\n79.99\n-25%\n59.99\nOok in de winkel 14/12 - 20/12",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(15)\n4.7 van 5 sterren (15 totale beoordelingen)\nESMARA MEN\nHeren kersthoodie\nMega deal!\n12.99\n-30%\n8.99",
+   "img": "https://www.lidl.nl/assets/gcp32cd8e9fb70d47bd9e739d93232fa2fd.png",
+   "alt": "grün",
+   "href": "",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(480)\n4.8 van 5 sterren (480 totale beoordelingen)\nPARKSIDE®\n20 V Accu - 2 Ah\nMega deal!\n19.99\n-25%\n14.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(31)\n4.8 van 5 sterren (31 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-reciprozaag (Excl. accu en lader)\nMega deal!\n39.99\n-25%\n29.99\nOok in de winkel 14/12 - 20/12",
    "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
    "alt": "Logo X20V TEAM",
    "href": "",
@@ -273,7 +283,17 @@
    }
   },
   {
-   "tekst": "4.8\n(28)\n4.8 van 5 sterren (28 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-reciprozaag (Excl. accu en lader)\nMega deal!\n39.99\n-25%\n29.99\nOok in de winkel 14/12 - 20/12",
+   "tekst": "3.9\n(63)\n3.9 van 5 sterren (63 totale beoordelingen)\nPARKSIDE®\nKruislijnlaser met statief\nMega deal!\n21.99\n-45%\n11.99",
+   "img": "https://www.lidl.nl/assets/gcp0ad0d5b4f44a4b44a6daa1e236fd48e0.jpg",
+   "alt": "Parkside kruislijnlaser op statief voor nauwkeurige metingen.",
+   "href": "https://www.lidl.nl/p/parkside-kruislijnlaser-met-statief/p100398744#searchTrackingMasterId=Product.100398744&searchTrackingOrigPos=1&searchTrackingTitle=Kruislijnlaser%2Bmet%2Bstatief&searchTrackingPageSize=48&searchTrackingPos=29&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100398744&list=parkside",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(210)\n4.7 van 5 sterren (210 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-slagschroevendraaier - 1/4\", 226 Nm (Excl. accu en lader)\nMega deal!\n39.99\n-25%\n29.99\nOok in de winkel 14/12 - 20/12",
    "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
    "alt": "Logo X20V TEAM",
    "href": "",
@@ -293,9 +313,19 @@
    }
   },
   {
-   "tekst": "5\n(1)\n5 van 5 sterren (1 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-slagmoersleutel - 1/2\", 1898 Nm (Excl. accu en lader)\nMega deal!\n79.99\n-25%\n59.99\nOok in de winkel 14/12 - 20/12",
-   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
-   "alt": "Logo X20V TEAM",
+   "tekst": "4.7\n(28)\n4.7 van 5 sterren (28 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nImpact bitset, 40-delig\nMega deal!\n7.99\n-25%\n5.99\nOok in de winkel 14/12 - 20/12",
+   "img": "https://www.lidl.nl/assets/gcpe4907024c5c24ad6bf3c0bb35921b42d.png",
+   "alt": "Schroefbitset in een geopende kunststof koffer",
+   "href": "https://www.lidl.nl/p/parkside-performance-impact-bitset-40-delig/p100409236#searchTrackingMasterId=Product.100409236&searchTrackingOrigPos=1&searchTrackingTitle=Impact%2Bbitset%252C%2B40-delig&searchTrackingPageSize=48&searchTrackingPos=32&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100409236&list=parkside",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(91)\n4.7 van 5 sterren (91 totale beoordelingen)\nESMARA MEN\nHeren thermoshirt\nMega deal!\n5.99\n-33%\n3.99\nOok in de winkel vanaf 17/12 - 23/12",
+   "img": "https://www.lidl.nl/assets/gcpe3fc50b9c4ec47f18aae36aef8c96f3e.jpg",
+   "alt": "schwarz",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -303,37 +333,7 @@
    }
   },
   {
-   "tekst": "5\n(15)\n5 van 5 sterren (15 totale beoordelingen)\nCRIVIT\nBalaclava\nMega deal!\n5.99\n-33%\n3.99",
-   "img": "https://www.lidl.nl/assets/gcpf7f8b9fe0c214b249dc78e6effee8882.png",
-   "alt": "Zwarte bivakmuts met mesh details en logo onderaan",
-   "href": "https://www.lidl.nl/p/crivit-balaclava/p100412206#searchTrackingMasterId=Product.100412206&searchTrackingOrigPos=1&searchTrackingTitle=Balaclava&searchTrackingPageSize=48&searchTrackingPos=31&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100412206&list=parkside",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "3.9\n(62)\n3.9 van 5 sterren (62 totale beoordelingen)\nPARKSIDE®\nKruislijnlaser met statief\nMega deal!\n21.99\n-45%\n11.99",
-   "img": "https://www.lidl.nl/assets/gcp0ad0d5b4f44a4b44a6daa1e236fd48e0.jpg",
-   "alt": "Parkside kruislijnlaser op statief voor nauwkeurige metingen.",
-   "href": "https://www.lidl.nl/p/parkside-kruislijnlaser-met-statief/p100398744#searchTrackingMasterId=Product.100398744&searchTrackingOrigPos=1&searchTrackingTitle=Kruislijnlaser%2Bmet%2Bstatief&searchTrackingPageSize=48&searchTrackingPos=32&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100398744&list=parkside",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "4.6\n(1280)\n4.6 van 5 sterren (1280 totale beoordelingen)\nPARKSIDE®\n20 V Mini-accu-kettingzaag - 15 cm (Excl. accu en lader)\nMega deal!\n34.99\n-42%\n19.99",
-   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
-   "alt": "Logo X20V TEAM",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4.7\n(47)\n4.7 van 5 sterren (47 totale beoordelingen)\nLUPILU®\nKinder snowboots\n17.99\n-16%\n14.99",
+   "tekst": "4.7\n(52)\n4.7 van 5 sterren (52 totale beoordelingen)\nLUPILU®\nKinder snowboots\n17.99\n-16%\n14.99",
    "img": "https://www.lidl.nl/assets/gcpe461baa122684b9dbcccfee2188771a7.png",
    "alt": "hellblau",
    "href": "",
@@ -343,9 +343,19 @@
    }
   },
   {
-   "tekst": "4\n(79)\n4 van 5 sterren (79 totale beoordelingen)\nESMARA®\nDames thermolegging\nMega deal!\n4.99\n-20%\n3.99\nOok in de winkel vanaf 17/12 - 23/12",
-   "img": "https://www.lidl.nl/assets/gcp616a6cd822d44c4cae15b3466699c00a.jpg",
-   "alt": "lila",
+   "tekst": "5\n(16)\n5 van 5 sterren (16 totale beoordelingen)\nCRIVIT\nBalaclava\nMega deal!\n5.99\n-33%\n3.99",
+   "img": "https://www.lidl.nl/assets/gcpf7f8b9fe0c214b249dc78e6effee8882.png",
+   "alt": "Zwarte bivakmuts met mesh details en logo onderaan",
+   "href": "https://www.lidl.nl/p/crivit-balaclava/p100412206#searchTrackingMasterId=Product.100412206&searchTrackingOrigPos=1&searchTrackingTitle=Balaclava&searchTrackingPageSize=48&searchTrackingPos=35&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100412206&list=parkside",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(1285)\n4.5 van 5 sterren (1285 totale beoordelingen)\nPARKSIDE®\n20 V Mini-accu-kettingzaag - 15 cm (Excl. accu en lader)\nMega deal!\n34.99\n-42%\n19.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -353,9 +363,9 @@
    }
   },
   {
-   "tekst": "4.7\n(91)\n4.7 van 5 sterren (91 totale beoordelingen)\nESMARA MEN\nHeren thermoshirt\nMega deal!\n5.99\n-33%\n3.99\nOok in de winkel vanaf 17/12 - 23/12",
-   "img": "https://www.lidl.nl/assets/gcpe3fc50b9c4ec47f18aae36aef8c96f3e.jpg",
-   "alt": "schwarz",
+   "tekst": "4\n(85)\n4 van 5 sterren (85 totale beoordelingen)\nESMARA®\nDames thermolegging\nMega deal!\n4.99\n-20%\n3.99\nOok in de winkel vanaf 17/12 - 23/12",
+   "img": "https://www.lidl.nl/assets/gcp616a6cd822d44c4cae15b3466699c00a.jpg",
+   "alt": "lila",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -373,7 +383,27 @@
    }
   },
   {
-   "tekst": "4.7\n(210)\n4.7 van 5 sterren (210 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-slagschroevendraaier - 1/4\", 226 Nm (Excl. accu en lader)\nMega deal!\n39.99\n-25%\n29.99\nOok in de winkel 14/12 - 20/12",
+   "tekst": "4.4\n(101)\n4.4 van 5 sterren (101 totale beoordelingen)\nPARKSIDE®\nBovenfrees - 1200 W - Elektrische freesmachine voor hout en kunststof (Incl. frezenset)\nMega deal!\n44.99\n-44%\n24.99",
+   "img": "https://www.lidl.nl/assets/gcp6ba5e5d20ed247488aa403c52dae2a78.jpg",
+   "alt": "Groene en zwarte elektrische bovenfrees met snoer, op een standaard.",
+   "href": "https://www.lidl.nl/p/parkside-bovenfrees-1200-w-elektrische-freesmachine-voor-hout-en-kunststof-incl-frezenset/p100395738#searchTrackingMasterId=Product.100395738&searchTrackingOrigPos=1&searchTrackingTitle=Bovenfrees%2B-%2B1200%2BW%2B-%2BElektrische%2Bfreesmachine%2Bvoor%2Bhout%2Ben%2Bkunststof%2B%2528Incl.%2Bfrezenset%2529&searchTrackingPageSize=48&searchTrackingPos=39&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100395738&list=parkside",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(67)\n4.4 van 5 sterren (67 totale beoordelingen)\nSILVERCREST®\nGourmetstel, raclette & grill voor 8 personen\n23.99\n-16%\n19.99\nOok in de winkel 10/12 - 16/12",
+   "img": "https://www.lidl.nl/assets/gcpc1304c8f08be41658bf47ef5a815103c.png",
+   "alt": "Elektrische raclette grill met gegrilde groenten, vlees en zeevruchten.",
+   "href": "https://www.lidl.nl/p/silvercrest-gourmetstel-raclette-grill-voor-8-personen/p100409195#searchTrackingMasterId=Product.100409195&searchTrackingOrigPos=1&searchTrackingTitle=Gourmetstel%252C%2Braclette%2B%2526%2Bgrill%2Bvoor%2B8%2Bpersonen&searchTrackingPageSize=48&searchTrackingPos=40&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100409195&list=parkside",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(6440)\n4.8 van 5 sterren (6440 totale beoordelingen)\nPARKSIDE®\n20 V Accu's met lader - 2x 4 Ah accu's en 4,5 A snellader\nBij losse aankoop: 52.97\n-11%\n46.99",
    "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
    "alt": "Logo X20V TEAM",
    "href": "",
@@ -383,37 +413,7 @@
    }
   },
   {
-   "tekst": "4.7\n(25)\n4.7 van 5 sterren (25 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nImpact bitset, 40-delig\nMega deal!\n7.99\n-25%\n5.99\nOok in de winkel 14/12 - 20/12",
-   "img": "https://www.lidl.nl/assets/gcpe4907024c5c24ad6bf3c0bb35921b42d.png",
-   "alt": "Schroefbitset in een geopende kunststof koffer",
-   "href": "https://www.lidl.nl/p/parkside-performance-impact-bitset-40-delig/p100409236#searchTrackingMasterId=Product.100409236&searchTrackingOrigPos=1&searchTrackingTitle=Impact%2Bbitset%252C%2B40-delig&searchTrackingPageSize=48&searchTrackingPos=39&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100409236&list=parkside",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "4.4\n(99)\n4.4 van 5 sterren (99 totale beoordelingen)\nPARKSIDE®\nBovenfrees - 1200 W - Elektrische freesmachine voor hout en kunststof (Incl. frezenset)\nMega deal!\n44.99\n-44%\n24.99",
-   "img": "https://www.lidl.nl/assets/gcp6ba5e5d20ed247488aa403c52dae2a78.jpg",
-   "alt": "Groene en zwarte elektrische bovenfrees met snoer, op een standaard.",
-   "href": "https://www.lidl.nl/p/parkside-bovenfrees-1200-w-elektrische-freesmachine-voor-hout-en-kunststof-incl-frezenset/p100395738#searchTrackingMasterId=Product.100395738&searchTrackingOrigPos=1&searchTrackingTitle=Bovenfrees%2B-%2B1200%2BW%2B-%2BElektrische%2Bfreesmachine%2Bvoor%2Bhout%2Ben%2Bkunststof%2B%2528Incl.%2Bfrezenset%2529&searchTrackingPageSize=48&searchTrackingPos=40&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100395738&list=parkside",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "4.4\n(66)\n4.4 van 5 sterren (66 totale beoordelingen)\nSILVERCREST®\nGourmetstel, raclette & grill voor 8 personen\n23.99\n-16%\n19.99\nOok in de winkel 10/12 - 16/12",
-   "img": "https://www.lidl.nl/assets/gcpc1304c8f08be41658bf47ef5a815103c.png",
-   "alt": "Elektrische raclette grill met gegrilde groenten, vlees en zeevruchten.",
-   "href": "https://www.lidl.nl/p/silvercrest-gourmetstel-raclette-grill-voor-8-personen/p100409195#searchTrackingMasterId=Product.100409195&searchTrackingOrigPos=1&searchTrackingTitle=Gourmetstel%252C%2Braclette%2B%2526%2Bgrill%2Bvoor%2B8%2Bpersonen&searchTrackingPageSize=48&searchTrackingPos=41&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100409195&list=parkside",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "4.7\n(40)\n4.7 van 5 sterren (40 totale beoordelingen)\nESMARA®\nPremium dames thermoshirt met merinowol\n14.99\nGoedkoper\n13.99",
+   "tekst": "4.7\n(41)\n4.7 van 5 sterren (41 totale beoordelingen)\nESMARA®\nPremium dames thermoshirt met merinowol\n14.99\nGoedkoper\n13.99",
    "img": "https://www.lidl.nl/assets/gcpc22fa35a27ce445e8fce7a6787b68dbc.png",
    "alt": "schwarz",
    "href": "",
@@ -423,29 +423,9 @@
    }
   },
   {
-   "tekst": "4\n(344)\n4 van 5 sterren (344 totale beoordelingen)\nPARKSIDE®\nAccu-bladblazer en -bladzuiger 40 V, zonder accu's en lader\n39.99\nGoedkoper\n36.99",
-   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
-   "alt": "Logo X20V TEAM",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4.3\n(34)\n4.3 van 5 sterren (34 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-schuurmachine - excentrisch of vlak (Excl. accu en lader)\n41.99\n-16%\n34.99\nOok in de winkel 14/12 - 20/12",
-   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
-   "alt": "Logo X20V TEAM",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4.8\n(6155)\n4.8 van 5 sterren (6155 totale beoordelingen)\nPARKSIDE®\n20 V Accu's met lader - 2x 4 Ah accu's en 4,5 A snellader\nBij losse aankoop: 52.97\n-11%\n46.99",
-   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
-   "alt": "Logo X20V TEAM",
+   "tekst": "4.7\n(9)\n4.7 van 5 sterren (9 totale beoordelingen)\nLIVARNO®\nTV-meubel met rolluikdeuren »Singapur«, 160 x 40 x 50 cm\n119.-\n€ 19.01 goedkoper\n99.99",
+   "img": "https://www.lidl.nl/assets/gcpd6f08842da03489193e8385a73763f6a.png",
+   "alt": "dunkel",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {
@@ -463,237 +443,7 @@
    }
   },
   {
-   "tekst": "4.7\n(15)\n4.7 van 5 sterren (15 totale beoordelingen)\nCRIVIT\nHeren ondershirt\n14.99\nGoedkoper\n13.99",
-   "img": "https://www.lidl.nl/assets/gcp0d23d88672284b628b7f77bf6edcc2d2.png",
-   "alt": "schwarz",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "4.6\n(7)\n4.6 van 5 sterren (7 totale beoordelingen)\nLIVARNO®\nTV-meubel met rolluikdeuren »Singapur«, 160 x 40 x 50 cm (Licht)\n119.-\n€ 19.01 goedkoper\n99.99",
-   "img": "https://www.lidl.nl/assets/gcp13a41bd3c5d94ed1a55983c0b167a542.png",
-   "alt": "hell",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "RAPID\nHandtacker »RPC7« (West)\n36.99\nGoedkoper\n34.99",
-   "img": "https://www.lidl.nl/assets/gcp27ea6c316083401895ae19c97bd2fb7d.jpg",
-   "alt": "Blauwe handtacker «RPC7» met Powercurve Technology.",
-   "href": "https://www.lidl.nl/p/rapid-handtacker-rpc7/p100414430001#searchTrackingMasterId=Product.100414430001&searchTrackingOrigPos=1&searchTrackingTitle=RAPID%2BHandtacker%2B%25C2%25BBRPC7%25C2%25AB%2B%2528West%2529&searchTrackingPageSize=48&searchTrackingPos=820&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100414430001&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "RAPID\nPneumatische tacker »PB131«, incl. koffer en accessoires\n94.99\n-13%\n81.99",
-   "img": "https://www.lidl.nl/assets/gcpdc4d579d2f4e42479e94a1c5792dbe44.jpg",
-   "alt": "LIVARNO® PB131 tacker op perslucht met koffer en accessoires.",
-   "href": "https://www.lidl.nl/p/rapid-pneumatische-tacker-pb131-incl-koffer-en-accessoires/p100414451#searchTrackingMasterId=Product.100414451&searchTrackingOrigPos=1&searchTrackingTitle=Pneumatische%2Btacker%2B%25C2%25BBPB131%25C2%25AB%252C%2Bincl.%2Bkoffer%2Ben%2Baccessoires&searchTrackingPageSize=48&searchTrackingPos=821&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100414451&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "4.7\n(3)\n4.7 van 5 sterren (3 totale beoordelingen)\nECOVACS\nRobot raamwisser »Winbot Mini«, automatische raamwisser met sproeifunctie\n249.-\n€ 20 goedkoper\n229.-",
-   "img": "https://www.lidl.nl/assets/gcp1067b429ceb346dcb6897264db8a3b92.png",
-   "alt": "Witte robotruitenreiniger met een bruin lederen handvat",
-   "href": "https://www.lidl.nl/p/ecovacs-robot-raamwisser-winbot-mini-automatische-raamwisser-met-sproeifunctie/p100414523#searchTrackingMasterId=Product.100414523&searchTrackingOrigPos=1&searchTrackingTitle=Robot%2Braamwisser%2B%25C2%25BBWinbot%2BMini%25C2%25AB%252C%2Bautomatische%2Braamwisser%2Bmet%2Bsproeifunctie&searchTrackingPageSize=48&searchTrackingPos=822&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100414523&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "4.8\n(40)\n4.8 van 5 sterren (40 totale beoordelingen)\nLIVARNO®\nStaande LED-lamp (Zonder sterreneffect)\n17.99\nGoedkoper\n16.99",
-   "img": "https://www.lidl.nl/assets/gcp0a5a3ab397d547b297c2f661e8f80961.png",
-   "alt": "LIVARNO® Staande LED-lamp (Zonder sterreneffect)",
-   "href": "https://www.lidl.nl/p/livarno-staande-led-lamp/p100414545001#searchTrackingMasterId=Product.100414545001&searchTrackingOrigPos=1&searchTrackingTitle=LIVARNO%25C2%25AE%2BStaande%2BLED-lamp%2B%2528Zonder%2Bsterreneffect%2529&searchTrackingPageSize=48&searchTrackingPos=823&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100414545001&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "4.7\n(51)\n4.7 van 5 sterren (51 totale beoordelingen)\nUnisex oversized pluche hoodie »Grinch« (S/M)\nMega deal!\n14.99\n-40%\n8.99",
-   "img": "https://www.lidl.nl/assets/gcpdd911beef9e841b9be827b3612c96098.png",
-   "alt": "Lange groene fleece hoodie met Grinch-opdruk.",
-   "href": "https://www.lidl.nl/p/unisex-oversized-pluche-hoodie-grinch/p100414602001#searchTrackingMasterId=Product.100414602001&searchTrackingOrigPos=1&searchTrackingTitle=Unisex%2Boversized%2Bpluche%2Bhoodie%2B%25C2%25BBGrinch%25C2%25AB%2B%2528S%252FM%2529&searchTrackingPageSize=48&searchTrackingPos=824&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100414602001&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "BABYGO\nAutostoel Lumo i-Size, 15 maanden-12 jaar, 76-150 cm\n69.99\nGoedkoper\n63.99",
-   "img": "https://www.lidl.nl/assets/gcp71d3b3e906a5432aae19e77d08dc6deb.png",
-   "alt": "BABYGO Lumo I-Size kinderautostoeltje in het zwart.",
-   "href": "https://www.lidl.nl/p/babygo-autostoel-lumo-i-size-15-maanden-12-jaar-76-150-cm/p100414956#searchTrackingMasterId=Product.100414956&searchTrackingOrigPos=1&searchTrackingTitle=Autostoel%2BLumo%2Bi-Size%252C%2B15%2Bmaanden-12%2Bjaar%252C%2B76-150%2Bcm&searchTrackingPageSize=48&searchTrackingPos=825&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100414956&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "BABYGO\nXL ballenbak met mat en ballen\n109.-\n€ 10.01 goedkoper\n98.99",
-   "img": "https://www.lidl.nl/assets/gcp1233817560ac4e1ca55030a19eda8bec.jpg",
-   "alt": "BABYGO Playpark mit Matte und Bällen met draagtas, mat en ballen [afbeelding AI-gegenereerd]",
-   "href": "https://www.lidl.nl/p/babygo-xl-ballenbak-met-mat-en-ballen/p100414957#searchTrackingMasterId=Product.100414957&searchTrackingOrigPos=1&searchTrackingTitle=XL%2Bballenbak%2Bmet%2Bmat%2Ben%2Bballen&searchTrackingPageSize=48&searchTrackingPos=826&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100414957&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "BABYGO\nKinderwagen set Evolution 3-in-1, tot 22 kg\n309.-\n€ 50 goedkoper\n259.-",
-   "img": "https://www.lidl.nl/assets/gcpccf5a82309de4df2a5ab5fe5096bcb14.png",
-   "alt": "beige",
-   "href": "",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
-   "tekst": "CARRERA\nPosition Tower\n66.99\nGoedkoper\n61.99",
-   "img": "https://www.lidl.nl/assets/gcp7fe252b7254147b1a1125c16828a8c82.png",
-   "alt": "CARRERA Digital Position Tower voor racebanen",
-   "href": "https://www.lidl.nl/p/carrera-position-tower/p100415571#searchTrackingMasterId=Product.100415571&searchTrackingOrigPos=1&searchTrackingTitle=Position%2BTower&searchTrackingPageSize=48&searchTrackingPos=836&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100415571&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "HOME DELUXE\nZwembadfilter patroon »Stream Big«\n59.99\n-16%\n49.99",
-   "img": "https://www.lidl.nl/assets/gcp2809e4543d5b4c42984d54205a251ec4.jpg",
-   "alt": "HOME DELUXE Stream Big zwembadfilterpatroon.",
-   "href": "https://www.lidl.nl/p/home-deluxe-zwembadfilter-patroon-stream-big/p100415710#searchTrackingMasterId=Product.100415710&searchTrackingOrigPos=1&searchTrackingTitle=Zwembadfilter%2Bpatroon%2B%25C2%25BBStream%2BBig%25C2%25AB&searchTrackingPageSize=48&searchTrackingPos=837&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100415710&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "BEBECONFORT\nBaby verzorgingsset »Dog & Seagulls«, 5-delig\n29.99\nGoedkoper\n27.99",
-   "img": "https://www.lidl.nl/assets/gcp96e0382cd97348d287a73c9b7e68813d.jpg",
-   "alt": "BEBECONFORT 5-delige babyverzorgingsset met hond- en meeuwendessin, inclusief thermometer en borstel.",
-   "href": "https://www.lidl.nl/p/bebeconfort-baby-verzorgingsset-dog-seagulls-5-delig/p100416355#searchTrackingMasterId=Product.100416355&searchTrackingOrigPos=1&searchTrackingTitle=Baby%2Bverzorgingsset%2B%25C2%25BBDog%2B%2526%2BSeagulls%25C2%25AB%252C%2B5-delig&searchTrackingPageSize=48&searchTrackingPos=838&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416355&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "BEBECONFORT\nReisbuggy »Zephir«, ultracompact, tot 22 kg\n129.-\n€ 10 goedkoper\n119.-",
-   "img": "https://www.lidl.nl/assets/gcp263aa59d29ea475c91588391b845df75.jpg",
-   "alt": "BEBECONFORT Handbagage reisbuggy Zephir in grijs",
-   "href": "https://www.lidl.nl/p/bebeconfort-reisbuggy-zephir-ultracompact-tot-22-kg/p100416366#searchTrackingMasterId=Product.100416366&searchTrackingOrigPos=1&searchTrackingTitle=Reisbuggy%2B%25C2%25BBZephir%25C2%25AB%252C%2Bultracompact%252C%2Btot%2B22%2Bkg&searchTrackingPageSize=48&searchTrackingPos=839&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416366&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "BEBECONFORT\nKinderwagen »Artic«, tot 22 kg\nMega deal!\n139.-\n€ 39.01 goedkoper\n99.99",
-   "img": "https://www.lidl.nl/assets/gcp960135e8ad88478cb41711c5684c58e1.jpg",
-   "alt": "BEBECONFORT Artic kinderwagen in donkergrijs, tot 22 kg",
-   "href": "https://www.lidl.nl/p/bebeconfort-kinderwagen-artic-tot-22-kg/p100416381#searchTrackingMasterId=Product.100416381&searchTrackingOrigPos=1&searchTrackingTitle=Kinderwagen%2B%25C2%25BBArtic%25C2%25AB%252C%2Btot%2B22%2Bkg&searchTrackingPageSize=48&searchTrackingPos=840&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416381&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "BEBECONFORT\nBuggy »Rainbow«, tot 22 kg\n85.99\nGoedkoper\n77.99",
-   "img": "https://www.lidl.nl/assets/gcp3474f35812c5498991d369a37f514b14.jpg",
-   "alt": "Donkergrijze Bebeconfort Rainbow buggy.",
-   "href": "https://www.lidl.nl/p/bebeconfort-buggy-rainbow-tot-22-kg/p100416388#searchTrackingMasterId=Product.100416388&searchTrackingOrigPos=1&searchTrackingTitle=Buggy%2B%25C2%25BBRainbow%25C2%25AB%252C%2Btot%2B22%2Bkg&searchTrackingPageSize=48&searchTrackingPos=841&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416388&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "FEHN\nBaby activiteitenspeeltje kubus »Otter Theo«\n15.99\nGoedkoper\n14.99",
-   "img": "https://www.lidl.nl/assets/gcp9e1a6f7aacaa4250aed564add9e10ea6.jpg",
-   "alt": "FEHN Otter Theo activiteitenkubus met bevestigingsring en diverse speelelementen.",
-   "href": "https://www.lidl.nl/p/fehn-baby-activiteitenspeeltje-kubus-otter-theo/p100416398#searchTrackingMasterId=Product.100416398&searchTrackingOrigPos=1&searchTrackingTitle=Baby%2Bactiviteitenspeeltje%2Bkubus%2B%25C2%25BBOtter%2BTheo%25C2%25AB&searchTrackingPageSize=48&searchTrackingPos=842&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416398&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "BIG\nSpeelgoed verkeersborden\nMega deal!\n31.99\n-28%\n22.99",
-   "img": "https://www.lidl.nl/assets/gcp330a181b24e643a5adab71e906e21cef.jpg",
-   "alt": "BIG speelgoed verkeersborden met voeten en verwisselbare borden.",
-   "href": "https://www.lidl.nl/p/big-speelgoed-verkeersborden/p100416419#searchTrackingMasterId=Product.100416419&searchTrackingOrigPos=1&searchTrackingTitle=Speelgoed%2Bverkeersborden&searchTrackingPageSize=48&searchTrackingPos=843&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416419&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "LEIFHEIT\nStrijkplankhoes Heat Reflect L/Universal\nMega deal!\n39.99\n-42%\n22.99",
-   "img": "https://www.lidl.nl/assets/gcp54bd75484f4645698c6cb955cc073c1e.png",
-   "alt": "Ruimtelijk zicht: LEIFHEIT strijkplankovertrek Heat Reflect L/Universal",
-   "href": "https://www.lidl.nl/p/leifheit-strijkplankhoes-heat-reflect-l-universal/p100416755#searchTrackingMasterId=Product.100416755&searchTrackingOrigPos=1&searchTrackingTitle=Strijkplankhoes%2BHeat%2BReflect%2BL%252FUniversal&searchTrackingPageSize=48&searchTrackingPos=844&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416755&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "LEIFHEIT\nStrijkplankhoes Cotton Classic Universal\nMega deal!\n44.99\n-44%\n24.99",
-   "img": "https://www.lidl.nl/assets/gcp156b918aefd442a9a47e96f75b4e2c98.png",
-   "alt": "Ruimtelijk weergave: LEIFHEIT Strijkplankovertrek Cotton Classic Universal",
-   "href": "https://www.lidl.nl/p/leifheit-strijkplankhoes-cotton-classic-universal/p100416759#searchTrackingMasterId=Product.100416759&searchTrackingOrigPos=1&searchTrackingTitle=Strijkplankhoes%2BCotton%2BClassic%2BUniversal&searchTrackingPageSize=48&searchTrackingPos=845&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416759&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "LEIFHEIT\nStrijkplankhoes Perfect Steam Air Board Express Uni\nMega deal!\n44.99\n-44%\n24.99",
-   "img": "https://www.lidl.nl/assets/gcp9a38964d8e2c4aaaa91a84b139c53cb8.png",
-   "alt": "Ruimtelijk weergave: LEIFHEIT Strijkplankovertrek Perfect Steam Air Board Express Uni",
-   "href": "https://www.lidl.nl/p/leifheit-strijkplankhoes-perfect-steam-air-board-express-uni/p100416785#searchTrackingMasterId=Product.100416785&searchTrackingOrigPos=1&searchTrackingTitle=Strijkplankhoes%2BPerfect%2BSteam%2BAir%2BBoard%2BExpress%2BUni&searchTrackingPageSize=48&searchTrackingPos=846&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416785&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "LEIFHEIT\nStrijkplankhoes Thermo Reflect L/Universal\nMega deal!\n44.99\n-44%\n24.99",
-   "img": "https://www.lidl.nl/assets/gcpe580a7e68bce4575bccbdb0a4a30e4b7.png",
-   "alt": "LEIFHEIT Strijkplankhoes Thermo Reflect L/Universal",
-   "href": "https://www.lidl.nl/p/leifheit-strijkplankhoes-thermo-reflect-l-universal/p100416788#searchTrackingMasterId=Product.100416788&searchTrackingOrigPos=1&searchTrackingTitle=Strijkplankhoes%2BThermo%2BReflect%2BL%252FUniversal&searchTrackingPageSize=48&searchTrackingPos=847&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100416788&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "5\n(1)\n5 van 5 sterren (1 totale beoordelingen)\nLIVARNO®\nModulaire bank set, lichtgrijs, 3-delig, middenelement en hoekelementen\nBij losse aankoop: 447.99\n€ 48.99 goedkoper\n399.-",
-   "img": "https://www.lidl.nl/assets/gcpda76763ba92d4b05a0a52e7bee5c9d57.jpg",
-   "alt": "Lichtgrijze modulaire bank met 3 bijpassende kussens.",
-   "href": "https://www.lidl.nl/p/livarno-modulaire-bank-set-lichtgrijs-3-delig-middenelement-en-hoekelementen/p800014696#searchTrackingMasterId=Product.800014696&searchTrackingOrigPos=1&searchTrackingTitle=Modulaire%2Bbank%2Bset%252C%2Blichtgrijs%252C%2B3-delig%252C%2Bmiddenelement%2Ben%2Bhoekelementen&searchTrackingPageSize=48&searchTrackingPos=860&searchTrackingOrigPageSize=48&searchTrackingPage=18&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.800014696&list=undefined",
-   "sectie": "Black Friday deals 2027",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "4.8\n(1659)\n4.8 van 5 sterren (1659 totale beoordelingen)\nPARKSIDE®\n20 V Accu-klopboormachine - 45 Nm (Incl. 2x 2 Ah accu's en 2,4 A lader)\nBij losse aankoop: 60.97\n-11%\n53.99",
+   "tekst": "4.2\n(36)\n4.2 van 5 sterren (36 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-schuurmachine - excentrisch of vlak (Excl. accu en lader) (Vlakschuurmachine)\n41.99\n-16%\n34.99\nOok in de winkel 14/12 - 20/12",
    "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
    "alt": "Logo X20V TEAM",
    "href": "",
@@ -703,9 +453,29 @@
    }
   },
   {
-   "tekst": "4.7\n(159)\n4.7 van 5 sterren (159 totale beoordelingen)\nESMARA®\nPluche dames jurk (Print, XS (32/34))\n12.99\nGoedkoper\n11.99",
-   "img": "https://www.lidl.nl/assets/gcp069c68d874014ca19746e4a4abd7132a.jpeg",
-   "alt": "gemustert",
+   "tekst": "4.1\n(345)\n4.1 van 5 sterren (345 totale beoordelingen)\nPARKSIDE®\nAccu-bladblazer en -bladzuiger 40 V, zonder accu's en lader\n39.99\nGoedkoper\n36.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(9)\n4.8 van 5 sterren (9 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nKrachtdoppen- en bitset 1/4\"\nMega deal!\n11.99\n-25%\n8.99\nOok in de winkel 14/12 - 20/12",
+   "img": "https://www.lidl.nl/assets/gcpf83f3e92c84648f98a6723081fddc001.png",
+   "alt": "PARKSIDE PERFORMANCE 1/4' slagmoersleutelset, 21-delig, in koffer.",
+   "href": "https://www.lidl.nl/p/parkside-performance-krachtdoppen-en-bitset-1-4/p100412491#searchTrackingMasterId=Product.100412491&searchTrackingOrigPos=1&searchTrackingTitle=Krachtdoppen-%2Ben%2Bbitset%2B1%252F4%2522&searchTrackingPageSize=48&searchTrackingPos=47&searchTrackingOrigPageSize=48&searchTrackingPage=1&searchTrackingChannel=NL&searchTrackingEvent=click&searchTrackingId=Product.100412491&list=parkside",
+   "sectie": "Black Friday deals 2027",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(15)\n4.7 van 5 sterren (15 totale beoordelingen)\nCRIVIT\nHeren ondershirt\n14.99\nGoedkoper\n13.99",
+   "img": "https://www.lidl.nl/assets/gcp0d23d88672284b628b7f77bf6edcc2d2.png",
+   "alt": "schwarz",
    "href": "",
    "sectie": "Black Friday deals 2027",
    "attrs": {

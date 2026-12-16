@@ -1,10 +1,10 @@
 {
- "url": "https://www.jumbo.com/aanbiedingen/zoete-aardappelen/3025120",
+ "url": "https://www.jumbo.com/aanbiedingen/vifit-optimel-of-chocomel-gekoeld/3023456",
  "kaarten": [
   {
-   "tekst": "Zoete aardappelen\n\nZak 1 kilo\n\nvoor 2,49\nGeldig van ma 14 t/m zo 20 dec\nBij boodschappen bestellen geldt de aanbieding voor bezorg- en ophaalmomenten op ma 14 t/m zo 20 dec.",
-   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_11.png",
-   "alt": "Zoete aardappelen",
+   "tekst": "Vifit, Optimel of Chocomel gekoeld\n\nAlle pakjes of flesjes à 300-500 ml, per stuk\n\nvoor 0,99\nGeldig van ma 14 t/m zo 20 dec\nBij boodschappen bestellen geldt de aanbieding voor bezorg- en ophaalmomenten op ma 14 t/m zo 20 dec.",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_90.png",
+   "alt": "Vifit, Optimel of Chocomel gekoeld",
    "href": "",
    "sectie": "Wat eten we?",
    "attrs": {
@@ -15,11 +15,121 @@
    }
   },
   {
-   "tekst": "Jumbo Aardappelen Zoet 1 kg\n\n1 kg\n\nvoor 2,49\nOude prijs: € 3,79\n3,79\nNieuwe prijs: € 2,49\n2\n49\n€ 2,49 per kilo\n2,49/kilo",
-   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/09082023_1691587590828_1691587600490_8718452499281_1.png",
+   "tekst": "Vifit Goedemorgen! Drinkzuivel Aardbei/Sinaasappel 400 ml\nvoor 0,99\nOude prijs: € 1,91\n1,91\nNieuwe prijs: € 0,99\n0\n99\n€ 2,48 per liter\n2,48/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/03072025_1751509042101_1751509051659_208380_STK_08712800148494_H1N1.png",
    "alt": "",
-   "href": "https://www.jumbo.com/producten/jumbo-aardappelen-zoet-1-kg-383155ZK",
-   "sectie": "Zoete aardappelen",
+   "href": "https://www.jumbo.com/producten/vifit-goedemorgen-drinkzuivel-aardbeisinaasappel-400-ml-208380STK",
+   "sectie": "Vifit, Optimel of Chocomel gekoeld",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Vifit drinkyoghurt bosvruchten 500 ml\n\n500 ml\n\nvoor 0,99\nOude prijs: € 1,76\n1,76\nNieuwe prijs: € 0,99\n0\n99\n€ 1,98 per liter\n1,98/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/03072025_1751508821881_1751508831722_580961_PAK_08712800090731_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/vifit-drinkyoghurt-bosvruchten-500-ml-580961PAK",
+   "sectie": "Vifit Goedemorgen! Drinkzuivel Aardbei/Sinaasappel 400 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Optimel Proteïne Extra Drinkyoghurt Framboos Aardbei 0% Vet 330ML\nvoor 0,99\nOude prijs: € 1,89\n1,89\nNieuwe prijs: € 0,99\n0\n99\n€ 3,00 per liter\n3,00/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8712800002918_1789390825171_08712800002918_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/optimel-proteine-extra-drinkyoghurt-framboos-aardbei-0-vet-330ml-715101FLS",
+   "sectie": "Vifit drinkyoghurt bosvruchten 500 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Vifit drinkyoghurt perzik 500 ml\n\n500 ml\n\nvoor 0,99\nOude prijs: € 1,76\n1,76\nNieuwe prijs: € 0,99\n0\n99\n€ 1,98 per liter\n1,98/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/03072025_1751506998732_1751507008905_319600_PAK_08712800020400_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/vifit-drinkyoghurt-perzik-500-ml-319600PAK",
+   "sectie": "Optimel Proteïne Extra Drinkyoghurt Framboos Aardbei 0% Vet 330ML",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Vifit Goedemorgen! Zuiveldrink Aardbei/Kiwi/Banaan 400 ml\nvoor 0,99\nOude prijs: € 1,91\n1,91\nNieuwe prijs: € 0,99\n0\n99\n€ 2,48 per liter\n2,48/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/03072025_1751507437583_1751507448110_208417_FLS_08712800148456_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/vifit-goedemorgen-zuiveldrink-aardbeikiwibanaan-400-ml-208417FLS",
+   "sectie": "Vifit drinkyoghurt perzik 500 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Vifit Goedemorgen! Drinkzuivel Perzik/Abrikoos 400 ml\nvoor 0,99\nOude prijs: € 1,84\n1,84\nNieuwe prijs: € 0,99\n0\n99\n€ 2,48 per liter\n2,48/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/03072025_1751508855261_1751508864348_208379_STK_08712800148470_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/vifit-goedemorgen-drinkzuivel-perzikabrikoos-400-ml-208379STK",
+   "sectie": "Vifit Goedemorgen! Zuiveldrink Aardbei/Kiwi/Banaan 400 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Chocomel Protein 300 ml\nvoor 0,99\nOude prijs: € 2,29\n2,29\nNieuwe prijs: € 0,99\n0\n99\n€ 3,30 per liter\n3,30/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/5410438048294_1796897865005_05410438048294_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/chocomel-protein-300-ml-771956FLS",
+   "sectie": "Vifit Goedemorgen! Drinkzuivel Perzik/Abrikoos 400 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Vifit Goedemorgen! Drinkzuivel Framboos/Blauwe Bes 400 ml\nvoor 0,99\nOude prijs: € 2,00\n2,00\nNieuwe prijs: € 0,99\n0\n99\n€ 2,48 per liter\n2,48/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/03072025_1751509052940_1751509062798_208384_FLS_08712800148487_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/vifit-goedemorgen-drinkzuivel-framboosblauwe-bes-400-ml-208384FLS",
+   "sectie": "Chocomel Protein 300 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Vifit drinkyoghurt aardbei 500 ml\nvoor 0,99\nOude prijs: € 1,85\n1,85\nNieuwe prijs: € 0,99\n0\n99\n€ 1,98 per liter\n1,98/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/03072025_1751509605387_1751509614929_64668_PAK_08712800036029_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/vifit-drinkyoghurt-aardbei-500-ml-64668PAK",
+   "sectie": "Vifit Goedemorgen! Drinkzuivel Framboos/Blauwe Bes 400 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Optimel Proteïne Extra Drinkyoghurt Mango Sinaasappel 0% Vet 330ML\nvoor 0,99\nOude prijs: € 1,89\n1,89\nNieuwe prijs: € 0,99\n0\n99\n€ 3,00 per liter\n3,00/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8712800002925_1789390824467_08712800002925_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/optimel-proteine-extra-drinkyoghurt-mango-sinaasappel-0-vet-330ml-715100FLS",
+   "sectie": "Vifit drinkyoghurt aardbei 500 ml",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Optimel Drinkyoghurt Framboos 0% Vet 500ml\nvoor 0,99\nOude prijs: € 1,90\n1,90\nNieuwe prijs: € 0,99\n0\n99\n€ 1,98 per liter\n1,98/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/12052026_1778550732209_1778550734920_65700_PAK_08712800035732_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/optimel-drinkyoghurt-framboos-0-vet-500ml-65700PAK",
+   "sectie": "Optimel Proteïne Extra Drinkyoghurt Mango Sinaasappel 0% Vet 330ML",
+   "attrs": {
+    "data-v-57ee4c03": ""
+   }
+  },
+  {
+   "tekst": "Vifit drinkyoghurt rode vrucht 500 ml\nvoor 0,99\nOude prijs: € 1,76\n1,76\nNieuwe prijs: € 0,99\n0\n99\n€ 1,98 per liter\n1,98/liter",
+   "img": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/03072025_1751507811400_1751507821526_300136_PAK_08712800018469_H1N1.png",
+   "alt": "",
+   "href": "https://www.jumbo.com/producten/vifit-drinkyoghurt-rode-vrucht-500-ml-300136PAK",
+   "sectie": "Optimel Drinkyoghurt Framboos 0% Vet 500ml",
    "attrs": {
     "data-v-57ee4c03": ""
    }

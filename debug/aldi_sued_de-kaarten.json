@@ -3,6 +3,16 @@
  "aantal": 43,
  "kaarten": [
   {
+   "tekst": "NATUR LIEBLINGE\n\nTrauben dunkel kernlos 500 g\n\n500 g\n\n(4,38 €/1 kg)\n\n2,19 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/777d1719-907b-4feb-aaf9-e317a57d863d/Trauben%20dunkel%20kernlos%20500%20g",
+   "alt": "Trauben dunkel kernlos 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-trauben-dunkel-kernlos-500-g-000000000000228796",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
    "tekst": "NATUR LIEBLINGE\n\nKnoblauch 200 g\n\n200 g\n\n(3,45 €/1 kg)\n\n0,69 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2010c62c-133c-4db8-8411-97815c5f14b6/Knoblauch%20200%20g",
    "alt": "Knoblauch 200 g",
@@ -17,6 +27,16 @@
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/3edcecd0-84ed-4e56-9ff6-fd6bf8e22c91/Datteltomaten%20500%20g",
    "alt": "Datteltomaten 500 g",
    "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-datteltomaten-500-g-000000000000230372",
+   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nOrangen 2 kg\n\n2 kg\n\n(1,00 €/1 kg)\n\nSpare 20 %\n1,99 €²2,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/53331146-a492-40f1-9c66-8cfc00c811c1/Orangen%202%20kg",
+   "alt": "Orangen 2 kg",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-orangen-2-kg-000000000000266098",
    "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
    "attrs": {
     "data-track-type": "internal"
@@ -97,26 +117,6 @@
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/7365f08b-75d4-4e23-b7c5-597a7a7da4e3/Passionsfrchte%20Stck",
    "alt": "Passionsfrüchte, Stück",
    "href": "https://www.aldi-sued.de/produkt/aldi-kleine-schaetze-passionsfruechte-stueck-000000000000228626",
-   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Zespri Kiwi Sungold, Stück\n\n0,59 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6035c9e7-6136-411c-81b9-a12b201ce4f7/Zespri%20Kiwi%20Sungold%20Stck",
-   "alt": "Zespri Kiwi Sungold, Stück",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-zespri-kiwi-sungold-stueck-000000000000230597",
-   "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "NUR NUR NATUR\n\nBio Speisekartoffeln festkochend 1,5 kg\n\n1,5 kg\n\n(1,13 €/1 kg)\n\nSpare 15 %\n1,69 €²1,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/eafd3f11-f10a-4007-80ff-2cf00abcbc21/Bio%20Speisekartoffeln%20festkochend%2015%20kg",
-   "alt": "Bio Speisekartoffeln festkochend 1,5 kg",
-   "href": "https://www.aldi-sued.de/produkt/nur-nur-natur-bio-speisekartoffeln-festkochend-1-5-kg-000000000000606061",
    "sectie": "WOCHENANGEBOTE MO., 14.12. – SA., 19.12.",
    "attrs": {
     "data-track-type": "internal"
