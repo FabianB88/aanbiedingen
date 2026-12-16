@@ -1,6 +1,6 @@
 {
  "url": "https://www.jumbo.com/aanbiedingen/nu",
- "aantal": 67,
+ "aantal": 68,
  "kaarten": [
   {
    "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m di 12 jan",
@@ -8,6 +8,19 @@
    "alt": "Alle gourmet of pizzarette",
    "href": "https://www.jumbo.com/aanbiedingen/alle-gourmet-of-pizzarette/3022726",
    "sectie": "Samen spellen spelen",
+   "attrs": {
+    "data-testid": "heavy-promotion-card",
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-5ab5d9f3": ""
+   }
+  },
+  {
+   "tekst": "voor 2,49\nJumbo luxe feeststol\n\nma 14 t/m zo 20 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_65.png",
+   "alt": "Jumbo luxe feeststol",
+   "href": "https://www.jumbo.com/aanbiedingen/jumbo-luxe-feeststol/3023474",
+   "sectie": "Alle gourmet of pizzarette",
    "attrs": {
     "data-testid": "heavy-promotion-card",
     "data-v-826ac64e": "",

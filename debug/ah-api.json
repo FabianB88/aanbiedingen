@@ -176,7 +176,7 @@
    "hqId": 574301,
    "title": "De Zaanse Hoeve Halfvolle melk",
    "salesUnitSize": "2 l",
-   "unitPriceDescription": "prijs per liter €0.73",
+   "unitPriceDescription": "prijs per liter €0.79",
    "images": [
     {
      "width": 800,
@@ -211,7 +211,7 @@
    "promotionType": null,
    "bonusMechanism": null,
    "currentPrice": null,
-   "priceBeforeBonus": 1.45,
+   "priceBeforeBonus": 1.57,
    "orderAvailabilityStatus": "IN_ASSORTMENT",
    "orderAvailabilityDescription": null,
    "mainCategory": "Zuivel, eieren",
@@ -65649,7 +65649,7 @@
     {
      "id": "AH",
      "label": "AH",
-     "count": 7734,
+     "count": 7732,
      "display": true
     },
     {
@@ -65661,7 +65661,7 @@
     {
      "id": "AH Excellent",
      "label": "AH Excellent",
-     "count": 1136,
+     "count": 1139,
      "display": true
     },
     {
@@ -65679,7 +65679,7 @@
     {
      "id": "AH Terra",
      "label": "AH Terra",
-     "count": 485,
+     "count": 484,
      "display": true
     },
     {
@@ -66282,13 +66282,13 @@
     {
      "id": "1753",
      "label": "Bier",
-     "count": 808,
+     "count": 809,
      "display": true
     },
     {
      "id": "4508",
      "label": "Borrelhapjes",
-     "count": 625,
+     "count": 624,
      "display": true
     },
     {
@@ -66300,7 +66300,7 @@
     {
      "id": "998",
      "label": "Chocolade",
-     "count": 830,
+     "count": 829,
      "display": true
     },
     {
@@ -66588,7 +66588,7 @@
     {
      "id": "44492",
      "label": "Warme borrelhapjes",
-     "count": 323,
+     "count": 322,
      "display": true
     },
     {
@@ -66663,13 +66663,13 @@
     {
      "id": "sp_include_intolerance_geen_eieren",
      "label": "eieren",
-     "count": 13144,
+     "count": 13143,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_gluten",
      "label": "gluten",
-     "count": 10474,
+     "count": 10473,
      "display": true
     },
     {
@@ -66681,7 +66681,7 @@
     {
      "id": "sp_include_intolerance_geen_lupine",
      "label": "lupine",
-     "count": 15276,
+     "count": 15275,
      "display": true
     },
     {
@@ -66693,7 +66693,7 @@
     {
      "id": "sp_include_intolerance_geen_mosterd",
      "label": "mosterd",
-     "count": 13940,
+     "count": 13939,
      "display": true
     },
     {
@@ -66711,13 +66711,13 @@
     {
      "id": "sp_include_intolerance_geen_schelpdieren",
      "label": "schelpdieren",
-     "count": 15394,
+     "count": 15393,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_selderij",
      "label": "selderij",
-     "count": 14526,
+     "count": 14525,
      "display": true
     },
     {
@@ -66735,13 +66735,13 @@
     {
      "id": "sp_include_intolerance_geen_sulfiet",
      "label": "sulfiet",
-     "count": 14713,
+     "count": 14712,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_vis",
      "label": "vis",
-     "count": 14851,
+     "count": 14850,
      "display": true
     }
    ],
@@ -66756,13 +66756,13 @@
     {
      "id": "sp_include_dieet_laag_suiker",
      "label": "Laag suiker",
-     "count": 7329,
+     "count": 7331,
      "display": true
     },
     {
      "id": "sp_include_dieet_laag_vet",
      "label": "Laag vet",
-     "count": 5996,
+     "count": 5997,
      "display": true
     },
     {
@@ -66774,13 +66774,13 @@
     {
      "id": "sp_include_dieet_veganistisch",
      "label": "Veganistisch",
-     "count": 6355,
+     "count": 6354,
      "display": true
     },
     {
      "id": "sp_include_dieet_vegetarisch",
      "label": "Vegetarisch",
-     "count": 10018,
+     "count": 10017,
      "display": true
     }
    ],
@@ -66807,7 +66807,7 @@
     {
      "id": "c",
      "label": "Score C",
-     "count": 2946,
+     "count": 2945,
      "display": true
     },
     {
@@ -66819,7 +66819,7 @@
     {
      "id": "e",
      "label": "Score E",
-     "count": 3303,
+     "count": 3304,
      "display": true
     },
     {
@@ -66840,7 +66840,7 @@
     {
      "id": "Bonus",
      "label": "Bonus",
-     "count": 15835,
+     "count": 15834,
      "display": true
     }
    ],
@@ -66915,7 +66915,7 @@
     {
      "id": "sp_include_dieet_vegetarisch",
      "label": "Vegetarisch",
-     "count": 10018,
+     "count": 10017,
      "display": true
     }
    ],
@@ -66930,7 +66930,7 @@
     {
      "id": "sp_include_dieet_veganistisch",
      "label": "Veganistisch",
-     "count": 6355,
+     "count": 6354,
      "display": true
     }
    ],

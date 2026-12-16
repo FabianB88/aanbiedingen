@@ -1,5 +1,686 @@
 {
  "url": "https://www.lidl.nl/q/search?q=parkside",
- "aantal": 0,
- "kaarten": []
+ "aantal": 68,
+ "kaarten": [
+  {
+   "tekst": "4.5\n(1293)\n4.5 van 5 sterren (1293 totale beoordelingen)\nPARKSIDE®\n20 V Mini-accu-kettingzaag - 15 cm (Excl. accu en lader)\nMega deal!\n34.99\n-42%\n19.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.2\n(38)\n4.2 van 5 sterren (38 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-schuurmachine - excentrisch of vlak (Excl. accu en lader) (Vlakschuurmachine)\n41.99\n-16%\n34.99\nOok in de winkel 14/12 - 20/12",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(483)\n4.8 van 5 sterren (483 totale beoordelingen)\nPARKSIDE®\n20 V Accu - 2 Ah\nMega deal!\n19.99\n-25%\n14.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.2\n(90)\n4.2 van 5 sterren (90 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-invalzaag - Ø 140 mm (Excl. accu en lader)\n129.-",
+   "img": "https://www.lidl.nl/assets/gcp5194b93c4a904432ba7dd0be40a7dfe1.jpg",
+   "alt": "Cirkelzaag met geleiderail, met borstelloze motor",
+   "href": "https://www.lidl.nl/p/parkside-performance-20-v-accu-invalzaag-o-140-mm-excl-accu-en-lader/p100396621#searchTrackingMasterId=Product.100396621&searchTrackingTitle=20%2BV%2BAccu-invalzaag%2B-%2B%25C3%2598%2B140%2Bmm%2B%2528Excl.%2Baccu%2Ben%2Blader%2529&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100396621&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=4&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(663)\n4.8 van 5 sterren (663 totale beoordelingen)\nPARKSIDE®\n20 V Accu-snoeischaar (Excl. accu en lader)\n32.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(43)\n4.8 van 5 sterren (43 totale beoordelingen)\nPARKSIDE®\n20 V Accu-LED-handlamp - 280 lumen (Excl. accu en lader)\n9.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(585)\n4.4 van 5 sterren (585 totale beoordelingen)\nPARKSIDE®\n20 V Accu-takkenzaag op steel - 20 cm (Excl. accu en lader)\n39.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(357)\n4.4 van 5 sterren (357 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nAccu-kettingzaag 40 V zonder accu's en lader\n119.-",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.6\n(191)\n4.6 van 5 sterren (191 totale beoordelingen)\nPARKSIDE®\n20 V Accu-multitool 20 V (Excl. accu en lader)\n29.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.6\n(297)\n4.6 van 5 sterren (297 totale beoordelingen)\nPARKSIDE®\nHCS-segmentzaagblad Z85 / HCS-invalzaagblad Z32 / HCS/HSS-invalzaagblad Z20 / diamantzaagblad Z64 / RIFF-schuurplaat\n2.99",
+   "img": "https://www.lidl.nl/assets/gcpd89470a19b7c4de093f4d512de37a0f7.jpg",
+   "alt": "PARKSIDE® HCS-segmentzaagblad Z85 / HCS-invalzaagblad Z32 / HCS/HSS-invalzaagblad Z20 / diamantzaagblad Z64 / RIFF-schuurplaat",
+   "href": "https://www.lidl.nl/p/parkside-hcs-segmentzaagblad-z85-hcs-invalzaagblad-z32-hcs-hss-invalzaagblad-z20-diamantzaagblad-z64-riff-schuurplaat/p100397876#searchTrackingMasterId=Product.100397876&searchTrackingTitle=HCS-segmentzaagblad%2BZ85%2B%252F%2BHCS-invalzaagblad%2BZ32%2B%252F%2BHCS%252FHSS-invalzaagblad%2BZ20%2B%252F%2Bdiamantzaagblad%2BZ64%2B%252F%2BRIFF-schuurplaat&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100397876&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=10&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(179)\n4.7 van 5 sterren (179 totale beoordelingen)\nPARKSIDE®\n20 V Accu-decoupeerzaag (Excl. accu en lader)\n39.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(281)\n4.8 van 5 sterren (281 totale beoordelingen)\nPARKSIDE®\n20 V Accu-schroefboormachine - 45 Nm (Excl. accu en lader)\n24.99",
+   "img": "https://www.lidl.nl/assets/gcpe49c0565b98047d094f4fe3c67a2ba32.png",
+   "alt": "Zegel: Consumentenbond, Beste Koop Januari 2026",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(227)\n4.5 van 5 sterren (227 totale beoordelingen)\nPARKSIDE®\n20 V Accu-slagmoersleutel - 400 Nm (Excl. accu en lader)\n45.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.6\n(367)\n4.6 van 5 sterren (367 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n12 V Accu-schroefboormachine set - 35 Nm (Incl. 2 Ah accu en 2,4 A lader)\n59.99\n-16%\n49.99\nOok in de winkel 14/12 - 20/12",
+   "img": "https://www.lidl.nl/assets/gcp035f92659d9f4b74a32f90873597a02e.png",
+   "alt": "Logo X12V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(747)\n4.8 van 5 sterren (747 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-takkenschaar (Excl. accu en lader)\n51.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(200)\n4.5 van 5 sterren (200 totale beoordelingen)\nPARKSIDE®\n20 V Accu-cirkelzaag - Ø 160 mm (Excl. accu en lader)\n44.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(219)\n4.5 van 5 sterren (219 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-boorhamer - 3 J (Excl. accu en lader)\n74.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.1\n(23)\n4.1 van 5 sterren (23 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nCirkelzaagblad »PKSBP 19024 A1 / PKSBP 19048 A1 / PKSBP 19060 A1«, Ø 190 mm. (24 tanden)\n8.99",
+   "img": "https://www.lidl.nl/assets/gcp9baadc37158240ca8fa3c48795830d75.jpg",
+   "alt": "Houtzaagblad 190 mm, 24 tanden, max. 8000 tpm, met twee ringen.",
+   "href": "https://www.lidl.nl/p/parkside-performance-cirkelzaagblad-pksbp-19024-a1-pksbp-19048-a1-pksbp-19060-a1-o-190-mm/p100406324001#searchTrackingMasterId=Product.100406324001&searchTrackingTitle=PARKSIDE%2BPERFORMANCE%25C2%25AE%2BCirkelzaagblad%2B%25C2%25BBPKSBP%2B19024%2BA1%2B%252F%2BPKSBP%2B19048%2BA1%2B%252F%2BPKSBP%2B19060%2BA1%25C2%25AB%252C%2B%25C3%2598%2B190%2Bmm.%2B%252824%2Btanden%2529&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100406324001&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=18&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.1\n(72)\n4.1 van 5 sterren (72 totale beoordelingen)\nPARKSIDE®\n12 V Accu-decoupeerzaag of -handcirkelzaag (Excl. accu en lader) (Accu-decoupeerzaag PSTKA 12)\n23.99",
+   "img": "https://www.lidl.nl/assets/gcp035f92659d9f4b74a32f90873597a02e.png",
+   "alt": "Logo X12V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(587)\n4.7 van 5 sterren (587 totale beoordelingen)\nPARKSIDE®\n20 V Accu-klopboormachine - 45 Nm (Excl. accu en lader)\n25.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(70)\n4.7 van 5 sterren (70 totale beoordelingen)\nLUPILU®\nParkside® Houten kettingzaag, accu-schroevendraaier of cirkelzaag (cirkelzaag)\n7.99",
+   "img": "https://www.lidl.nl/assets/gcp0335be231f794b89bc197ff00b9eedb3.jpg",
+   "alt": "Een groene en zwarte speelgoedcirkelzaag met een houten zaagblad, op een houten basis.",
+   "href": "https://www.lidl.nl/p/lupilu-parkside-houten-kettingzaag-accu-schroevendraaier-of-cirkelzaag/p100394589003#searchTrackingMasterId=Product.100394589003&searchTrackingTitle=LUPILU%25C2%25AE%2BParkside%25C2%25AE%2BHouten%2Bkettingzaag%252C%2Baccu-schroevendraaier%2Bof%2Bcirkelzaag%2B%2528cirkelzaag%2529&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100394589003&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=21&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(2)\n4.5 van 5 sterren (2 totale beoordelingen)\nPARKSIDE®\nAszuiger - 1200 W, 18 L\n29.99",
+   "img": "https://www.lidl.nl/assets/gcpdcc6eaeb14bb4b0b958c5d52e67e24bb.jpg",
+   "alt": "Zwarte aszuiger met slang en mondstuk, met waarschuwingsborden.",
+   "href": "https://www.lidl.nl/p/parkside-aszuiger-1200-w-18-l/p100394488#searchTrackingMasterId=Product.100394488&searchTrackingTitle=Aszuiger%2B-%2B1200%2BW%252C%2B18%2BL&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100394488&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=22&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(90)\n4.4 van 5 sterren (90 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n12 V Accu-schroefboormachine - 35 Nm (Excl. accu en lader)\n31.99",
+   "img": "https://www.lidl.nl/assets/gcp035f92659d9f4b74a32f90873597a02e.png",
+   "alt": "Logo X12V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.9\n(505)\n4.9 van 5 sterren (505 totale beoordelingen)\nPARKSIDE®\n20 V Dubbele snellader - 4,5 A\n29.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(140)\n4.7 van 5 sterren (140 totale beoordelingen)\nPARKSIDE®\n20 V Accu-stripschuurmachine - 9 mm (Excl. accu en lader)\n21.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(98)\n4.4 van 5 sterren (98 totale beoordelingen)\nPARKSIDE®\n20 V Accu-bouwradio (Excl. accu en lader)\n79.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.6\n(75)\n4.6 van 5 sterren (75 totale beoordelingen)\nLUPILU®\nElektrisch speelgoed gereedschap »Parkside«\n9.99",
+   "img": "https://www.lidl.nl/assets/gcp1dcf62ff3dbd443eb05c10537aba0573.png",
+   "alt": "Lupilu Speelgoed-elektrisch gereedschap Parkside",
+   "href": "https://www.lidl.nl/p/lupilu-elektrisch-speelgoed-gereedschap-parkside/p100413010#searchTrackingMasterId=Product.100413010&searchTrackingTitle=Elektrisch%2Bspeelgoed%2Bgereedschap%2B%25C2%25BBParkside%25C2%25AB&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100413010&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=27&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(921)\n4.5 van 5 sterren (921 totale beoordelingen)\nPARKSIDE®\n20 V Accu-heggenschaar - 50,5 cm (Excl. accu en lader)\n32.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(110)\n4.4 van 5 sterren (110 totale beoordelingen)\nPARKSIDE®\n20 V Accu-handstrooier (Excl. accu en lader)\n27.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(626)\n4.8 van 5 sterren (626 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Smart accu - 4 Ah\n44.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "3.9\n(14)\n3.9 van 5 sterren (14 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nDiamantboren\n21.99",
+   "img": "https://www.lidl.nl/assets/gcp7b4869b8d59e4338bd14dc6c938d5edb.jpg",
+   "alt": "Set van zwarte diamantboorkoppen en adapters in diverse maten.",
+   "href": "https://www.lidl.nl/p/parkside-performance-diamantboren/p100405171#searchTrackingMasterId=Product.100405171&searchTrackingTitle=Diamantboren&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100405171&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=31&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "3.6\n(148)\n3.6 van 5 sterren (148 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nBenzine kettingzaag 2,2 kW\n199.-",
+   "img": "https://www.lidl.nl/assets/gcp59f20aa632e041fb8abb242698ed7f0f.jpg",
+   "alt": "Parkside Performance kettingzaag met rode en zwarte details, X20V Team accusysteem.",
+   "href": "https://www.lidl.nl/p/parkside-performance-benzine-kettingzaag-2-2-kw/p100398770#searchTrackingMasterId=Product.100398770&searchTrackingTitle=Benzine%2Bkettingzaag%2B2%252C2%2BkW&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100398770&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=32&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.1\n(36)\n4.1 van 5 sterren (36 totale beoordelingen)\nPARKSIDE®\n20 V Accu-plafond- en wandschuurmachine (Excl. accu en lader)\n82.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.3\n(709)\n4.3 van 5 sterren (709 totale beoordelingen)\nPARKSIDE®\n20 V Accu-heggenschaar op steel - 43 cm (Excl. accu en lader)\n43.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.6\n(86)\n4.6 van 5 sterren (86 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n12 V Accu-schuurmachine - excentrisch of vlak (Excl. accu en lader) (Vlakschuurmachine)\n39.99",
+   "img": "https://www.lidl.nl/assets/gcp035f92659d9f4b74a32f90873597a02e.png",
+   "alt": "Logo X12V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(56)\n4.4 van 5 sterren (56 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nCirkelzaag 1800 W - Ø 190 mm\n79.99",
+   "img": "https://www.lidl.nl/assets/gcpa592ea468dd1460ea4d6cb800d14a4ab.jpg",
+   "alt": "PARKSIDE PERFORMANCE cirkelzaag PPHKS 1300 in zilver en zwart met rode details",
+   "href": "https://www.lidl.nl/p/parkside-performance-cirkelzaag-1800-w-o-190-mm/p100400293#searchTrackingMasterId=Product.100400293&searchTrackingTitle=Cirkelzaag%2B1800%2BW%2B-%2B%25C3%2598%2B190%2Bmm&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100400293&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=36&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(56)\n4.5 van 5 sterren (56 totale beoordelingen)\nPARKSIDE®\n20 V Accu-haakse slagmoersleutel - 76 Nm (Excl. accu en lader)\n46.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4\n(192)\n4 van 5 sterren (192 totale beoordelingen)\nPARKSIDE®\n20 V Accu-robot grasmaaier City - 16 cm (Incl. 2 Ah accu en laadstation)\n249.-\n€ 20 goedkoper\n229.-",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(14)\n4.4 van 5 sterren (14 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nCirkelzaagblad 190 mm\n11.99",
+   "img": "https://www.lidl.nl/assets/gcp8f74e3cf02f443cba1a85e2ee8901e1e.jpg",
+   "alt": "Twee cirkelzaagbladen, één voor aluminium en één voor staal, met specificaties.",
+   "href": "https://www.lidl.nl/p/parkside-performance-cirkelzaagblad-190-mm/p100406350#searchTrackingMasterId=Product.100406350&searchTrackingTitle=Cirkelzaagblad%2B190%2Bmm&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100406350&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=39&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.2\n(141)\n4.2 van 5 sterren (141 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n12 V Accu-boorhamer - 1,1 joule (Excl. accu en lader)\n59.99",
+   "img": "https://www.lidl.nl/assets/gcp035f92659d9f4b74a32f90873597a02e.png",
+   "alt": "Logo X12V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.2\n(5)\n4.2 van 5 sterren (5 totale beoordelingen)\nPARKSIDE®\n20 V Accu-bandzaag (Excl. accu en lader)\n63.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(41)\n4.4 van 5 sterren (41 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Accu-metaalcirkelzaag - Ø 190 mm (Excl. accu en lader)\n94.99\nGoedkoper\n87.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.6\n(215)\n4.6 van 5 sterren (215 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Smart acculader - 12 A (Excl. accu)\n39.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(69)\n4.5 van 5 sterren (69 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nElektrische kettingzaag 2500 W\n95.99",
+   "img": "https://www.lidl.nl/assets/gcp4790a88b8454480aaec70f577a1dfc3c.jpg",
+   "alt": "Parkside Performance elektrische kettingzaag in zwart en rood",
+   "href": "https://www.lidl.nl/p/parkside-performance-elektrische-kettingzaag-2500-w/p100398790#searchTrackingMasterId=Product.100398790&searchTrackingTitle=Elektrische%2Bkettingzaag%2B2500%2BW&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100398790&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=44&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(231)\n4.7 van 5 sterren (231 totale beoordelingen)\nPARKSIDE PERFORMANCE®\n20 V Acculader Smart - 12 A (Excl. accu)\n39.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "3.8\n(56)\n3.8 van 5 sterren (56 totale beoordelingen)\nPARKSIDE®\n20 V Accu-gipsplaatschroevendraaier (Excl. accu en lader)\n21.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "3.9\n(22)\n3.9 van 5 sterren (22 totale beoordelingen)\nPARKSIDE®\n20 V Accu-gipsplaatschroefmachine (Incl. 2 Ah accu en 2,4 A lader)\n63.99",
+   "img": "https://www.lidl.nl/assets/gcpf5d1f93e09a14da4a81d12acb9cc0fc8.png",
+   "alt": "Logo X20V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "PARKSIDE PERFORMANCE®\nLED-bouwlamp 360°\n64.99",
+   "img": "https://www.lidl.nl/assets/gcp673e9392ce204dd8adc5290dea9682c9.jpg",
+   "alt": "Hoge, slanke werklamp met handvat en standaard",
+   "href": "https://www.lidl.nl/p/parkside-performance-led-bouwlamp-360/p100398255#searchTrackingMasterId=Product.100398255&searchTrackingTitle=LED-bouwlamp%2B360%25C2%25B0&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.100398255&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=48&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(153)\n4.8 van 5 sterren (153 totale beoordelingen)\nLUPILU®\nPoppenhuis meubelset of poppen\n8.99",
+   "img": "https://www.lidl.nl/assets/gcpb26dae1104da4ca9a698a5c0103cd5b6.png",
+   "alt": "Meubel- en figurensets voor poppenhuizen, inclusief keuken, woonkamer, slaapkamer en speeltuin.",
+   "href": "https://www.lidl.nl/p/lupilu-poppenhuis-meubelset-of-poppen/p100409864#searchTrackingMasterId=Product.100409864&searchTrackingTitle=Poppenhuis%2Bmeubelset%2Bof%2Bpoppen&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100409864&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=917&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(127)\n4.7 van 5 sterren (127 totale beoordelingen)\nPARKSIDE®\nAccu-tacker 4 V\n14.99",
+   "img": "https://www.lidl.nl/assets/gcp4965d319200241d898763f0aeb9dc9d0.jpg",
+   "alt": "PARKSIDE® 4V accu tacker PAT 4 D6, met accu en oplaadkabel",
+   "href": "https://www.lidl.nl/p/parkside-accu-tacker-4-v/p100414316#searchTrackingMasterId=Product.100414316&searchTrackingTitle=Accu-tacker%2B4%2BV&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100414316&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=918&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.2\n(5)\n4.2 van 5 sterren (5 totale beoordelingen)\nPARKSIDE®\nMetalen gereedschapswand, 13-delig\n9.99",
+   "img": "https://www.lidl.nl/assets/gcpb1efbf7b319142d6836075b189cbf2bc.png",
+   "alt": "Zwart gereedschapsbord met diverse groene en metalen haken en houders.",
+   "href": "https://www.lidl.nl/p/parkside-metalen-gereedschapswand-13-delig/p100412750#searchTrackingMasterId=Product.100412750&searchTrackingTitle=Metalen%2Bgereedschapswand%252C%2B13-delig&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100412750&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=919&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.3\n(30)\n4.3 van 5 sterren (30 totale beoordelingen)\nPARKSIDE®\nVochtmeter of infraroodthermometer (Infraroodthermometer)\n13.99",
+   "img": "https://www.lidl.nl/assets/gcp3633ffd6849845e1be7da0ede9e65130.png",
+   "alt": "Groene infrarood thermometer toont 23.1°C, met aan/uit- en temperatuureenheidknoppen.",
+   "href": "https://www.lidl.nl/p/parkside-vochtmeter-of-infraroodthermometer/p100414089001#searchTrackingMasterId=Product.100414089001&searchTrackingTitle=PARKSIDE%25C2%25AE%2BVochtmeter%2Bof%2Binfraroodthermometer%2B%2528Infraroodthermometer%2529&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100414089001&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=920&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(11)\n4.5 van 5 sterren (11 totale beoordelingen)\nPARKSIDE®\nInspectieset, spiegel, grijper en magneet, 3-delig\n4.99",
+   "img": "https://www.lidl.nl/assets/gcp5af12b87e5874774b289408c11830d4e.jpg",
+   "alt": "PARKSIDE® Inspectieset, spiegel, grijper en magneet, 3-delig",
+   "href": "https://www.lidl.nl/p/parkside-inspectieset-spiegel-grijper-en-magneet-3-delig/p100413391#searchTrackingMasterId=Product.100413391&searchTrackingTitle=Inspectieset%252C%2Bspiegel%252C%2Bgrijper%2Ben%2Bmagneet%252C%2B3-delig&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100413391&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=929&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4\n(4)\n4 van 5 sterren (4 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nRatel dopsleutelset - 10-delig\nMega deal!\n24.99\n-28%\n17.99\nOok in de winkel 14/12 - 20/12",
+   "img": "https://www.lidl.nl/assets/gcp27978d8b67b94fc4a38253fe58757978.png",
+   "alt": "Ratel met doppenset",
+   "href": "https://www.lidl.nl/p/parkside-performance-ratel-dopsleutelset-10-delig/p100412564#searchTrackingMasterId=Product.100412564&searchTrackingTitle=Ratel%2Bdopsleutelset%2B-%2B10-delig&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100412564&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=930&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(105)\n4.4 van 5 sterren (105 totale beoordelingen)\nPARKSIDE®\nPlantentrolley, verstelbaar\n5.99",
+   "img": "https://www.lidl.nl/assets/gcp822b7c0336b54fba8bea330543333dd1.png",
+   "alt": "Anthrazit",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.7\n(38)\n4.7 van 5 sterren (38 totale beoordelingen)\nPARKSIDE®\nMoeren\n5.99",
+   "img": "https://www.lidl.nl/assets/gcpb37f0c237d7b4ffb87961a927cf09b4b.png",
+   "alt": "PARKSIDE blauw verzinkte moerenassortimenten in kunststof opbergdozen.",
+   "href": "https://www.lidl.nl/p/parkside-moeren/p100414520#searchTrackingMasterId=Product.100414520&searchTrackingTitle=Moeren&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100414520&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=932&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(47)\n4.8 van 5 sterren (47 totale beoordelingen)\nPARKSIDE PERFORMANCE®\nAccu-bouwlamp, 4000 lm\n34.99",
+   "img": "https://www.lidl.nl/assets/gcp2913e2b7d4304d40b9ccb7d5c26e9165.png",
+   "alt": "Robuuste LED-bouwlamp met verstelbare standaard en cirkelvormige lichtbron",
+   "href": "https://www.lidl.nl/p/parkside-performance-accu-bouwlamp-4000-lm/p100413058#searchTrackingMasterId=Product.100413058&searchTrackingTitle=Accu-bouwlamp%252C%2B4000%2Blm&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100413058&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=933&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "PARKSIDE®\nAfkortzaag met verstekfunctie 1500 W - Ø 210 mm - Met laser & zaagblad\n69.99",
+   "img": "https://www.lidl.nl/assets/gcp8822fb8210f94f58b194d36c0d15d4e7.png",
+   "alt": "3/4-aanzicht: Parkside afkortzaag met stofzak",
+   "href": "https://www.lidl.nl/p/parkside-afkortzaag-met-verstekfunctie-1500-w-o-210-mm-met-laser-zaagblad/p100414867#searchTrackingMasterId=Product.100414867&searchTrackingTitle=Afkortzaag%2Bmet%2Bverstekfunctie%2B1500%2BW%2B-%2B%25C3%2598%2B210%2Bmm%2B-%2BMet%2Blaser%2B%2526%2Bzaagblad&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100414867&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=934&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.6\n(33)\n4.6 van 5 sterren (33 totale beoordelingen)\nPARKSIDE®\n12 V Kunststof lasapparaat (Incl. geïntegreerde accu)\n24.99",
+   "img": "https://www.lidl.nl/assets/gcp035f92659d9f4b74a32f90873597a02e.png",
+   "alt": "Logo X12V TEAM",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.5\n(32)\n4.5 van 5 sterren (32 totale beoordelingen)\nPARKSIDE®\nPoelietrekkerset, 3-delig\n17.99\nGoedkoper\n16.99",
+   "img": "https://www.lidl.nl/assets/gcp1d971bcb6fbc460c8c7deaccac1e66a3.png",
+   "alt": "Drie poelietrekkers van verschillende grootte op een zwarte achtergrond.",
+   "href": "https://www.lidl.nl/p/parkside-poelietrekkerset-3-delig/p100412723#searchTrackingMasterId=Product.100412723&searchTrackingTitle=Poelietrekkerset%252C%2B3-delig&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100412723&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=936&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.4\n(11)\n4.4 van 5 sterren (11 totale beoordelingen)\nPARKSIDE®\nAccessoires voor rechte slijper\nMega deal!\n4.99\n-20%\n3.99",
+   "img": "https://www.lidl.nl/assets/gcp7b103641b5ab4d3db408319f055c13a0.png",
+   "alt": "PARKSIDE accessoireset voor multischuurmachine met borstels, slijpschijven, frezen en lamellenschijven.",
+   "href": "https://www.lidl.nl/p/parkside-accessoires-voor-rechte-slijper/p100414050#searchTrackingMasterId=Product.100414050&searchTrackingTitle=Accessoires%2Bvoor%2Brechte%2Bslijper&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100414050&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=937&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.3\n(25)\n4.3 van 5 sterren (25 totale beoordelingen)\nSILVERCREST® KITCHEN TOOLS\n12 V Accu-handmixer (Excl. accu en lader)\n24.99",
+   "img": "https://www.lidl.nl/assets/gcpc6a58235da10426faee97293f41ca2c5.png",
+   "alt": "SILVERCREST® KITCHEN TOOLS 12V accu handmixer met 2 gardes en deksel",
+   "href": "https://www.lidl.nl/p/silvercrest-kitchen-tools-12-v-accu-handmixer-excl-accu-en-lader/p100388745#searchTrackingMasterId=Product.100388745&searchTrackingTitle=12%2BV%2BAccu-handmixer%2B%2528Excl.%2Baccu%2Ben%2Blader%2529&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100388745&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=938&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "PARKSIDE®\nHeren longsleeve\nMega deal!\n9.99\n-20%\n7.99",
+   "img": "https://www.lidl.nl/assets/gcpafd28d968966402fa861f8762f92287e.png",
+   "alt": "grau",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "4.1\n(15)\n4.1 van 5 sterren (15 totale beoordelingen)\nPARKSIDE®\nDigitale bandenpomp, incl. perslucht spiraalslang 10 m\n13.99",
+   "img": "https://www.lidl.nl/assets/gcp5ff8780671bd45b5916fd3937e29b3b0.png",
+   "alt": "Digitale bandenspanningsmeter met slang en adapters, plus een opgerolde rode luchtslang.",
+   "href": "https://www.lidl.nl/p/parkside-digitale-bandenpomp-incl-perslucht-spiraalslang-10-m/p100413861#searchTrackingMasterId=Product.100413861&searchTrackingTitle=Digitale%2Bbandenpomp%252C%2Bincl.%2Bperslucht%2Bspiraalslang%2B10%2Bm&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100413861&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=940&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "PARKSIDE®\nKokostouw, 89 m, set van 2\n12.99\nper 178-m\n1 m = 0.07",
+   "img": "https://www.lidl.nl/assets/gcpf8c54846717c4e9d8aa7931e4b4fdafb.png",
+   "alt": "Twee rollen natuurlijk jutte touw op een zwarte achtergrond.",
+   "href": "https://www.lidl.nl/p/parkside-kokostouw-89-m-set-van-2/p100412504#searchTrackingMasterId=Product.100412504&searchTrackingTitle=Kokostouw%252C%2B89%2Bm%252C%2Bset%2Bvan%2B2&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100412504&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=953&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "4.8\n(17)\n4.8 van 5 sterren (17 totale beoordelingen)\nPARKSIDE®\nKas-vervangfolie\n11.99",
+   "img": "https://www.lidl.nl/assets/gcp8870610991a547cb94a6294a019e3cad.png",
+   "alt": "weiß",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "PARKSIDE®\nZwenksproeier of cirkelsproeier - Tuinsproeier\n9.99",
+   "img": "https://www.lidl.nl/assets/gcp738f183adcd444fc962937b514d5ef46.png",
+   "alt": "Parkside zwenksproeier en cirkelsproeier.",
+   "href": "https://www.lidl.nl/p/parkside-zwenksproeier-of-cirkelsproeier-tuinsproeier/p100415173#searchTrackingMasterId=Product.100415173&searchTrackingTitle=Zwenksproeier%2Bof%2Bcirkelsproeier%2B-%2BTuinsproeier&searchTrackingPageSize=48&searchTrackingPage=20&searchTrackingEvent=click&searchTrackingId=Product.100415173&searchTrackingQuery=parkside&searchTrackingOrigPos=1&searchTrackingPos=955&searchTrackingOrigPageSize=48&searchTrackingChannel=NL&list=search%2Fparkside",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "PARKSIDE®\nTyraps 1000-delig\n11.99",
+   "img": "https://www.lidl.nl/assets/gcp1eb01e5d93ea46908494bc8a0a28a08f.png",
+   "alt": "schwarz",
+   "href": "",
+   "sectie": "parkside",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  }
+ ]
 }

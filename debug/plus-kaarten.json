@@ -1,6 +1,6 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 166,
+ "aantal": 167,
  "kaarten": [
   {
    "tekst": "300 gram 3.49\nPLUS Culinaire varkenshaas\n t/m 20 dec\n3.\n49\n4.80 - 4.95",
@@ -1008,6 +1008,16 @@
    "alt": "Heineken Twisterpack per fles 25 cl",
    "href": "https://www.plus.nl/product/heineken-premium-pilsener-bier-fles-set-1500-ml-827934",
    "sectie": "Heineken Premium pilsener bier blik",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nHeineken Premium pilsener bier blik\nPer 330 ml\nt/m 20 dec\n0.\n88\n1.17",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/239342_M/7de2b840c4d417fa8870d49b55d80d53/239342.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/product/heineken-premium-pilsener-bier-blik-blik-330-ml-239342",
+   "sectie": "Heineken Premium pilsener bier fles",
    "attrs": {
     "data-container": ""
    }
