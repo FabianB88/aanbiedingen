@@ -1,6 +1,6 @@
 {
  "url": "https://www.jumbo.com/aanbiedingen/nu",
- "aantal": 68,
+ "aantal": 70,
  "kaarten": [
   {
    "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m di 12 jan",
@@ -809,11 +809,37 @@
    }
   },
   {
+   "tekst": "voor 3,49\nJumbo Gingerbread Knuffel Vriendje\n\ndo 17 t/m za 26 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Knuffel.png",
+   "alt": "Jumbo Gingerbread Knuffel Vriendje",
+   "href": "https://www.jumbo.com/aanbiedingen/jumbo-gingerbread-knuffel-vriendje/3025896",
+   "sectie": "Alle Hema panty's",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-2"
+   }
+  },
+  {
+   "tekst": "voor 5,99\nKaars in glas met LED\n\ndo 17 t/m za 26 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/LED%20kaars.png",
+   "alt": "Kaars in glas met LED",
+   "href": "https://www.jumbo.com/aanbiedingen/kaars-in-glas-met-led/3025837",
+   "sectie": "Jumbo Gingerbread Knuffel Vriendje",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-3"
+   }
+  },
+  {
    "tekst": "Alleen in de slijterij\n4,00 korting",
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_59.png",
    "alt": "Grand Marnier, Frangelico, Southern Comfort, Ouzo 12 of Luxardo",
    "href": "",
-   "sectie": "Alle Hema panty's",
+   "sectie": "Kaars in glas met LED",
    "attrs": {
     "data-v-0d7607c7": ""
    }
