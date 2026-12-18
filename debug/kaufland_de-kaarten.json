@@ -1,6 +1,6 @@
 {
  "url": "https://filiale.kaufland.de/angebote/uebersicht.html",
- "aantal": 750,
+ "aantal": 759,
  "kaarten": [
   {
    "tekst": "MILKA\nSchokolade\nje 85 - 100-g-Tafel\n(1 kg = 7.90 - 9.30)",
@@ -51,6 +51,14 @@
    "attrs": {}
   },
   {
+   "tekst": "Span. Orangen\nje 2-kg-Netz\n(1 kg = 0.94)",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/00372912a?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "alt": "Span. Orangen",
+   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
+   "sectie": "Topartikel",
+   "attrs": {}
+  },
+  {
    "tekst": "Mit Kaufland Card XTRA **\n-50%\n4.99\n9.99",
    "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
    "alt": "XTRA",
@@ -70,14 +78,6 @@
    "tekst": "Dtsch./niederl. Spitzkohl, lose\nje Stück\n-44%\n0.99\n1.79",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/4063367435447_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Dtsch./niederl. Spitzkohl, lose",
-   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
-   "sectie": "Topartikel",
-   "attrs": {}
-  },
-  {
-   "tekst": "Span. Orangen\nje 2-kg-Netz\n(1 kg = 1.00)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/00372912a?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "alt": "Span. Orangen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Topartikel",
    "attrs": {}
@@ -371,6 +371,22 @@
    "attrs": {}
   },
   {
+   "tekst": "Mit Kaufland Card XTRA **\n-44%\n9.99\n17.99",
+   "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
+   "alt": "XTRA",
+   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
+   "sectie": "Kaufland Card XTRA",
+   "attrs": {}
+  },
+  {
+   "tekst": "Mit Kaufland Card XTRA **\n-21%\n4.99\n6.39",
+   "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
+   "alt": "XTRA",
+   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
+   "sectie": "Kaufland Card XTRA",
+   "attrs": {}
+  },
+  {
    "tekst": "Mit Kaufland Card XTRA **\n-80%\n4.99\nUVP 24.95",
    "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
    "alt": "XTRA",
@@ -452,7 +468,7 @@
   },
   {
    "tekst": "KNÜLLER\nFREIXENET\nMederaño oder Mia\nje 0,75-l-Fl.\n(1 l = 4.66) / (1 l = 3.72)**",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/01715564?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/8410384008387_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "FREIXENET Mederaño oder Mia",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Kaufland Card XTRA",
@@ -491,7 +507,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Coupons\nGültig am 17.12.\nJetzt anmelden\nE-Mail-Adresse oder Handynummer\nEinloggen\nSocial-Media-Login?\n \nJetzt anmelden\nNoch keine Kaufland Card XTRA?\n \nJetzt registrieren\nGratis\nLorem ipsum dolor\nLorem ipsum\nAktivieren\n-80\n-20%\nLorem ipsum extra\nLorem ipsum\nAktivieren\n-100\nMehr anzeigen",
+   "tekst": "Coupons\nGültig am 18.12.\nJetzt anmelden\nE-Mail-Adresse oder Handynummer\nEinloggen\nSocial-Media-Login?\n \nJetzt anmelden\nNoch keine Kaufland Card XTRA?\n \nJetzt registrieren\nGratis\nLorem ipsum dolor\nLorem ipsum\nAktivieren\n-80\n-20%\nLorem ipsum extra\nLorem ipsum\nAktivieren\n-100\nMehr anzeigen",
    "img": "https://filiale.kaufland.de/content/dam/kaufland/website/consumer/de_DE/graphic/svg/kaufland-card-xtra/kaufland-card-xtra-content-design-flyout.svg",
    "alt": "",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische",
@@ -731,7 +747,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Span. Orangen\nje 2-kg-Netz\n(1 kg = 1.00)",
+   "tekst": "Span. Orangen\nje 2-kg-Netz\n(1 kg = 0.94)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00372912a?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Span. Orangen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
@@ -772,7 +788,7 @@
   },
   {
    "tekst": "KNÜLLER\nK-PURLAND\nSchinkenschnitzel\nje 600-g-Packg.\n(1 kg = 6.15)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4306528143875_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE00014387-P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Schinkenschnitzel",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -796,7 +812,7 @@
   },
   {
    "tekst": "K-PURLAND\nSchweinebauch mit Knochen\nje kg\n-35%\n4.49\n6.99",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE00052860-P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE00052860-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Schweinebauch mit Knochen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -828,7 +844,7 @@
   },
   {
    "tekst": "K-PURLAND\nSuppenfleisch ohne Knochen\nje kg\n-16%\n12.99\n15.59",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE00051458-P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/DE00051458-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "K-PURLAND Suppenfleisch ohne Knochen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Fleisch, Geflügel, Wurst",
@@ -2428,7 +2444,7 @@
   },
   {
    "tekst": "KNÜLLER\nJEVER\nPilsener oder Fun Alkoholfrei\nje Ka. 20 x 0,5-l-Fl.\n(1 l = 1.20)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008948113963_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008948113963_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "JEVER Pilsener oder Fun Alkoholfrei",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Getränke, Spirituosen",
@@ -2436,7 +2452,7 @@
   },
   {
    "tekst": "KNÜLLER\nJEVER\nPilsener\nje Ka. 24 x 0,33-l-Fl.\n(1 l = 1.52)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008948104510_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4008948104510_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "JEVER Pilsener",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Getränke, Spirituosen",
@@ -2460,7 +2476,7 @@
   },
   {
    "tekst": "KNÜLLER\nFRANZISKANER\nPremium-Weißbier\nje Ka. 20 x 0,5-l-Fl.\n(1 l = 1.40)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/01453409?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4072700009009_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "FRANZISKANER Premium-Weißbier",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Getränke, Spirituosen",
@@ -2468,7 +2484,7 @@
   },
   {
    "tekst": "VELTINS\nHelles Pülleken\nje Packg. 6 x 0,33-l-Fl.\n(1 l = 2.02)",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/01458103?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "img": "https://kaufland.media.schwarz/is/image/schwarz/4005249061733_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "VELTINS Helles Pülleken",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
    "sectie": "Getränke, Spirituosen",
@@ -2995,7 +3011,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Span. Orangen\nje 2-kg-Netz\n(1 kg = 1.00)",
+   "tekst": "Span. Orangen\nje 2-kg-Netz\n(1 kg = 0.94)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00372912a?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Span. Orangen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
@@ -3011,7 +3027,7 @@
    "attrs": {}
   },
   {
-   "tekst": "Span. Orangen\nje 2-kg-Netz\n(1 kg = 1.00)",
+   "tekst": "Span. Orangen\nje 2-kg-Netz\n(1 kg = 0.94)",
    "img": "https://kaufland.media.schwarz/is/image/schwarz/00372912a?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "alt": "Span. Orangen",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
@@ -3180,22 +3196,6 @@
   },
   {
    "tekst": "nur\n0.99\nMit Kaufland Card XTRA **\nnur\n0.88",
-   "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
-   "alt": "XTRA",
-   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
-   "sectie": "Ab Mo.: Unsere Knüller",
-   "attrs": {}
-  },
-  {
-   "tekst": "KÜHNE\nRotkohl oder Apfelrotkohl\nje 680-g-Glas\nAbtropfgewicht 650 g (1 kg = 1.99)\n-38%\n1.29\n2.09",
-   "img": "https://kaufland.media.schwarz/is/image/schwarz/40804002_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "alt": "KÜHNE Rotkohl oder Apfelrotkohl",
-   "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
-   "sectie": "Ab Mo.: Unsere Knüller",
-   "attrs": {}
-  },
-  {
-   "tekst": "nur\n0.79\nMit Kaufland Card XTRA **\nnur\n0.69",
    "img": "https://filiale.kaufland.de/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/xtra-badge-8feab62ea1.svg",
    "alt": "XTRA",
    "href": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=807_Frische#",
