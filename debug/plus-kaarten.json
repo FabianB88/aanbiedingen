@@ -1,6 +1,6 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 167,
+ "aantal": 168,
  "kaarten": [
   {
    "tekst": "300 gram 3.49\nPLUS Culinaire varkenshaas\n t/m 20 dec\n3.\n49\n4.80 - 4.95",
@@ -298,6 +298,16 @@
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4506-33",
    "sectie": "Verse maaltijden, gemak, salades",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "3 voor 4.99\nPLUS en Biologisch PLUS Salades\n4.\n99\n5.37 - 9.87",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_182_M/c373e0e03f7bc49d096b1489622ab8d2/4506_182.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4506-182",
+   "sectie": "PLUS Stamppot 2-vaks",
    "attrs": {
     "data-container": ""
    }
@@ -1383,7 +1393,7 @@
    }
   },
   {
-   "tekst": "3 voor 6.00\nPLUS Kies & Mix Tapas\n t/m 19 jan\n6.\n00\n6.15 - 11.97",
+   "tekst": "3 voor 6.00\nPLUS Kies & Mix Tapas\n t/m 12 jan\n6.\n00\n6.15 - 11.97",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4456_145_M/25c273e9acd236d3c7f8ed03fb979379/4456_145.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4456-145",
