@@ -67097,85 +67097,85 @@
     {
      "id": "sp_include_intolerance_geen_eieren",
      "label": "eieren",
-     "count": 13141,
+     "count": 13140,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_gluten",
      "label": "gluten",
-     "count": 10469,
+     "count": 10468,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_lactose",
      "label": "lactose",
-     "count": 10062,
+     "count": 10060,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_lupine",
      "label": "lupine",
-     "count": 15276,
+     "count": 15274,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_melk",
      "label": "melk",
-     "count": 10066,
+     "count": 10064,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_mosterd",
      "label": "mosterd",
-     "count": 13938,
+     "count": 13936,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_noten",
      "label": "noten",
-     "count": 13105,
+     "count": 13103,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_pindas",
      "label": "pinda's",
-     "count": 13488,
+     "count": 13486,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_schelpdieren",
      "label": "schelpdieren",
-     "count": 15389,
+     "count": 15387,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_selderij",
      "label": "selderij",
-     "count": 14526,
+     "count": 14524,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_sesam",
      "label": "sesam",
-     "count": 14461,
+     "count": 14459,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_soja",
      "label": "soja",
-     "count": 11469,
+     "count": 11467,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_sulfiet",
      "label": "sulfiet",
-     "count": 14708,
+     "count": 14707,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_vis",
      "label": "vis",
-     "count": 14847,
+     "count": 14845,
      "display": true
     }
    ],
@@ -67190,7 +67190,7 @@
     {
      "id": "sp_include_dieet_laag_suiker",
      "label": "Laag suiker",
-     "count": 7328,
+     "count": 7327,
      "display": true
     },
     {
@@ -67214,7 +67214,7 @@
     {
      "id": "sp_include_dieet_vegetarisch",
      "label": "Vegetarisch",
-     "count": 10011,
+     "count": 10010,
      "display": true
     }
    ],
@@ -67241,7 +67241,7 @@
     {
      "id": "c",
      "label": "Score C",
-     "count": 2977,
+     "count": 2976,
      "display": true
     },
     {
@@ -67274,7 +67274,7 @@
     {
      "id": "Bonus",
      "label": "Bonus",
-     "count": 17395,
+     "count": 17396,
      "display": true
     }
    ],
@@ -67349,7 +67349,7 @@
     {
      "id": "sp_include_dieet_vegetarisch",
      "label": "Vegetarisch",
-     "count": 10011,
+     "count": 10010,
      "display": true
     }
    ],
