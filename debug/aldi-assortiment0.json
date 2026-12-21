@@ -10,7 +10,7 @@
   }
  },
  {
-  "tekst": "Kruimige aardappelen\n1.09\n1 kg\nkg = 1.09\nKruimige aardappelen",
+  "tekst": "Kruimige aardappelen\n1.19\n1 kg\nkg = 1.19\nKruimige aardappelen",
   "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1220801/nl/product_1220801_main_cms_1_nl_nl_kruimige_aardappelen_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
   "href": "https://www.aldi.nl/product/kruimige-aardappelen-1220801.html",
@@ -20,33 +20,23 @@
   }
  },
  {
-  "tekst": "Vastkokende aardappelen\n1.19\n1 kg\nkg = 1.19\nVastkokende aardappelen",
-  "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1222234/nl/product_1222234_main_cms_1_nl_nl_vastkokende_aardappelen_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+  "tekst": "DAYLICIOUS\n\nAardappelpartjes gekruid\n1.29\n450 g\nkg = 2.87\nAardappelpartjes gekruid",
+  "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1226110/nl/product_1226110_main_cms_2_nl_nl_aardappelpartjes_gekruid_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
-  "href": "https://www.aldi.nl/product/vastkokende-aardappelen-1222234.html",
+  "href": "https://www.aldi.nl/product/aardappelpartjes-gekruid-1226110.html",
   "sectie": "Kruimige aardappelen",
   "attrs": {
    "data-testid": "product-tile-grid-product-tile-4"
   }
  },
  {
-  "tekst": "DAYLICIOUS\n\nAardappelpartjes gekruid\n1.29\n450 g\nkg = 2.87\nAardappelpartjes gekruid",
-  "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1226110/nl/product_1226110_main_cms_2_nl_nl_aardappelpartjes_gekruid_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+  "tekst": "Vastkokende aardappelen\n1.19\n1 kg\nkg = 1.19\nVastkokende aardappelen",
+  "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1222234/nl/product_1222234_main_cms_1_nl_nl_vastkokende_aardappelen_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
-  "href": "https://www.aldi.nl/product/aardappelpartjes-gekruid-1226110.html",
-  "sectie": "Vastkokende aardappelen",
-  "attrs": {
-   "data-testid": "product-tile-grid-product-tile-5"
-  }
- },
- {
-  "tekst": "Vrij vastkokende aardappelen\n2.99\n2.5 kg\nkg = 1.20\nVrij vastkokende aardappelen",
-  "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1220187/nl/product_1220187_main_cms_1_nl_nl_vrij_vastkokende_aardappelen_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
-  "alt": "",
-  "href": "https://www.aldi.nl/product/vrij-vastkokende-aardappelen-1220187.html",
+  "href": "https://www.aldi.nl/product/vastkokende-aardappelen-1222234.html",
   "sectie": "Aardappelpartjes gekruid",
   "attrs": {
-   "data-testid": "product-tile-grid-product-tile-6"
+   "data-testid": "product-tile-grid-product-tile-5"
   }
  },
  {
@@ -54,7 +44,17 @@
   "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1221366/nl/product_1221366_main_cms_3_nl_nl_krieltjes_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
   "href": "https://www.aldi.nl/product/krieltjes-1221366.html",
-  "sectie": "Vrij vastkokende aardappelen",
+  "sectie": "Vastkokende aardappelen",
+  "attrs": {
+   "data-testid": "product-tile-grid-product-tile-6"
+  }
+ },
+ {
+  "tekst": "Vrij vastkokende aardappelen\n2.99\n2.5 kg\nkg = 1.20\nVrij vastkokende aardappelen",
+  "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1220187/nl/product_1220187_main_cms_1_nl_nl_vrij_vastkokende_aardappelen_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+  "alt": "",
+  "href": "https://www.aldi.nl/product/vrij-vastkokende-aardappelen-1220187.html",
+  "sectie": "Krieltjes",
   "attrs": {
    "data-testid": "product-tile-grid-product-tile-7"
   }
@@ -64,13 +64,13 @@
   "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219816/nl/product_1219816_main_cms_3_nl_nl_aardappelschijfjes_spek_en_ui_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
   "href": "https://www.aldi.nl/product/aardappelschijfjes-spek-en-ui-1219816.html",
-  "sectie": "Krieltjes",
+  "sectie": "Vrij vastkokende aardappelen",
   "attrs": {
    "data-testid": "product-tile-grid-product-tile-8"
   }
  },
  {
-  "tekst": "DAYLICIOUS\n\nMini krieltjes\n1.29\n700 g\nkg = 1.84\nMini krieltjes",
+  "tekst": "21.12 - 27.12\n\nDAYLICIOUS\n\nMini krieltjes\n0.99\n1.29\n700 g\nkg = 1.41\nMini krieltjes",
   "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1220126/nl/product_1220126_main_cms_4_nl_nl_mini_krieltjes_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
   "href": "https://www.aldi.nl/product/mini-krieltjes-1220126.html",
@@ -110,7 +110,7 @@
   }
  },
  {
-  "tekst": "DAYLICIOUS\n\nMini-krieltjes met BBQ-kruiden\n1.35\n700 g\nkg = 1.93\nMini-krieltjes met BBQ-kruiden",
+  "tekst": "21.12 - 27.12\n\nDAYLICIOUS\n\nMini-krieltjes met BBQ-kruiden\n0.99\n1.35\n700 g\nkg = 1.41\nMini-krieltjes met BBQ-kruiden",
   "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1209325/nl/product_1209325_main_cms_2_nl_nl_mini_krieltjes_met_bbq_kruiden_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
   "href": "https://www.aldi.nl/product/mini-krieltjes-met-bbq-kruiden-1209325.html",
@@ -150,7 +150,7 @@
   }
  },
  {
-  "tekst": "DAYLICIOUS\n\nMini-krieltjes bistro gekruid\n1.08\n500 g\nkg = 2.16\nMini-krieltjes bistro gekruid",
+  "tekst": "DAYLICIOUS\n\nMini-krieltjes bistro gekruid\n1.16\n500 g\nkg = 2.32\nMini-krieltjes bistro gekruid",
   "img": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1208740/nl/product_1208740_main_cms_2_nl_nl_mini_krieltjes_bistro_gekruid_cw01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
   "href": "https://www.aldi.nl/product/mini-krieltjes-bistro-gekruid-1208740.html",
@@ -180,7 +180,7 @@
   }
  },
  {
-  "tekst": "Aanbieding van 18.12\n\nDAYLICIOUS\n\nVerse friet\n1.67\n700 g\nkg = 2.39\nVerse friet",
+  "tekst": "DAYLICIOUS\n\nVerse friet\n1.79\n700 g\nkg = 2.56\nVerse friet",
   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1202944_Main_CMS_2_nl_nl_verse_friet_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
   "alt": "",
   "href": "https://www.aldi.nl/product/verse-friet-1202944.html",
