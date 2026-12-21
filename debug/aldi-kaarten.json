@@ -1,115 +1,135 @@
 {
  "url": "https://www.aldi.nl/aanbiedingen.html",
- "aantal": 203,
+ "aantal": 163,
  "kaarten": [
   {
-   "tekst": "GOLDEN SEAFOOD\n\nGerookte Noorse zalm\n-52%\n1.79\n3.79\n100 g\nkg = 17.90\nGerookte Noorse zalm",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1208216_Main_CMS_11_nl_nl_gerookte_noorse_zalm_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "GOURMET\n\nCulinaire filetrollade\n4.49\n750 g\nkg = 5.99\nCulinaire filetrollade",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1237972_Main_CMS_7_nl_nl_culinaire_filetrollade_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/gerookte-noorse-zalm-1208216.html",
+   "href": "https://www.aldi.nl/product/culinaire-filetrollade-1237972.html",
    "sectie": "Vlees, vis en vega",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-1-highlight"
    }
   },
   {
-   "tekst": "Ribeye of entrecote\nOP=OP\n4.79\nCa. 200 g\nRibeye of entrecote",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1244368_Main_CMS_5_nl_nl_ribeye_of_entrecote_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Gemarineerde schouderfiletlappen\n-22%\n3.49\n4.49\n4 stuks, 450 g\nkg = 7.76\nGemarineerde schouderfiletlappen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1236581_Main_CMS_2_nl_nl_gemarineerde_schouderfiletlappen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ribeye-of-entrecote-1244368.html",
-   "sectie": "Gerookte Noorse zalm",
+   "href": "https://www.aldi.nl/product/gemarineerde-schouderfiletlappen-1236581.html",
+   "sectie": "Culinaire filetrollade",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-2"
    }
   },
   {
-   "tekst": "Sukadelappen\n-76 CENT\n7.19\n7.95\n500 g\nkg = 14.38\nSukadelappen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1224122_Main_CMS_6_nl_nl_sukadelappen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Gemengd gehakt\n-14%\n5.99\n6.99\n1 kg\nkg = 5.99\nGemengd gehakt",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1232117_Main_CMS_4_nl_nl_gemengd_gehakt_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/sukadelappen-1224122.html",
-   "sectie": "Ribeye of entrecote",
+   "href": "https://www.aldi.nl/product/gemengd-gehakt-1232117.html",
+   "sectie": "Gemarineerde schouderfiletlappen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-3"
    }
   },
   {
-   "tekst": "Verse worsten\nOP=OP\n5.89\n2 stuks, 1 kg\nkg = 5.89\nVerse worsten",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1218228_Main_CMS_8_nl_nl_verse_worsten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "GOURMET\n\nHertenmedaillon\nOP=OP\n7.99\nCa. 300 g\nHertenmedaillon",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246466_Main_CMS_3_nl_nl_hertenmedaillon_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/verse-worsten-1218228.html",
-   "sectie": "Sukadelappen",
+   "href": "https://www.aldi.nl/product/hertenmedaillon-1246466.html",
+   "sectie": "Gemengd gehakt",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-4"
    }
   },
   {
-   "tekst": "Gyros met paprika\nOP=OP\n4.99\n750 g\nkg = 6.65\nGyros met paprika",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1209562_Main_CMS_11_nl_nl_gyros_met_paprika_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Black Angus-diamantsteak\nOP=OP\n3.99\nCa. 200 g\nBlack Angus-diamantsteak",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1245295_Main_CMS_2_nl_nl_black_angus_diamantsteak_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/gyros-met-paprika-1209562.html",
-   "sectie": "Verse worsten",
+   "href": "https://www.aldi.nl/product/black-angus-diamantsteak-1245295.html",
+   "sectie": "Hertenmedaillon",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-5"
    }
   },
   {
-   "tekst": "Schnitzels Weense stijl\nOP=OP\n5.49\n5 stuks, 625 g\nkg = 8.78\nSchnitzels Weense stijl",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1241475_Main_CMS_2_nl_nl_schnitzels_weense_stijl_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Black Angus-ossenhaas\nOP=OP\n7.99\nCa. 200 g\nBlack Angus-ossenhaas",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1243325_Main_CMS_5_nl_nl_black_angus_ossenhaas_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/schnitzels-weense-stijl-1241475.html",
-   "sectie": "Gyros met paprika",
+   "href": "https://www.aldi.nl/product/black-angus-ossenhaas-1243325.html",
+   "sectie": "Black Angus-diamantsteak",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-6"
    }
   },
   {
-   "tekst": "Scharrelkippenbouten\n-40 CENT\n4.99\n5.39\nPer kg\nkg = 4.99\nScharrelkippenbouten",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1226445_Main_CMS_2_nl_nl_scharrelkippenbouten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Kipfilet\n-10%\n5.65\n6.28\n500 g\nkg = 11.30\nKipfilet",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1221414_Main_CMS_5_nl_nl_kipfilet_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/scharrelkippenbouten-1226445.html",
-   "sectie": "Schnitzels Weense stijl",
+   "href": "https://www.aldi.nl/product/kipfilet-1221414.html",
+   "sectie": "Black Angus-ossenhaas",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-7"
    }
   },
   {
-   "tekst": "Kipsatéschnitzels\nOP=OP\n4.99\n4 stuks, 500 g\nkg = 9.98\nKipsatéschnitzels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1243955_Main_CMS_6_nl_nl_kipsateschnitzels_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "GOURMET\n\nFlame roasted zalm\nOP=OP\n3.99\n100 g\nkg = 39.90\nFlame roasted zalm",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1245620_Main_CMS_1_nl_nl_flame_roasted_zalm_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/kipsateschnitzels-1243955.html",
-   "sectie": "Scharrelkippenbouten",
+   "href": "https://www.aldi.nl/product/flame-roasted-zalm-1245620.html",
+   "sectie": "Kipfilet",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-8"
    }
   },
   {
-   "tekst": "Pitloze witte druiven\n-16%\n1.99\n2.39\n500 g\nkg = 3.98\nPitloze witte druiven",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1203862_Main_CMS_7_nl_nl_pitloze_witte_druiven_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "GOLDEN SEAFOOD\n\nZalmfilets op huid\nOP=OP\n7.99\n11.98\n4 stuks, 500 g\nkg = 15.98\nZalmfilets op huid",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1225395_Main_CMS_9_nl_nl_zalmfilets_op_huid_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/pitloze-witte-druiven-1203862.html",
+   "href": "https://www.aldi.nl/product/zalmfilets-op-huid-1225395.html",
+   "sectie": "Flame roasted zalm",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-9"
+   }
+  },
+  {
+   "tekst": "GOLDEN SEAFOOD\n\nHollandse garnalen\nOP=OP\n3.99\n100 g\nkg = 39.90\nHollandse garnalen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1220138_Main_CMS_2_nl_nl_hollandse_garnalen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/hollandse-garnalen-1220138.html",
+   "sectie": "Zalmfilets op huid",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-10"
+   }
+  },
+  {
+   "tekst": "MY VAY\n\nVegan kipburgers\n-30%\n1.49\n2.15\n2 stuks, 220 g\nkg = 6.77\nVegan kipburgers",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1206969_Main_CMS_3_nl_nl_vegan_kipburgers_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/vegan-kipburgers-1206969.html",
+   "sectie": "Hollandse garnalen",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-11"
+   }
+  },
+  {
+   "tekst": "Mandarijnen\n-20%\n1.59\n1.99\n1 kg\nkg = 1.59\nMandarijnen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1219324_Main_CMS_9_nl_nl_mandarijnen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/mandarijnen-1219324.html",
    "sectie": "Aardappelen, groenten en fruit",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-1"
    }
   },
   {
-   "tekst": "Groene kiwi's\n-34%\n2.49\n3.79\n1 kg\nkg = 2.49\nGroene kiwi's",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1220525_Main_CMS_7_nl_nl_groene_kiwi_s_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Elstar appels\n1.99\n1.5 kg\nkg = 1.33\nElstar appels",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1219892_Main_CMS_3_nl_nl_elstar_appels_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/groene-kiwis-1220525.html",
-   "sectie": "Pitloze witte druiven",
+   "href": "https://www.aldi.nl/product/elstar-appels-1219892.html",
+   "sectie": "Mandarijnen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "PINK LADY\n\nAppels\n-16%\n2.49\n2.99\n6 stuks\nAppels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1204033_Main_CMS_17_nl_nl_appels_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/appels-1204033.html",
-   "sectie": "Groene kiwi's",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
    }
   },
   {
@@ -117,29 +137,59 @@
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1212610_Main_CMS_5_nl_nl_stoofperen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/stoofperen-1212610.html",
-   "sectie": "Appels",
+   "sectie": "Elstar appels",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-3"
+   }
+  },
+  {
+   "tekst": "Blauwe bessen\n3.79\n300 g\nkg = 12.63\nBlauwe bessen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1209127_Main_CMS_4_nl_nl_blauwe_bessen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/blauwe-bessen-1209127.html",
+   "sectie": "Stoofperen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-4"
    }
   },
   {
-   "tekst": "Handsinaasappels\n-17%\n2.39\n2.89\n2 kg\nkg = 1.20\nHandsinaasappels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1219056_Main_CMS_1_nl_nl_handsinaasappels_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Frambozen\n1.79\n125 g\nkg = 14.32\nFrambozen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1201661_Main_CMS_3_nl_nl_frambozen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/handsinaasappels-1219056.html",
-   "sectie": "Stoofperen",
+   "href": "https://www.aldi.nl/product/frambozen-1201661.html",
+   "sectie": "Blauwe bessen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-5"
    }
   },
   {
-   "tekst": "Eetrijpe mango\n-22%\n1.39\n1.79\nPer stuk\nEetrijpe mango",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1219722_Main_CMS_6_nl_nl_eetrijpe_mango_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Cranberry's\n-28%\n1.79\n2.49\n250 g\nkg = 7.16\nCranberry's",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1210025_Main_CMS_5_nl_nl_cranberry_s_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/eetrijpe-mango-1219722.html",
-   "sectie": "Handsinaasappels",
+   "href": "https://www.aldi.nl/product/cranberrys-1210025.html",
+   "sectie": "Frambozen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-6"
+   }
+  },
+  {
+   "tekst": "Granaatappelpitten\n-20%\n1.99\n2.49\n90 g\nkg = 22.11\nGranaatappelpitten",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246933_Main_CMS_3_nl_nl_granaatappelpitten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/granaatappelpitten-1246933.html",
+   "sectie": "Cranberry's",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-7"
+   }
+  },
+  {
+   "tekst": "ZESPRI\n\nSungold kiwi's\n3.49\n3.99\n500 g\nkg = 6.98\nSungold kiwi's",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1221119_Main_CMS_5_nl_nl_sungold_kiwi_s_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/sungold-kiwis-1221119.html",
+   "sectie": "Granaatappelpitten",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-8"
    }
   },
   {
@@ -147,799 +197,969 @@
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1215572_Main_CMS_2_nl_nl_lychees_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
    "href": "https://www.aldi.nl/product/lychees-1215572.html",
-   "sectie": "Eetrijpe mango",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
-   }
-  },
-  {
-   "tekst": "Romatomaten\n-48%\n1.49\n2.89\n750 g\nkg = 1.99\nRomatomaten",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1219396_Main_CMS_7_nl_nl_romatomaten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/romatomaten-1219396.html",
-   "sectie": "Lychees",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-8"
-   }
-  },
-  {
-   "tekst": "Rode paprika's\nOP=OP\n1.79\n500 g\nkg = 3.58\nRode paprika's",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1243832_Main_CMS_1_nl_nl_rode_paprika_s_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/rode-paprikas-1243832.html",
-   "sectie": "Romatomaten",
+   "sectie": "Sungold kiwi's",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-9"
    }
   },
   {
-   "tekst": "Spruiten\n-37%\n1.19\n1.89\n750 g\nkg = 1.59\nSpruiten",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1219371_Main_CMS_3_nl_nl_spruiten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Galiameloen\n-15%\n1.69\n1.99\nPer stuk\nGaliameloen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1219376_Main_CMS_9_nl_nl_galiameloen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/spruiten-1219371.html",
-   "sectie": "Rode paprika's",
+   "href": "https://www.aldi.nl/product/galiameloen-1219376.html",
+   "sectie": "Lychees",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-10"
    }
   },
   {
-   "tekst": "Zoete aardappelen\nOP=OP\n1.39\nPer kg\nkg = 1.39\nZoete aardappelen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1207991_Main_CMS_2_nl_nl_zoete_aardappelen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Eetrijpe avocado's\n-20%\n1.99\n2.49\n2 stuks\nEetrijpe avocado's",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1219606_Main_CMS_5_nl_nl_eetrijpe_avocado_s_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/zoete-aardappelen-1207991.html",
-   "sectie": "Spruiten",
+   "href": "https://www.aldi.nl/product/eetrijpe-avocados-1219606.html",
+   "sectie": "Galiameloen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-11"
    }
   },
   {
-   "tekst": "DAYLICIOUS\n\nBoerenkool\n-49%\n0.99\n1.95\n300 g\nkg = 3.30\nBoerenkool",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1204491_Main_CMS_3_nl_nl_boerenkool_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Mini-cherry-trostomaten\n-20%\n2.39\n2.99\n300 g\nkg = 7.97\nMini-cherry-trostomaten",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1239229_Main_CMS_3_nl_nl_mini_cherry_trostomaten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/boerenkool-1204491.html",
-   "sectie": "Zoete aardappelen",
+   "href": "https://www.aldi.nl/product/mini-cherry-trostomaten-1239229.html",
+   "sectie": "Eetrijpe avocado's",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-12"
    }
   },
   {
-   "tekst": "DAYLICIOUS\n\nSnackwortels\n0.69\n0.79\n150 g\nkg = 4.60\nSnackwortels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1230303_Main_CMS_3_nl_nl_snackwortels_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Broccoli\n0.99\n500 g\nkg = 1.98\nBroccoli",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1219260_Main_CMS_2_nl_nl_broccoli_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/snackwortels-1230303.html",
-   "sectie": "Boerenkool",
+   "href": "https://www.aldi.nl/product/broccoli-1219260.html",
+   "sectie": "Mini-cherry-trostomaten",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-13"
    }
   },
   {
-   "tekst": "Ontbijtspek\n-22%\n1.65\n2.13\n125 g\nkg = 13.20\nOntbijtspek",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1205837_Main_CMS_4_nl_nl_ontbijtspek_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "DAYLICIOUS\n\nJonge bladsla met rucola\n-23%\n1.49\n1.94\n150 g\nkg = 9.93\nJonge bladsla met rucola",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1219494_Main_CMS_4_nl_nl_jonge_bladsla_met_rucola_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ontbijtspek-1205837.html",
+   "href": "https://www.aldi.nl/product/jonge-bladsla-met-rucola-1219494.html",
+   "sectie": "Broccoli",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-14"
+   }
+  },
+  {
+   "tekst": "Krielaardappelen\n-32%\n1.49\n2.19\n1 kg\nkg = 1.49\nKrielaardappelen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91246905_Main_CMS_1_nl_nl_krielaardappelen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/krielaardappelen-91246905.html",
+   "sectie": "Jonge bladsla met rucola",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-15"
+   }
+  },
+  {
+   "tekst": "Filet americain\nNU VOOR\n1.49\n150 g\nkg = 9.93\nFilet americain",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91225764_Main_CMS_3_nl_nl_filet_americain_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/filet-americain-91225764.html",
    "sectie": "Weekacties",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-1"
    }
   },
   {
-   "tekst": "ABRAHAM\n\nSchwarzwälder schinken\nOP=OP\n2.99\n240 g\nkg = 12.46\nSchwarzwälder schinken",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1229905_Main_CMS_4_nl_nl_schwarzwalder_schinken_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Provençaalse of pittige kipfilet\n-17%\n1.89\n2.29\n125 g\nkg = 15.12\nProvençaalse of pittige kipfilet",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1234078_Main_CMS_3_nl_nl_provencaalse_of_pittige_kipfilet_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/schwarzwalder-schinken-1229905.html",
-   "sectie": "Ontbijtspek",
+   "href": "https://www.aldi.nl/product/provencaalse-of-pittige-kipfilet-1234078.html",
+   "sectie": "Filet americain",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-2"
    }
   },
   {
-   "tekst": "GUT DREI EICHEN\n\nHartige edelsalami\nOP=OP\n1.79\n180 g\nkg = 9.94\nHartige edelsalami",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1230068_Main_CMS_3_nl_nl_hartige_edelsalami_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "DÉLIFIN\n\nGekookte achterham\nOP=OP\n1.69\n250 g\nkg = 6.76\nGekookte achterham",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1229904_Main_CMS_5_nl_nl_gekookte_achterham_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/hartige-edelsalami-1230068.html",
-   "sectie": "Schwarzwälder schinken",
+   "href": "https://www.aldi.nl/product/gekookte-achterham-1229904.html",
+   "sectie": "Provençaalse of pittige kipfilet",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-3"
    }
   },
   {
-   "tekst": "Gebraden gehakt saté of kaas-ui\nOP=OP\n1.59\n150 g\nkg = 10.60\nGebraden gehakt saté of kaas-ui",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91202360_Main_CMS_2_nl_nl_gebraden_gehakt_sate_of_kaas_ui_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "GUT DREI EICHEN\n\nSalami\nOP=OP\n1.99\n240 g\nkg = 8.29\nSalami",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1229899_Main_CMS_3_nl_nl_salami_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/gebraden-gehakt-sate-of-kaas-ui-91202360.html",
-   "sectie": "Hartige edelsalami",
+   "href": "https://www.aldi.nl/product/salami-1229899.html",
+   "sectie": "Gekookte achterham",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-4"
    }
   },
   {
-   "tekst": "MOLENLAND\n\nGoudse kaasplakken 48+ jong belegen\n-24%\n2.79\n3.69\nInhoud: ca. 15 plakken, 400 g\nkg = 6.98\nGoudse kaasplakken 48+ jong belegen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK50/Product_1226114_Main_CMS_5_nl_nl_goudse_kaasplakken_48_jong_belegen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "MOLENLAND\n\nGoudse kaasstuk 48+ oud\n-33%\n5.99\n8.99\n600 g\nkg = 9.98\nGoudse kaasstuk 48+ oud",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1226214_Main_CMS_5_nl_nl_goudse_kaasstuk_48_oud_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/goudse-kaasplakken-48-jong-belegen-1226114.html",
-   "sectie": "Gebraden gehakt saté of kaas-ui",
+   "href": "https://www.aldi.nl/product/goudse-kaasstuk-48-oud-1226214.html",
+   "sectie": "Salami",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-5"
    }
   },
   {
-   "tekst": "ASIA GREEN GARDEN\n\nAziatische maaltijd\nTOT -27%\n2.89\n3.99\n350 g\nkg = 8.26\nAziatische maaltijd",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91224513_Main_CMS_1_nl_nl_aziatische_maaltijd_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "MILSANI\n\nGeraspte kaas\n-13%\n1.49\n1.73\n150 g\nkg = 9.93\nGeraspte kaas",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91200129_Main_CMS_5_nl_nl_geraspte_kaas_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/aziatische-maaltijd-91224513.html",
-   "sectie": "Goudse kaasplakken 48+ jong belegen",
+   "href": "https://www.aldi.nl/product/geraspte-kaas-91200129.html",
+   "sectie": "Goudse kaasstuk 48+ oud",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-6"
    }
   },
   {
-   "tekst": "EHRMANN\n\nGrand dessert\nOP=OP\n0.59\n190 g\nkg = 3.11\nGrand dessert",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91291884_Main_CMS_1_nl_nl_grand_dessert_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "DAYLICIOUS\n\nCroissantdeeg\n-16%\n1.29\n1.54\n6 stuks, 340 g\nkg = 3.79\nCroissantdeeg",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1202473_Main_CMS_4_nl_nl_croissantdeeg_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/grand-dessert-91291884.html",
-   "sectie": "Aziatische maaltijd",
+   "href": "https://www.aldi.nl/product/croissantdeeg-1202473.html",
+   "sectie": "Geraspte kaas",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-7"
    }
   },
   {
-   "tekst": "MILSANI\n\nRijstdessert vanillesmaak\n2 VOOR\n1.00\n1.50\n200 g\nkg = 5.00\nRijstdessert vanillesmaak",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1218677_Main_CMS_6_nl_nl_rijstdessert_vanillesmaak_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "RIO D'ORO\n\nBloedsinaasappel- of sinaasappelsap\nTOT -26%\n1.99\n2.69\n1.5 l\nl = 1.33\nBloedsinaasappel- of sinaasappelsap",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91215190_Main_CMS_1_nl_nl_bloedsinaasappel_of_sinaasappelsap_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/rijstdessert-vanillesmaak-1218677.html",
-   "sectie": "Grand dessert",
+   "href": "https://www.aldi.nl/product/bloedsinaasappel-of-sinaasappelsap-91215190.html",
+   "sectie": "Croissantdeeg",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-8"
    }
   },
   {
-   "tekst": "Reuze rozijnenbollen\n-21%\n1.49\n1.89\n4 stuks\nReuze rozijnenbollen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1202802_Main_CMS_3_nl_nl_reuze_rozijnenbollen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Witte schnittbroodjes\n2 VOOR\n3.00\n3.70\n10 stuks\nWitte schnittbroodjes",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1221046_Main_CMS_6_nl_nl_witte_schnittbroodjes_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/reuze-rozijnenbollen-1202802.html",
-   "sectie": "Rijstdessert vanillesmaak",
+   "href": "https://www.aldi.nl/product/witte-schnittbroodjes-1221046.html",
+   "sectie": "Bloedsinaasappel- of sinaasappelsap",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-9"
    }
   },
   {
-   "tekst": "Sesambakkersbollen\nOP=OP\n1.49\n4 stuks\nSesambakkersbollen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1240221_Main_CMS_1_nl_nl_sesambakkersbollen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Extra vezelrijk volkorenbrood\n-17%\n1.89\n2.29\nHeel\nExtra vezelrijk volkorenbrood",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1217868_Main_CMS_8_nl_nl_extra_vezelrijk_volkorenbrood_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/sesambakkersbollen-1240221.html",
-   "sectie": "Reuze rozijnenbollen",
+   "href": "https://www.aldi.nl/product/extra-vezelrijk-volkorenbrood-1217868.html",
+   "sectie": "Witte schnittbroodjes",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-10"
    }
   },
   {
-   "tekst": "GOURMET\n\nMedjoul dadels\nOP=OP\n2.79\n300 g\nkg = 9.30\nMedjoul dadels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1229001_Main_CMS_8_nl_nl_medjoul_dadels_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "HOFSTEE DE DRIE EIKEN\n\nKip in saus\nOP=OP\n3.99\n800-820 g\nKip in saus",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91227316_Main_CMS_2_nl_nl_kip_in_saus_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/medjoul-dadels-1229001.html",
-   "sectie": "Sesambakkersbollen",
+   "href": "https://www.aldi.nl/product/kip-in-saus-91227316.html",
+   "sectie": "Extra vezelrijk volkorenbrood",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-11"
    }
   },
   {
-   "tekst": "TASTE OF BRITISH ISLES\n\nEngelse marmelade\nOP=OP\n1.69\n450 g\nkg = 3.76\nEngelse marmelade",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1218272_Main_CMS_14_nl_nl_engelse_marmelade_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "GOLDEN SEAFOOD\n\nTonijnfilets in eigen vocht of zonnebloemolie\n-22%\n1.39\n1.79\n185-195 g\nTonijnfilets in eigen vocht of zonnebloemolie",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91225669_Main_CMS_1_nl_nl_tonijnfilets_in_eigen_vocht_of_zonnebloemolie_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/engelse-marmelade-1218272.html",
-   "sectie": "Medjoul dadels",
+   "href": "https://www.aldi.nl/product/tonijnfilets-in-eigen-vocht-of-zonnebloemolie-91225669.html",
+   "sectie": "Kip in saus",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-12"
    }
   },
   {
-   "tekst": "ALL SEASONS\n\nMirabelle pruimen, zoete of cocktailkersen\nOP=OP\n1.79\n720 ml\nl = 2.49\nMirabelle pruimen, zoete of cocktailkersen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91244788_Main_CMS_1_nl_nl_mirabelle_pruimen_zoete_of_cocktailkersen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "ASIA GREEN GARDEN\n\nBabi pangang\nOP=OP\n4.99\n800 g\nkg = 6.24\nBabi pangang",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1233354_Main_CMS_1_nl_nl_babi_pangang_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/mirabelle-pruimen-zoete-of-cocktailkersen-91244788.html",
-   "sectie": "Engelse marmelade",
+   "href": "https://www.aldi.nl/product/babi-pangang-1233354.html",
+   "sectie": "Tonijnfilets in eigen vocht of zonnebloemolie",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-13"
    }
   },
   {
-   "tekst": "ALL SEASONS\n\nAbrikozen, kruis- of bosbessen\nOP=OP\n2.29\n720-850 ml\nAbrikozen, kruis- of bosbessen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91233946_Main_CMS_1_nl_nl_abrikozen_kruis_of_bosbessen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "HOLSTENSEGEN\n\nAardappelspecialiteit\nOP=OP\n1.29\n400 g\nkg = 3.23\nAardappelspecialiteit",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1200267_Main_CMS_17_nl_nl_aardappelspecialiteit_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/abrikozen-kruis-of-bosbessen-91233946.html",
-   "sectie": "Mirabelle pruimen, zoete of cocktailkersen",
+   "href": "https://www.aldi.nl/product/aardappelspecialiteit-1200267.html",
+   "sectie": "Babi pangang",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-14"
    }
   },
   {
-   "tekst": "DE KRUIDEN COMPANY\n\nVanillestokjes\nOP=OP\n2.49\n2 stuks\nVanillestokjes",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1232405_Main_CMS_1_nl_nl_vanillestokjes_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "CUCINA\n\nPasta\nTOT -15%\n1.39\n1.65\n250-500 g\nPasta",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91204097_Main_CMS_4_nl_nl_pasta_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/vanillestokjes-1232405.html",
-   "sectie": "Abrikozen, kruis- of bosbessen",
+   "href": "https://www.aldi.nl/product/pasta-91204097.html",
+   "sectie": "Aardappelspecialiteit",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-15"
    }
   },
   {
-   "tekst": "SPEISE ZEIT\n\nSoep of stoofpot\nOP=OP\n1.99\n800 g\nkg = 2.49\nSoep of stoofpot",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246619_Main_CMS_4_nl_nl_soep_of_stoofpot_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "CUCINA\n\nPenne of fusilli\nVANAF\n1.29\n1 kg\nkg = 1.29\nPenne of fusilli",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91230135_Main_CMS_2_nl_nl_penne_of_fusilli_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/soep-of-stoofpot-1246619.html",
-   "sectie": "Vanillestokjes",
+   "href": "https://www.aldi.nl/product/penne-of-fusilli-91230135.html",
+   "sectie": "Pasta",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-16"
    }
   },
   {
-   "tekst": "LARCO\n\nGehaktballetjes in saus of jus\nOP=OP\n2.99\n420 g\nkg = 7.12\nGehaktballetjes in saus of jus",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1231674_Main_CMS_6_nl_nl_gehaktballetjes_in_saus_of_jus_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Kabanos\nOP=OP\n1.99\n120 g\nkg = 16.58\nKabanos",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1215291_Main_CMS_19_nl_nl_kabanos_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/gehaktballetjes-in-saus-of-jus-1231674.html",
-   "sectie": "Soep of stoofpot",
+   "href": "https://www.aldi.nl/product/kabanos-1215291.html",
+   "sectie": "Penne of fusilli",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-17"
    }
   },
   {
-   "tekst": "HOFSTEE DE DRIE EIKEN\n\nSalami piccolini of pralines\n-24%\n1.89\n2.49\n100 g\nkg = 18.90\nSalami piccolini of pralines",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91236689_Main_CMS_1_nl_nl_salami_piccolini_of_pralines_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "BIO\n\nBiologische fruitpuree 4-pack\nOP=OP\n2.49\n4x100 g\nkg = 6.23\nBiologische fruitpuree 4-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1233928_Main_CMS_5_nl_nl_biologische_fruitpuree_4_pack_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/salami-piccolini-of-pralines-91236689.html",
-   "sectie": "Gehaktballetjes in saus of jus",
+   "href": "https://www.aldi.nl/product/biologische-fruitpuree-4-pack-1233928.html",
+   "sectie": "Kabanos",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-18"
    }
   },
   {
-   "tekst": "HOFSTEE DE DRIE EIKEN\n\nSchwarzwälder ham\nOP=OP\n3.99\n350 g\nkg = 11.40\nSchwarzwälder ham",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1220249_Main_CMS_7_nl_nl_schwarzwalder_ham_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "ALL SEASONS\n\nPerzikschijven\nOP=OP\n1.99\n850 ml\nl = 2.34\nPerzikschijven",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1233907_Main_CMS_2_nl_nl_perzikschijven_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/schwarzwalder-ham-1220249.html",
-   "sectie": "Salami piccolini of pralines",
+   "href": "https://www.aldi.nl/product/perzikschijven-1233907.html",
+   "sectie": "Biologische fruitpuree 4-pack",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-19"
    }
   },
   {
-   "tekst": "BELLASAN\n\nOlijfoliespray\n-18%\n2.99\n3.69\n200-250 ml\nOlijfoliespray",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91230055_Main_CMS_1_nl_nl_olijfoliespray_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "TRADER JOE'S\n\nAhornsiroop\nOP=OP\n3.99\n250 ml\nl = 15.96\nAhornsiroop",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1200983_Main_CMS_1_nl_nl_ahornsiroop_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/olijfoliespray-91230055.html",
-   "sectie": "Schwarzwälder ham",
+   "href": "https://www.aldi.nl/product/ahornsiroop-1200983.html",
+   "sectie": "Perzikschijven",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-20"
    }
   },
   {
-   "tekst": "SNACK FAN\n\nOvensnacks\nVANAF\n3.99\n600-640 g\nOvensnacks",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91236253_Main_CMS_2_nl_nl_ovensnacks_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "MILSANI\n\nSlagroom\n-18%\n0.79\n0.97\n200 g\nkg = 3.95\nSlagroom",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1220554_Main_CMS_3_nl_nl_slagroom_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ovensnacks-91236253.html",
-   "sectie": "Olijfoliespray",
+   "href": "https://www.aldi.nl/product/slagroom-1220554.html",
+   "sectie": "Ahornsiroop",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-21"
    }
   },
   {
-   "tekst": "MUCCI\n\nRoomijs\nTOT -41%\n1.99\n3.42\n900 ml\nl = 2.21\nRoomijs",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91240409_Main_CMS_1_nl_nl_roomijs_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "ASIA GREEN GARDEN\n\nGarnalenmix\nOP=OP\n2.29\n135 g\nkg = 16.96\nGarnalenmix",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1236563_Main_CMS_3_nl_nl_garnalenmix_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/roomijs-91240409.html",
-   "sectie": "Ovensnacks",
+   "href": "https://www.aldi.nl/product/garnalenmix-1236563.html",
+   "sectie": "Slagroom",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-22"
    }
   },
   {
-   "tekst": "MUCCI\n\nIjsdessert\n-18%\n1.79\n2.19\nInhoud: 2 stuks, 300 ml\nl = 5.97\nIjsdessert",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1207993_Main_CMS_6_nl_nl_ijsdessert_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "FINEST BAKERY\n\nMargarinebladerdeeg\n-15%\n0.99\n1.17\nInhoud: 10 plakjes, 450 g\nkg = 2.20\nMargarinebladerdeeg",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1225344_Main_CMS_2_nl_nl_margarinebladerdeeg_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ijsdessert-1207993.html",
-   "sectie": "Roomijs",
+   "href": "https://www.aldi.nl/product/margarinebladerdeeg-1225344.html",
+   "sectie": "Garnalenmix",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-23"
    }
   },
   {
-   "tekst": "CHOCEUR\n\nPure chocolade met hazelnoten of melkchocolade met hazelnoten\n2 VOOR\n2.50\n2.98\n100 g\nkg = 25.00\nPure chocolade met hazelnoten of melkchocolade met hazelnoten",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91200101_Main_CMS_4_nl_nl_pure_chocolade_met_hazelnoten_of_melkchocolade_met_hazelnoten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "FINEST BAKERY\n\nCheesecake\n-12%\n3.49\n3.99\n450-500 g\nCheesecake",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1240254_Main_CMS_3_nl_nl_cheesecake_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/pure-chocolade-met-hazelnoten-of-melkchocolade-met-hazelnoten-91200101.html",
-   "sectie": "Ijsdessert",
+   "href": "https://www.aldi.nl/product/cheesecake-1240254.html",
+   "sectie": "Margarinebladerdeeg",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-24"
    }
   },
   {
-   "tekst": "MOSER ROTH\n\nDélice collection\nOP=OP\n3.49\n200 g\nkg = 17.45\nDélice collection",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1226655_Main_CMS_2_nl_nl_delice_collection_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "BISCOTTO OF HEERLIJCK BANKET\n\nKoeken\nTOT -18%\n1.69\n1.99\n250-272 g\nKoeken",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91200658_Main_CMS_1_nl_nl__CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/delice-collection-1226655.html",
-   "sectie": "Pure chocolade met hazelnoten of melkchocolade met hazelnoten",
+   "href": "https://www.aldi.nl/product/koeken-91200658.html",
+   "sectie": "Cheesecake",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-25"
    }
   },
   {
-   "tekst": "BISCOTTO\n\nDeense boterkoekjes\nOP=OP\n4.99\n750 g\nkg = 6.65\nDeense boterkoekjes",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1202978_Main_CMS_35_nl_nl_deense_boterkoekjes_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "MERBA\n\nBitterkoekjes\nOP=OP\n1.99\n250 g\nkg = 7.96\nBitterkoekjes",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246303_Main_CMS_1_nl_nl_bitterkoekjes_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/deense-boterkoekjes-1202978.html",
-   "sectie": "Délice collection",
+   "href": "https://www.aldi.nl/product/bitterkoekjes-1246303.html",
+   "sectie": "Koeken",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-26"
    }
   },
   {
-   "tekst": "TRADER JOE'S\n\nWalnoten\nOP=OP\n3.99\n500 g\nkg = 7.98\nWalnoten",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1209998_Main_CMS_14_nl_nl_walnoten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "BISCOTTO\n\nRoomboterkrakelingen\n-13%\n1.49\n1.72\nCa. 20 stuks, 200 g\nkg = 7.45\nRoomboterkrakelingen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1239819_Main_CMS_1_nl_nl_roomboterkrakelingen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/walnoten-1209998.html",
-   "sectie": "Deense boterkoekjes",
+   "href": "https://www.aldi.nl/product/roomboterkrakelingen-1239819.html",
+   "sectie": "Bitterkoekjes",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-27"
    }
   },
   {
-   "tekst": "WESTMINSTER\n\nCeylonthee\nOP=OP\n0.99\n25 zakjes\nCeylonthee",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1241637_Main_CMS_1_nl_nl_ceylonthee_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "Luxe pralines\nOP=OP\n4.49\n200 g\nkg = 22.45\nLuxe pralines",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1208260_Main_CMS_6_nl_nl_luxe_pralines_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ceylonthee-1241637.html",
-   "sectie": "Walnoten",
+   "href": "https://www.aldi.nl/product/luxe-pralines-1208260.html",
+   "sectie": "Roomboterkrakelingen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-28"
    }
   },
   {
-   "tekst": "BARISSIMO\n\nFilterkoffie goud\nOP=OP\n7.99\n2x500 g\nkg = 7.99\nFilterkoffie goud",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1224477_Main_CMS_6_nl_nl_filterkoffie_goud_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "CHOCEUR\n\nEclairs met chocoladesmaak\n-10%\n2.29\n2.56\n250 g\nkg = 9.16\nEclairs met chocoladesmaak",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1219696_Main_CMS_2_nl_nl_eclairs_met_chocoladesmaak_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/filterkoffie-goud-1224477.html",
-   "sectie": "Ceylonthee",
+   "href": "https://www.aldi.nl/product/eclairs-met-chocoladesmaak-1219696.html",
+   "sectie": "Luxe pralines",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-29"
    }
   },
   {
-   "tekst": "BARISSIMO\n\nKoffiecapsules\nOP=OP\n6.99\n9.88\n50 capsules\nKoffiecapsules",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91216583_Main_CMS_5_nl_nl_koffiecapsules_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "BISCOTTO\n\nWafelrollen\nOP=OP\n2.99\n400 g\nkg = 7.48\nWafelrollen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246000_Main_CMS_5_nl_nl_wafelrollen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/koffiecapsules-91216583.html",
-   "sectie": "Filterkoffie goud",
+   "href": "https://www.aldi.nl/product/wafelrollen-1246000.html",
+   "sectie": "Eclairs met chocoladesmaak",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-30"
    }
   },
   {
-   "tekst": "SCHULTENBRÄU\n\nExtra strong 10%\n-25%\n1.20\n1.59\n0.5 l\nl = 2.40\nExtra strong 10%",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1223987_Main_CMS_1_nl_nl_extra_strong_10_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "SUN SNACKS\n\nHand cooked chips\nOP=OP\n1.29\n150 g\nkg = 8.60\nHand cooked chips",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91229739_Main_CMS_2_nl_nl_hand_cooked_chips_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/extra-strong-10percent-1223987.html",
-   "sectie": "Koffiecapsules",
+   "href": "https://www.aldi.nl/product/hand-cooked-chips-91229739.html",
+   "sectie": "Wafelrollen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-31"
    }
   },
   {
-   "tekst": "Grüner Veltliner, Castillo Mayor en Pinot Grigio\n3 VOOR\n10.00\n13.17\n0.75 l\nl = 13.33\nGrüner Veltliner, Castillo Mayor en Pinot Grigio",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91218003_Main_CMS_2_nl_nl_gruner_veltliner_castillo_mayor_en_pinot_grigio_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "TRADER JOE'S\n\nKrokantjes\nOP=OP\n1.49\n125 g\nkg = 11.92\nKrokantjes",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91223775_Main_CMS_2_nl_nl_krokantjes_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/gruner-veltliner-castillo-mayor-en-pinot-grigio-91218003.html",
-   "sectie": "Extra strong 10%",
+   "href": "https://www.aldi.nl/product/krokantjes-91223775.html",
+   "sectie": "Hand cooked chips",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-32"
    }
   },
   {
-   "tekst": "El Mojón Blanco\nOP=OP\n5.49\n0.75 l\nl = 7.32\nEl Mojón Blanco",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1236038_Main_CMS_2_nl_nl_el_mojon_blanco_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "BARISSIMO\n\nKoffiecapsules Brasil of Colombia\nOP=OP\n1.69\n10 capsules\nKoffiecapsules Brasil of Colombia",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1244970_Main_CMS_3_nl_nl_koffiecapsules_brasil_of_colombia_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/el-mojon-blanco-1236038.html",
-   "sectie": "Grüner Veltliner, Castillo Mayor en Pinot Grigio",
+   "href": "https://www.aldi.nl/product/koffiecapsules-brasil-of-colombia-1244970.html",
+   "sectie": "Krokantjes",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-33"
    }
   },
   {
-   "tekst": "POWER FORCE\n\nWasmachine- of vaatwasmachinereiniger\nOP=OP\n0.99\n250 ml\nl = 3.96\nWasmachine- of vaatwasmachinereiniger",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91243859_Main_CMS_1_nl_nl_wasmachine_of_vaatwasmachinereiniger_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "RIVER\n\nIce tea 6-pack\nTOT -15%\n2.99\n3.54\n6x0.5 l\nl = 1.00\nIce tea 6-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91224242_Main_CMS_1_nl_nl_ice_tea_6_pack_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/wasmachine-of-vaatwasmachinereiniger-91243859.html",
-   "sectie": "El Mojón Blanco",
+   "href": "https://www.aldi.nl/product/ice-tea-6-pack-91224242.html",
+   "sectie": "Koffiecapsules Brasil of Colombia",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-34"
    }
   },
   {
-   "tekst": "POWER FORCE\n\nAirfryerspray\nOP=OP\n1.69\n750 ml\nl = 2.25\nAirfryerspray",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1243860_Main_CMS_1_nl_nl_airfryerspray_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "RIVER\n\nKristal helder koolzuurvrij\nNU VOOR\n1.19\n1.5 l\nl = 0.79\nKristal helder koolzuurvrij",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1202935_Main_CMS_17_nl_nl_kristal_helder_koolzuurvrij_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/airfryerspray-1243860.html",
-   "sectie": "Wasmachine- of vaatwasmachinereiniger",
+   "href": "https://www.aldi.nl/product/kristal-helder-koolzuurvrij-1202935.html",
+   "sectie": "Ice tea 6-pack",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-35"
    }
   },
   {
-   "tekst": "SOLO\n\nTissues velvet sensation\nOP=OP\n4.49\n3-pack\nTissues velvet sensation",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1218718_Main_CMS_3_nl_nl_tissues_velvet_sensation_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "GOLDEN POWER\n\nEnergydrink\n-21%\n0.59\n0.75\n250 ml\nl = 2.36\nEnergydrink",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91214387_Main_CMS_1_nl_nl_energydrink_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/tissues-velvet-sensation-1218718.html",
-   "sectie": "Airfryerspray",
+   "href": "https://www.aldi.nl/product/energydrink-91214387.html",
+   "sectie": "Kristal helder koolzuurvrij",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-36"
    }
   },
   {
-   "tekst": "SOLO\n\nZakdoekjes velvet sensation\nOP=OP\n3.49\n30x10 zakdoekjes\nZakdoekjes velvet sensation",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1207451_Main_CMS_9_nl_nl_zakdoekjes_velvet_sensation_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "GOLDEN POWER\n\nEnergydrink\n-31%\n0.89\n1.29\n0.5 l\nl = 1.78\nEnergydrink",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1240306_Main_CMS_3_nl_nl_energydrink_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/zakdoekjes-velvet-sensation-1207451.html",
-   "sectie": "Tissues velvet sensation",
+   "href": "https://www.aldi.nl/product/energydrink-1240306.html",
+   "sectie": "Energydrink",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-37"
    }
   },
   {
-   "tekst": "LACURA\n\nBadborstel, 3-pack badsponzen of scrubhandschoenen\nOP=OP\n1.49\nPer stuk/3-pack\nBadborstel, 3-pack badsponzen of scrubhandschoenen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1213056_Main_CMS_13_nl_nl_badborstel_3_pack_badsponzen_of_scrubhandschoenen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "SCHULTENBRÄU\n\nPremium pilsener 6-pack\n-16%\n2.49\n2.99\n6x330 ml\nl = 1.26\nPremium pilsener 6-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1213540_Main_CMS_16_nl_nl_premium_pilsener_6_pack_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/badborstel-3-pack-badsponzen-of-scrubhandschoenen-1213056.html",
-   "sectie": "Zakdoekjes velvet sensation",
+   "href": "https://www.aldi.nl/product/premium-pilsener-6-pack-1213540.html",
+   "sectie": "Energydrink",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-38"
    }
   },
   {
-   "tekst": "LACURA\n\nMake-up-accessoire\nOP=OP\n0.99\nPer stuk\nMake-up-accessoire",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1233823_Main_CMS_1_nl_nl_make_up_accessoire_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "LIEFMANS\n\nFruitesse 0.0 of Fruitesse 4-pack\nVANAF\n3.49\n4x250 ml\nl = 3.49\nFruitesse 0.0 of Fruitesse 4-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91232509_Main_CMS_1_nl_nl_fruitesse_00_of_fruitesse_4_pack_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/make-up-accessoire-1233823.html",
-   "sectie": "Badborstel, 3-pack badsponzen of scrubhandschoenen",
+   "href": "https://www.aldi.nl/product/fruitesse-00-of-fruitesse-4-pack-91232509.html",
+   "sectie": "Premium pilsener 6-pack",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-39"
    }
   },
   {
-   "tekst": "LACURA\n\nEau de parfum\nOP=OP\n4.49\n75 ml\nl = 59.87\nEau de parfum",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91232685_Main_CMS_1_nl_nl_eau_de_parfum_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "SOLO\n\n4-laags toiletpapier\nOP=OP\n5.99\n18 rollen.\n4-laags toiletpapier",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1200608_Main_CMS_7_nl_nl_4_laags_toiletpapier_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/eau-de-parfum-91232685.html",
-   "sectie": "Make-up-accessoire",
+   "href": "https://www.aldi.nl/product/4-laags-toiletpapier-1200608.html",
+   "sectie": "Fruitesse 0.0 of Fruitesse 4-pack",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-40"
    }
   },
   {
-   "tekst": "CACHET\n\nVloeibare kattensnacks 12-pack\n-20%\n2.59\n3.25\n12x16 g\nkg = 13.49\nVloeibare kattensnacks 12-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1237689_Main_CMS_1_nl_nl_vloeibare_kattensnacks_12_pack_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "POWER FORCE\n\nWc-blokken 3-pack\nOP=OP\n2.19\n3-pack\nWc-blokken 3-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1234661_Main_CMS_6_nl_nl_wc_blokken_3_pack_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/vloeibare-kattensnacks-12-pack-1237689.html",
-   "sectie": "Eau de parfum",
+   "href": "https://www.aldi.nl/product/wc-blokken-3-pack-1234661.html",
+   "sectie": "4-laags toiletpapier",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-41"
    }
   },
   {
-   "tekst": "LE RUSTIQUE\n\nCamembert\nOP=OP\n2.99\n250 g\nkg = 11.96\nCamembert",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1242462_Main_CMS_1_nl_nl_camembert_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "UNA\n\nLuchtverfrisser\nOP=OP\n1.49\n250 ml\nl = 5.96\nLuchtverfrisser",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1212015_Main_CMS_5_nl_nl_luchtverfrisser_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/camembert-1242462.html",
+   "href": "https://www.aldi.nl/product/luchtverfrisser-1212015.html",
+   "sectie": "Wc-blokken 3-pack",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-42"
+   }
+  },
+  {
+   "tekst": "HOME CREATION\n\n3-pack geurhangers\nOP=OP\n1.49\n3-pack\n3-pack geurhangers",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1207138_Main_CMS_10_nl_nl_3_pack_geurhangers_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/3-pack-geurhangers-1207138.html",
+   "sectie": "Luchtverfrisser",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-43"
+   }
+  },
+  {
+   "tekst": "MULTINORM\n\nLavendel-, tea tree- of muntolie\nOP=OP\n1.69\n30 ml\nl = 56.33\nLavendel-, tea tree- of muntolie",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1201067_Main_CMS_10_nl_nl_lavendel_tea_tree_of_muntolie_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/lavendel-tea-tree-of-muntolie-1201067.html",
+   "sectie": "3-pack geurhangers",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-44"
+   }
+  },
+  {
+   "tekst": "LACURA\n\nRetinol-oogcrème, -nachtcrème of -serum\nOP=OP\n3.99\nPer stuk\nRetinol-oogcrème, -nachtcrème of -serum",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1230524_Main_CMS_4_nl_nl_retinol_oogcreme_nachtcreme_of_serum_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/retinol-oogcreme-nachtcreme-of-serum-1230524.html",
+   "sectie": "Lavendel-, tea tree- of muntolie",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-45"
+   }
+  },
+  {
+   "tekst": "LACURA\n\nHydrogel eye pads\nOP=OP\n1.99\n60 stuks\nHydrogel eye pads",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1233860_Main_CMS_4_nl_nl_hydrogel_eye_pads_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/hydrogel-eye-pads-1233860.html",
+   "sectie": "Retinol-oogcrème, -nachtcrème of -serum",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-46"
+   }
+  },
+  {
+   "tekst": "LACURA\n\nCollageen-lipolie\nOP=OP\n2.49\n9 ml\nl = 276.67\nCollageen-lipolie",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1233728_Main_CMS_1_nl_nl_collageen_lipolie_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/collageen-lipolie-1233728.html",
+   "sectie": "Hydrogel eye pads",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-47"
+   }
+  },
+  {
+   "tekst": "MULTINORM\n\nVerwarmende inlegzolen\nOP=OP\n0.69\nPer paar\nVerwarmende inlegzolen",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1216223_Main_CMS_6_nl_nl_verwarmende_inlegzolen_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/verwarmende-inlegzolen-1216223.html",
+   "sectie": "Collageen-lipolie",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-48"
+   }
+  },
+  {
+   "tekst": "ECHTE BOTER\n\nGezouten of ongezouten roomboter\nOP=OP\n3.49\n500 g\nkg = 6.98\nGezouten of ongezouten roomboter",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91245930_Main_CMS_1_nl_nl_gezouten_of_ongezouten_roomboter_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/gezouten-of-ongezouten-roomboter-91245930.html",
    "sectie": "A-merken voor ALDI-prijzen",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-1"
    }
   },
   {
-   "tekst": "UNOX\n\nRookworst\nTOT -43%\n2.49\n4.39\n275-285 g\nRookworst",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91211470_Main_CMS_2_nl_nl_rookworst_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "UNOX\n\nKnaks\n-20%\n1.99\n2.49\n400 g\nkg = 4.98\nKnaks",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1205876_Main_CMS_2_nl_nl_knaks_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/rookworst-91211470.html",
-   "sectie": "Camembert",
+   "href": "https://www.aldi.nl/product/knaks-1205876.html",
+   "sectie": "Gezouten of ongezouten roomboter",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-2"
    }
   },
   {
-   "tekst": "HEINZ\n\nTomatenblokjes of tomatenfrito\nOP=OP\n0.99\n350-390 g\nTomatenblokjes of tomatenfrito",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91209555_Main_CMS_3_nl_nl_tomatenblokjes_of_tomatenfrito_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "UNOX\n\nGelderse of extra magere rookworst\nOP=OP\n1.39\n100 g\nkg = 13.90\nGelderse of extra magere rookworst",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91220635_Main_CMS_1_nl_nl_gelderse_of_extra_magere_rookworst_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/tomatenblokjes-of-tomatenfrito-91209555.html",
-   "sectie": "Rookworst",
+   "href": "https://www.aldi.nl/product/gelderse-of-extra-magere-rookworst-91220635.html",
+   "sectie": "Knaks",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-3"
    }
   },
   {
-   "tekst": "BLUE BAND\n\nVloeibaar\n-23%\n2.49\n3.25\n700 ml\nl = 3.56\nVloeibaar",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1241057_Main_CMS_1_nl_nl_vloeibaar_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "UNOX\n\nSoep in zak\nOP=OP\n1.99\n570 ml\nl = 3.49\nSoep in zak",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91201009_Main_CMS_1_nl_nl_soep_in_zak_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/vloeibaar-1241057.html",
-   "sectie": "Tomatenblokjes of tomatenfrito",
+   "href": "https://www.aldi.nl/product/soep-in-zak-91201009.html",
+   "sectie": "Gelderse of extra magere rookworst",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-4"
    }
   },
   {
-   "tekst": "BLUE BAND\n\nBak en braad wikkel\n-42%\n1.99\n3.49\n500 g\nkg = 3.98\nBak en braad wikkel",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1208243_Main_CMS_2_nl_nl_bak_en_braad_wikkel_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "HAK\n\nSpliterwten\nOP=OP\n1.19\n500 g\nkg = 2.38\nSpliterwten",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1238492_Main_CMS_1_nl_nl_spliterwten_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
    "alt": "",
-   "href": "https://www.aldi.nl/product/bak-en-braad-wikkel-1208243.html",
-   "sectie": "Vloeibaar",
+   "href": "https://www.aldi.nl/product/spliterwten-1238492.html",
+   "sectie": "Soep in zak",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-5"
    }
   },
   {
-   "tekst": "BLUE BAND\n\nHalvarine of goede start\nTOT -25%\n1.49\n1.99\n500 g\nkg = 2.98\nHalvarine of goede start",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91225913_Main_CMS_2_nl_nl_halvarine_of_goede_start_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "CROMA\n\nBakken en braden\nVANAF\n1.49\n1.87\n250 g/750 ml\nBakken en braden",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91205821_Main_CMS_1_nl_nl_bakken_en_braden_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/halvarine-of-goede-start-91225913.html",
-   "sectie": "Bak en braad wikkel",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
-   }
-  },
-  {
-   "tekst": "QUAKER\n\nCruesli\nOP=OP\n3.99\n800-850 g\nCruesli",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91241056_Main_CMS_1_nl_nl_cruesli_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/cruesli-91241056.html",
-   "sectie": "Halvarine of goede start",
+   "href": "https://www.aldi.nl/product/bakken-en-braden-91205821.html",
+   "sectie": "Groente of appelmoes",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-7"
    }
   },
   {
-   "tekst": "HARIBO\n\nSnoep\nOP=OP\n1.69\n175-250 g\nSnoep",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91212098_Main_CMS_4_nl_nl_snoep_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "PEPE\n\nOlijfolie\nOP=OP\n3.19\n250 ml\nl = 12.76\nOlijfolie",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91236410_Main_CMS_1_nl_nl_olijfolie_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/snoep-91212098.html",
-   "sectie": "Cruesli",
+   "href": "https://www.aldi.nl/product/olijfolie-91236410.html",
+   "sectie": "Bakken en braden",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-8"
    }
   },
   {
-   "tekst": "BAILEYS\n\nMini-muffins\nOP=OP\n2.99\n210 g\nkg = 14.24\nMini-muffins",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1245464_Main_CMS_1_nl_nl_mini_muffins_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "OLVARIT\n\nGroentehapje\nOP=OP\n0.99\n250 ml\nl = 3.96\nGroentehapje",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91241495_Main_CMS_1_nl_nl_groentehapje_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/mini-muffins-1245464.html",
-   "sectie": "Snoep",
+   "href": "https://www.aldi.nl/product/groentehapje-91241495.html",
+   "sectie": "Olijfolie",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-9"
    }
   },
   {
-   "tekst": "LU\n\nMini-crackers\n-25%\n1.49\n1.99\n250 g\nkg = 5.96\nMini-crackers",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91215603_Main_CMS_2_nl_nl_mini_crackers_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "CALVÉ\n\nPindakaas\nOP=OP\n2.49\n350 g\nkg = 7.11\nPindakaas",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91200042_Main_CMS_5_nl_nl_pindakaas_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/mini-crackers-91215603.html",
-   "sectie": "Mini-muffins",
+   "href": "https://www.aldi.nl/product/pindakaas-91200042.html",
+   "sectie": "Groentehapje",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-10"
    }
   },
   {
-   "tekst": "DUYVIS\n\nBorrel- of tijgernootjes\nOP=OP\n1.99\n275 g\nkg = 7.24\nBorrel- of tijgernootjes",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91209444_Main_CMS_3_nl_nl_borrel_of_tijgernootjes_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "CANISIUS\n\nAppel-kaneelstroop met rozijn\nOP=OP\n1.99\n330 g\nkg = 6.03\nAppel-kaneelstroop met rozijn",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1243207_Main_CMS_1_nl_nl_appel_kaneelstroop_met_rozijn_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/borrel-of-tijgernootjes-91209444.html",
-   "sectie": "Mini-crackers",
+   "href": "https://www.aldi.nl/product/appel-kaneelstroop-met-rozijn-1243207.html",
+   "sectie": "Pindakaas",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-11"
    }
   },
   {
-   "tekst": "FRIESCHE VLAG\n\nHalvamel of goudband\n-37%\n0.99\n1.58\n455 ml\nl = 2.18\nHalvamel of goudband",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91236194_Main_CMS_1_nl_nl_halvamel_of_goudband_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "DE RUIJTER\n\nKleintjes strooibeleg\n2.29\n8 stuks, 140 g\nkg = 16.36\nKleintjes strooibeleg",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1244137_Main_CMS_1_nl_nl_kleintjes_strooibeleg_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/halvamel-of-goudband-91236194.html",
-   "sectie": "Borrel- of tijgernootjes",
+   "href": "https://www.aldi.nl/product/kleintjes-strooibeleg-1244137.html",
+   "sectie": "Appel-kaneelstroop met rozijn",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-12"
    }
   },
   {
-   "tekst": "Coca-Cola zero of regular 20-pack\nOP=OP\n9.99\n20x250 ml\nl = 2.00\nCoca-Cola zero of regular 20-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91246182_Main_CMS_3_nl_nl_coca_cola_zero_of_regular_20_pack_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "HERTOG\n\nIJssalon\nOP=OP\n2.49\n825 ml\nl = 3.02\nIJssalon",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91232642_Main_CMS_1_nl_nl_ijssalon_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/coca-cola-zero-of-regular-20-pack-91246182.html",
-   "sectie": "Halvamel of goudband",
+   "href": "https://www.aldi.nl/product/ijssalon-91232642.html",
+   "sectie": "Kleintjes strooibeleg",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-13"
    }
   },
   {
-   "tekst": "RIVELLA OF ROYAL CLUB\n\nFrisdrank\nOP=OP\n1.25\n1 l\nl = 1.25\nFrisdrank",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91240781_Main_CMS_2_nl_nl_frisdrank_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "REESE'S\n\nPeanut butter bar of dipped peanuts\nOP=OP\n1.99\n90 g\nkg = 22.11\nPeanut butter bar of dipped peanuts",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91246395_Main_CMS_1_nl_nl_peanut_butter_bar_of_dipped_peanuts_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/frisdrank-91240781.html",
-   "sectie": "Coca-Cola zero of regular 20-pack",
+   "href": "https://www.aldi.nl/product/peanut-butter-bar-of-dipped-peanuts-91246395.html",
+   "sectie": "IJssalon",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-14"
    }
   },
   {
-   "tekst": "FERNANDES\n\nCherry bouquet of green punch\nOP=OP\n1.69\n1.5 l\nl = 1.13\nCherry bouquet of green punch",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91238323_Main_CMS_1_nl_nl_cherry_bouquet_of_green_punch_CW01_2024.png?quality=95&format=webply&width=768&height=768&fit=bounds&canvas=768%2C768",
+   "tekst": "REESE'S\n\nPeanut butter cups, sticks of overload\nOP=OP\n1.49\n42-79 g\nPeanut butter cups, sticks of overload",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91246394_Main_CMS_1_nl_nl_peanut_butter_cups_sticks_of_overload_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/cherry-bouquet-of-green-punch-91238323.html",
-   "sectie": "Frisdrank",
+   "href": "https://www.aldi.nl/product/peanut-butter-cups-sticks-of-overload-91246394.html",
+   "sectie": "Peanut butter bar of dipped peanuts",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-15"
    }
   },
   {
-   "tekst": "RED BULL\n\nEnergydrink\n2 VOOR\n2.50\n3.38\n250 ml\nl = 10.00\nEnergydrink",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91216368_Main_CMS_2_nl_nl_energydrink_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "NESTLÉ\n\n4-pack Rolo of 5-pack Nuts\nOP=OP\n2.49\n150-166 g\n4-pack Rolo of 5-pack Nuts",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91241152_Main_CMS_1_nl_nl_4_pack_rolo_of_5_pack_nuts_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/energydrink-91216368.html",
-   "sectie": "Cherry bouquet of green punch",
+   "href": "https://www.aldi.nl/product/4-pack-rolo-of-5-pack-nuts-91241152.html",
+   "sectie": "Peanut butter cups, sticks of overload",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-16"
    }
   },
   {
-   "tekst": "HERTOG JAN\n\n0.0 bier 6-pack\nOP=OP\n2.99\n6x330 ml\nl = 1.51\n0.0 bier 6-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1235459_Main_CMS_1_nl_nl_00_bier_6_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "SPORTLIFE\n\nKauwgom\n2 VOOR\n4.50\n99-102 g\nKauwgom",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91245195_Main_CMS_1_nl_nl_kauwgom_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/00-bier-6-pack-1235459.html",
-   "sectie": "Energydrink",
+   "href": "https://www.aldi.nl/product/kauwgom-91245195.html",
+   "sectie": "4-pack Rolo of 5-pack Nuts",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-17"
    }
   },
   {
-   "tekst": "HERTOG JAN\n\nBier 24-pack\nOP=OP\n17.99\n24x330 ml\nl = 2.27\nBier 24-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246039_Main_CMS_3_nl_nl_bier_24_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "LAY'S\n\nMax chips\n2 VOOR\n4.50\n4.90\n275 g\nkg = 16.36\nMax chips",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91234334_Main_CMS_1_nl_nl_max_chips_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/bier-24-pack-1246039.html",
-   "sectie": "0.0 bier 6-pack",
+   "href": "https://www.aldi.nl/product/max-chips-91234334.html",
+   "sectie": "Kauwgom",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-18"
    }
   },
   {
-   "tekst": "8.6\n\nBier\nVANAF\n1.45\n0.5 l\nl = 2.90\nBier",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91216622_Main_CMS_3_nl_nl_bier_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "LAY'S\n\nOven baked chips\nOP=OP\n1.69\n150 g\nkg = 11.27\nOven baked chips",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91239477_Main_CMS_2_nl_nl_oven_baked_chips_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/bier-91216622.html",
-   "sectie": "Bier 24-pack",
+   "href": "https://www.aldi.nl/product/oven-baked-chips-91239477.html",
+   "sectie": "Max chips",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-19"
    }
   },
   {
-   "tekst": "KARMELIET OF LEFFE\n\nBlond of tripel 6-pack\nOP=OP\n6.99\n6x250-330 ml\nBlond of tripel 6-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91242681_Main_CMS_1_nl_nl_blond_of_tripel_6_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GENKI\n\nJapanse snackmix\nOP=OP\n1.19\n75-100 g\nJapanse snackmix",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91246436_Main_CMS_1_nl_nl_japanse_snackmix_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/blond-of-tripel-6-pack-91242681.html",
-   "sectie": "Bier",
+   "href": "https://www.aldi.nl/product/japanse-snackmix-91246436.html",
+   "sectie": "Oven baked chips",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-20"
    }
   },
   {
-   "tekst": "STËLZ\n\nHard lemonade of iced tea\nOP=OP\n1.69\n250 ml\nl = 6.76\nHard lemonade of iced tea",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91240640_Main_CMS_1_nl_nl_hard_lemonade_of_iced_tea_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "SNAQS\n\nKrokante groentesnacks\nOP=OP\n1.79\n40-75 g\nKrokante groentesnacks",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91245862_Main_CMS_1_nl_nl_krokante_groentesnacks_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/hard-lemonade-of-iced-tea-91240640.html",
-   "sectie": "Blond of tripel 6-pack",
+   "href": "https://www.aldi.nl/product/krokante-groentesnacks-91245862.html",
+   "sectie": "Japanse snackmix",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-21"
    }
   },
   {
-   "tekst": "STËLZ\n\nHard Iced Tea peach-lemon 6-pack\nOP=OP\n8.49\n6x250 ml\nl = 5.66\nHard Iced Tea peach-lemon 6-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246884_Main_CMS_1_nl_nl_hard_iced_tea_peach_lemon_6_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "LU\n\nTuc\nNU VOOR\n0.69\n100 g\nkg = 6.90\nTuc",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91244600_Main_CMS_1_nl_nl_tuc_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/hard-iced-tea-peach-lemon-6-pack-1246884.html",
-   "sectie": "Hard lemonade of iced tea",
+   "href": "https://www.aldi.nl/product/tuc-91244600.html",
+   "sectie": "Krokante groentesnacks",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-22"
    }
   },
   {
-   "tekst": "ALWAYS\n\nMaandverband\n-41%\n1.69\n2.89\n8-14 stuks\nMaandverband",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91223928_Main_CMS_8_nl_nl_maandverband_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "DUYVIS\n\nPinda's\nOP=OP\n1.99\n225-235 g\nPinda's",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91237746_Main_CMS_1_nl_nl_pinda_s_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/maandverband-91223928.html",
-   "sectie": "Hard Iced Tea peach-lemon 6-pack",
+   "href": "https://www.aldi.nl/product/pindas-91237746.html",
+   "sectie": "Tuc",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-23"
    }
   },
   {
-   "tekst": "WC EEND\n\nAction gel of toiletblokken 2-pack\nOP=OP\n1.69\n750 ml/2-pack\nAction gel of toiletblokken 2-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91246468_Main_CMS_1_nl_nl_action_gel_of_toiletblokken_2_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "CLIPPER\n\nThee\nOP=OP\n1.89\n20 zakjes\nThee",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91233474_Main_CMS_6_nl_nl_thee_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/action-gel-of-toiletblokken-2-pack-91246468.html",
-   "sectie": "Maandverband",
+   "href": "https://www.aldi.nl/product/thee-91233474.html",
+   "sectie": "Pinda's",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-24"
    }
   },
   {
-   "tekst": "DREFT\n\nQuickwash afwasmiddel\n2 VOOR\n3.00\n5.90\n350 ml\nl = 8.57\nQuickwash afwasmiddel",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1216090_Main_CMS_2_nl_nl_quickwash_afwasmiddel_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "MOGU MOGU\n\nFruitdrink\nOP=OP\n0.99\n320 ml\nl = 3.09\nFruitdrink",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91210305_Main_CMS_1_nl_nl_fruitdrink_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/quickwash-afwasmiddel-1216090.html",
-   "sectie": "Action gel of toiletblokken 2-pack",
+   "href": "https://www.aldi.nl/product/fruitdrink-91210305.html",
+   "sectie": "Thee",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-25"
    }
   },
   {
-   "tekst": "ROBIJN\n\nWasverzachter\nOP=OP\n2.49\n38 wasbeurten\nWasverzachter",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91216856_Main_CMS_5_nl_nl_wasverzachter_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "KARVAN CÉVITAM\n\nLimonadesiroop\nOP=OP\n2.59\n0.6 l\nl = 4.32\nLimonadesiroop",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91223519_Main_CMS_3_nl_nl_limonadesiroop_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/wasverzachter-91216856.html",
-   "sectie": "Quickwash afwasmiddel",
+   "href": "https://www.aldi.nl/product/limonadesiroop-91223519.html",
+   "sectie": "Fruitdrink",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-26"
    }
   },
   {
-   "tekst": "LENOR\n\nGeurparels\n3 VOOR\n9.00\n155 g\nkg = 58.06\nGeurparels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91233505_Main_CMS_3_nl_nl_geurparels_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "Coca-Cola regular of zero\nOP=OP\n1.99\n2 l\nl = 1.00\nCoca-Cola regular of zero",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91235285_Main_CMS_2_nl_nl_coca_cola_regular_of_zero_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/geurparels-91233505.html",
-   "sectie": "Wasverzachter",
+   "href": "https://www.aldi.nl/product/coca-cola-regular-of-zero-91235285.html",
+   "sectie": "Limonadesiroop",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-27"
    }
   },
   {
-   "tekst": "TESOROS DEL SUR\n\nGran reserva of jamón serrano\n-20%\n1.99\n2.49\n80-100 g\nGran reserva of jamón serrano",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1243977_Main_CMS_9_nl_nl_gran_reserva_of_jamon_serrano_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "Breezer\nOP=OP\n1.79\n275 ml\nl = 6.51\nBreezer",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91233362_Main_CMS_7_nl_nl_breezer_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/gran-reserva-of-jamon-serrano-1243977.html",
+   "href": "https://www.aldi.nl/product/breezer-91233362.html",
+   "sectie": "Coca-Cola regular of zero",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-28"
+   }
+  },
+  {
+   "tekst": "ARIEL\n\nVlekverwijderaar\nOP=OP\n3.99\n750 ml\nl = 5.32\nVlekverwijderaar",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1245812_Main_CMS_1_nl_nl_vlekverwijderaar_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/vlekverwijderaar-1245812.html",
+   "sectie": "Breezer",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-29"
+   }
+  },
+  {
+   "tekst": "DREFT\n\nMax power afwasmiddel\nOP=OP\n2.49\n450 ml\nl = 5.53\nMax power afwasmiddel",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91229165_Main_CMS_1_nl_nl_max_power_afwasmiddel_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/max-power-afwasmiddel-91229165.html",
+   "sectie": "Vlekverwijderaar",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-30"
+   }
+  },
+  {
+   "tekst": "ROBIJN\n\nWasparfum\nOP=OP\n2.99\n342 ml\nl = 8.74\nWasparfum",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91240700_Main_CMS_2_nl_nl_wasparfum_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/wasparfum-91240700.html",
+   "sectie": "Max power afwasmiddel",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-31"
+   }
+  },
+  {
+   "tekst": "REUS\n\nWaspoeder of wasmiddel\nOP=OP\n9.99\n60-77 wasbeurten\nWaspoeder of wasmiddel",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91235196_Main_CMS_2_nl_nl_waspoeder_of_wasmiddel_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/waspoeder-of-wasmiddel-91235196.html",
+   "sectie": "Wasparfum",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-32"
+   }
+  },
+  {
+   "tekst": "NIVEA\n\nDeodorant\n2 VOOR\n5.00\n150 ml\nl = 33.33\nDeodorant",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91231227_Main_CMS_1_nl_nl_deodorant_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/deodorant-91231227.html",
+   "sectie": "Waspoeder of wasmiddel",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-33"
+   }
+  },
+  {
+   "tekst": "TENA\n\nDiscreet\nOP=OP\n2.99\n10-24 stuks\nDiscreet",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91238379_Main_CMS_4_nl_nl_discreet_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/discreet-91238379.html",
+   "sectie": "Deodorant",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-34"
+   }
+  },
+  {
+   "tekst": "Varkenshaas\nOP=OP\n5.79\nCa. 650 g\nVarkenshaas",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1245178_Main_CMS_2_nl_nl_varkenshaas_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/varkenshaas-1245178.html",
    "sectie": "Een luxe Kerst maar dan goedkoop",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-1"
    }
   },
   {
-   "tekst": "MILSANI\n\nBlauwe kaas\n-33%\n1.99\n2.99\n200 g\nkg = 9.95\nBlauwe kaas",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1226177_Main_CMS_6_nl_nl_blauwe_kaas_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "DAYLICIOUS\n\nMini-krieltjes\nTOT -26%\n0.99\n1.35\n700 g\nkg = 1.41\nMini-krieltjes",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91220126_Main_CMS_1_nl_nl_mini_krieltjes_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/blauwe-kaas-1226177.html",
-   "sectie": "Gran reserva of jamón serrano",
+   "href": "https://www.aldi.nl/product/mini-krieltjes-91220126.html",
+   "sectie": "Varkenshaas",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-2"
    }
   },
   {
-   "tekst": "GOURMET\n\nAardappelgratinrollen\n-20%\n2.79\n3.49\n700 g\nkg = 3.99\nAardappelgratinrollen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1210945_Main_CMS_4_nl_nl_aardappelgratinrollen_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nAardappelgratin met truffelroomsaus\n-33%\n1.99\n2.99\n450 g\nkg = 4.42\nAardappelgratin met truffelroomsaus",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1210872_Main_CMS_1_nl_nl_aardappelgratin_met_truffelroomsaus_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/aardappelgratinrollen-1210945.html",
-   "sectie": "Blauwe kaas",
+   "href": "https://www.aldi.nl/product/aardappelgratin-met-truffelroomsaus-1210872.html",
+   "sectie": "Mini-krieltjes",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-3"
    }
   },
   {
-   "tekst": "GOURMET\n\nRavioloni\nOP=OP\n2.39\n2.49\n250 g\nkg = 9.56\nRavioloni",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1234077_Main_CMS_1_nl_nl_ravioloni_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "Gesneden kastanjechampignons\n-16%\n1.49\n1.79\n250 g\nkg = 5.96\nGesneden kastanjechampignons",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1247352_Main_CMS_1_nl_nl_gesneden_kastanjechampignons_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ravioloni-1234077.html",
-   "sectie": "Aardappelgratinrollen",
+   "href": "https://www.aldi.nl/product/gesneden-kastanjechampignons-1247352.html",
+   "sectie": "Aardappelgratin met truffelroomsaus",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-4"
    }
   },
   {
-   "tekst": "MILSANI\n\nZeezout- of knoflookboter\n0.99\n100 g\nkg = 9.90\nZeezout- of knoflookboter",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK50/Product_1203545_Main_CMS_6_nl_nl_zeezout_of_knoflookboter_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "Scharreleieren\nOP=OP\n4.39\n20 stuks\nScharreleieren",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1226630_Main_CMS_5_nl_nl_scharreleieren_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/zeezout-of-knoflookboter-1203545.html",
-   "sectie": "Ravioloni",
+   "href": "https://www.aldi.nl/product/scharreleieren-1226630.html",
+   "sectie": "Gesneden kastanjechampignons",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-5"
+   }
+  },
+  {
+   "tekst": "GOURMET\n\nKaasplateau\nOP=OP\n3.99\n233-241 g\nKaasplateau",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1236463_Main_CMS_3_nl_nl_kaasplateau_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/kaasplateau-1236463.html",
+   "sectie": "Scharreleieren",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-6"
+   }
+  },
+  {
+   "tekst": "ERU\n\nSmeerkaas\nOP=OP\n0.99\n100 g\nkg = 9.90\nSmeerkaas",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91246781_Main_CMS_1_nl_nl_smeerkaas_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/smeerkaas-91246781.html",
+   "sectie": "Kaasplateau",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-7"
+   }
+  },
+  {
+   "tekst": "MILSANI\n\nSmeerbaar met roomboter\n-20%\n1.75\n2.19\n250 g.\nkg = 7.00\nSmeerbaar met roomboter",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1225625_Main_CMS_3_nl_nl_smeerbaar_met_roomboter_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/smeerbaar-met-roomboter-1225625.html",
+   "sectie": "Smeerkaas",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-8"
+   }
+  },
+  {
+   "tekst": "Kruiden\n-20%\n0.79\n0.99\n20-40 g\nKruiden",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91238600_Main_CMS_1_nl_nl_kruiden_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/kruiden-91238600.html",
+   "sectie": "Smeerbaar met roomboter",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-9"
    }
   },
   {
@@ -947,1089 +1167,469 @@
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91244677_Main_CMS_1_nl_nl_luxe_sap_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/luxe-sap-91244677.html",
-   "sectie": "Zeezout- of knoflookboter",
+   "sectie": "Kruiden",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
+    "data-testid": "product-tile-grid-product-tile-10"
    }
   },
   {
-   "tekst": "GOURMET\n\nBrioche sandwich\nOP=OP\n1.99\n500 g\nkg = 3.98\nBrioche sandwich",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1234714_Main_CMS_1_nl_nl_brioche_sandwich_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nChampignonsaus\n-27%\n1.29\n1.79\n200 ml\nl = 6.45\nChampignonsaus",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91230588_Main_CMS_1_nl_nl_champignonsaus_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/brioche-sandwich-1234714.html",
+   "href": "https://www.aldi.nl/product/champignonsaus-91230588.html",
    "sectie": "Luxe sap",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
-   }
-  },
-  {
-   "tekst": "GOURMET\n\nPasteibakjes\nOP=OP\n1.59\n6 stuks, 150 g\nkg = 10.60\nPasteibakjes",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1234026_Main_CMS_1_nl_nl_pasteibakjes_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/pasteibakjes-1234026.html",
-   "sectie": "Brioche sandwich",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-8"
-   }
-  },
-  {
-   "tekst": "WIJKO EN HEINZ\n\nSatésaus, ketchup zero en mayonaise\n2 VOOR\n4.00\n400-520 ml\nSatésaus, ketchup zero en mayonaise",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91231576_Main_CMS_2_nl_nl_satesaus_ketchup_zero_en_mayonaise_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/satesaus-ketchup-zero-en-mayonaise-91231576.html",
-   "sectie": "Pasteibakjes",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-9"
-   }
-  },
-  {
-   "tekst": "GOURMET\n\nAceto balsamico spray\nOP=OP\n2.99\n250 ml\nl = 11.96\nAceto balsamico spray",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1233898_Main_CMS_1_nl_nl_aceto_balsamico_spray_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/aceto-balsamico-spray-1233898.html",
-   "sectie": "Satésaus, ketchup zero en mayonaise",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-10"
-   }
-  },
-  {
-   "tekst": "Rijkgevulde roomboter amandelstaaf\n2.49\n250 g\nkg = 9.96\nRijkgevulde roomboter amandelstaaf",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1229368_Main_CMS_5_nl_nl_rijkgevulde_roomboter_amandelstaaf_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/rijkgevulde-roomboter-amandelstaaf-1229368.html",
-   "sectie": "Aceto balsamico spray",
-   "attrs": {
     "data-testid": "product-tile-grid-product-tile-11"
    }
   },
   {
-   "tekst": "GOURMET\n\nKerstboomkoekjes bakmix\nOP=OP\n1.99\n245 g\nkg = 8.12\nKerstboomkoekjes bakmix",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1245821_Main_CMS_2_nl_nl_kerstboomkoekjes_bakmix_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nTomatenbasilicumsoep\n-26%\n1.69\n2.29\n570 ml\nl = 2.96\nTomatenbasilicumsoep",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/kerstspecial2026/Nieuw/Product_1217463_Main_CMS_2_nl_nl_tomatenbasilicumsoep_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/kerstboomkoekjes-bakmix-1245821.html",
-   "sectie": "Rijkgevulde roomboter amandelstaaf",
+   "href": "https://www.aldi.nl/product/tomatenbasilicumsoep-1217463.html",
+   "sectie": "Champignonsaus",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-12"
    }
   },
   {
-   "tekst": "SEASON BEST\n\nGevulde kerstkoekjes\nOP=OP\n1.89\n160 g\nkg = 11.81\nGevulde kerstkoekjes",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1240267_Main_CMS_1_nl_nl_gevulde_kerstkoekjes_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "JEAN BÂTON\n\nZwarte truffelmayonaise\nOP=OP\n3.49\n385 ml\nl = 9.06\nZwarte truffelmayonaise",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1247034_Main_CMS_1_nl_nl_zwarte_truffelmayonaise_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/gevulde-kerstkoekjes-1240267.html",
-   "sectie": "Kerstboomkoekjes bakmix",
+   "href": "https://www.aldi.nl/product/zwarte-truffelmayonaise-1247034.html",
+   "sectie": "Tomatenbasilicumsoep",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-13"
    }
   },
   {
-   "tekst": "MOSER ROTH\n\nChocoladeballen mini of premium\nOP=OP\n2.99\n150 g\nkg = 19.93\nChocoladeballen mini of premium",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1240271_Main_CMS_4_nl_nl_chocoladeballen_mini_of_premium_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nLuxe mayonaise\n-27%\n1.29\n1.79\n200 ml\nl = 6.45\nLuxe mayonaise",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1244770_Main_CMS_9_nl_nl_luxe_mayonaise_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/chocoladeballen-mini-of-premium-1240271.html",
-   "sectie": "Gevulde kerstkoekjes",
+   "href": "https://www.aldi.nl/product/luxe-mayonaise-1244770.html",
+   "sectie": "Zwarte truffelmayonaise",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-14"
    }
   },
   {
-   "tekst": "GOURMET\n\nIjstaart karamel en vanillesmaak\nOP=OP\n4.99\nCa. 9 porties, 500 g\nkg = 9.98\nIjstaart karamel en vanillesmaak",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1244421_Main_CMS_2_nl_nl_ijstaart_karamel_en_vanillesmaak_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "LE GUSTO\n\nRomige knoflooksaus\n-20 CENT\n1.89\n2.09\n525 ml\nl = 3.60\nRomige knoflooksaus",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1239721_Main_CMS_1_nl_nl_romige_knoflooksaus_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ijstaart-karamel-en-vanillesmaak-1244421.html",
-   "sectie": "Chocoladeballen mini of premium",
+   "href": "https://www.aldi.nl/product/romige-knoflooksaus-1239721.html",
+   "sectie": "Luxe mayonaise",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-15"
    }
   },
   {
-   "tekst": "Ruby Réserve Port in cadeauverpakking\nOP=OP\n12.99\n0.75 l\nl = 17.32\nRuby Réserve Port in cadeauverpakking",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1242688_Main_CMS_3_nl_nl_ruby_reserve_port_in_cadeauverpakking_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nTapenade\n-25%\n1.49\n1.99\n130 g\nkg = 11.46\nTapenade",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1236596_Main_CMS_9_nl_nl_tapenade_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ruby-reserve-port-in-cadeauverpakking-1242688.html",
-   "sectie": "Ijstaart karamel en vanillesmaak",
+   "href": "https://www.aldi.nl/product/tapenade-1236596.html",
+   "sectie": "Romige knoflooksaus",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-16"
    }
   },
   {
-   "tekst": "GOURMET\n\nFeestbrood\n1.69\n1.89\n750 g\nkg = 2.25\nFeestbrood",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1245045_Main_CMS_1_nl_nl_feestbrood_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "SUN SNACKS\n\nPico's of scrocchi\nTOT -26%\n0.99\n1.34\n150 g\nkg = 6.60\nPico's of scrocchi",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91214322_Main_CMS_1_nl_nl_pico_s_of_scrocchi_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/feestbrood-1245045.html",
-   "sectie": "Ruby Réserve Port in cadeauverpakking",
+   "href": "https://www.aldi.nl/product/picos-of-scrocchi-91214322.html",
+   "sectie": "Tapenade",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-17"
    }
   },
   {
-   "tekst": "Hyacint in schaal\nOP=OP\n7.49\nPer stuk\nHyacint in schaal",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1200397_Main_CMS_2_nl_nl_hyacint_in_schaal_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "MILSANI\n\nSlagroom\n-12%\n1.29\n1.48\n250 ml\nl = 5.16\nSlagroom",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1202582_Main_CMS_3_nl_nl_slagroom_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/hyacint-in-schaal-1200397.html",
-   "sectie": "Bloemen en planten",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1"
-   }
-  },
-  {
-   "tekst": "Kerstboomstammetje met hyacint\nOP=OP\n6.29\nPer stuk\nKerstboomstammetje met hyacint",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1229409_Main_CMS_4_nl_nl_kerstboomstammetje_met_hyacint_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/kerstboomstammetje-met-hyacint-1229409.html",
-   "sectie": "Hyacint in schaal",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "Lepelplant\nOP=OP\n2.49\nPer stuk\nLepelplant",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1238154_Main_CMS_3_nl_nl_lepelplant_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/lepelplant-1238154.html",
-   "sectie": "Kerstboomstammetje met hyacint",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "Amaryllis\nOP=OP\n2.99\nPer stuk\nAmaryllis",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1201453_Main_CMS_7_nl_nl_amaryllis_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/amaryllis-1201453.html",
-   "sectie": "Lepelplant",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "MARVEL SPIDEY AMAZING FRIENDS\n\nFleece hoodie\nOP=OP\n6.99\nPer stuk\nFleece hoodie",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246067_Main_CMS_13_nl_nl_fleece_hoodie_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/fleece-hoodie-1246067.html",
-   "sectie": "Kids",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1"
-   }
-  },
-  {
-   "tekst": "MARVEL\n\nVelours pyjama\nOP=OP\n6.99\nPer set\nVelours pyjama",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246024_Main_CMS_12_nl_nl_velours_pyjama_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/velours-pyjama-1246024.html",
-   "sectie": "Fleece hoodie",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "Fluffy sokken 2-pack\nOP=OP\n2.99\nPer set\nFluffy sokken 2-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246075_Main_CMS_7_nl_nl_fluffy_sokken_2_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/fluffy-sokken-2-pack-1246075.html",
-   "sectie": "Velours pyjama",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "Sloffen\nOP=OP\n3.99\nPer paar\nSloffen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246035_Main_CMS_4_nl_nl_sloffen_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/sloffen-1246035.html",
-   "sectie": "Fluffy sokken 2-pack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "2-in-1 plaid met kussen\nOP=OP\n7.99\nPer stuk\n2-in-1 plaid met kussen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246065_Main_CMS_22_nl_nl_2_in_1_plaid_met_kussen_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/2-in-1-plaid-met-kussen-1246065.html",
-   "sectie": "Sloffen",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nVelours body\nOP=OP\n6.99\nPer stuk\nVelours body",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246068_Main_CMS_10_nl_nl_velours_body_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/velours-body-1246068.html",
-   "sectie": "Kleding",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nVelours longsleeve\nOP=OP\n6.99\nPer stuk\nVelours longsleeve",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246224_Main_CMS_3_nl_nl_velours_longsleeve_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/velours-longsleeve-1246224.html",
-   "sectie": "Velours body",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nMerino Pullover\nOP=OP\n16.99\nPer stuk\nMerino Pullover",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246027_Main_CMS_18_nl_nl_merino_pullover_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/merino-pullover-1246027.html",
-   "sectie": "Velours longsleeve",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nJurk\nOP=OP\n9.99\nPer stuk\nJurk",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246225_Main_CMS_6_nl_nl_jurk_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/jurk-1246225.html",
-   "sectie": "Merino Pullover",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nGebreide pullover\nOP=OP\n12.99\nPer stuk\nGebreide pullover",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246021_Main_CMS_15_nl_nl_gebreide_pullover_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/gebreide-pullover-1246021.html",
-   "sectie": "Jurk",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nPyjama\nOP=OP\n9.99\nPer set.\nPyjama",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246441_Main_CMS_14_nl_nl_pyjama_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/pyjama-1246441.html",
-   "sectie": "Gebreide pullover",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nThermo onderkleding\nOP=OP\n4.99\nPer stuk.\nThermo onderkleding",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1245889_Main_CMS_9_nl_nl_thermo_onderkleding_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/thermo-onderkleding-1245889.html",
-   "sectie": "Pyjama",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nThermo panty\nOP=OP\n2.99\nPer stuk\nThermo panty",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246077_Main_CMS_8_nl_nl_thermo_panty_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/thermo-panty-1246077.html",
-   "sectie": "Thermo onderkleding",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-8"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nGlitterjeans\nOP=OP\n12.99\nPer stuk\nGlitterjeans",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246076_Main_CMS_16_nl_nl_glitterjeans_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/glitterjeans-1246076.html",
-   "sectie": "Thermo panty",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-9"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nJoggpants wollook\nOP=OP\n9.99\nPer stuk\nJoggpants wollook",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246069_Main_CMS_7_nl_nl_joggpants_wollook_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/joggpants-wollook-1246069.html",
-   "sectie": "Glitterjeans",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-10"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nPantalon wollook\nOP=OP\n9.99\nPer stuk\nPantalon wollook",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246073_Main_CMS_9_nl_nl_pantalon_wollook_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/pantalon-wollook-1246073.html",
-   "sectie": "Joggpants wollook",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-11"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nVilten pantoffels\nOP=OP\n4.99\nPer paar\nVilten pantoffels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91246029_Main_CMS_1_nl_nl_vilten_pantoffels_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/vilten-pantoffels-91246029.html",
-   "sectie": "Pantalon wollook",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-12"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nPantoffels van imitatiebont\nOP=OP\n9.99\nPer paar\nPantoffels van imitatiebont",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246234_Main_CMS_11_nl_nl_pantoffels_van_imitatiebont_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/pantoffels-van-imitatiebont-1246234.html",
-   "sectie": "Vilten pantoffels",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-13"
-   }
-  },
-  {
-   "tekst": "CRANE\n\nSoftshell handschoenen\nOP=OP\n4.99\nPer paar.\nSoftshell handschoenen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1245019_Main_CMS_18_nl_nl_softshell_handschoenen_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/softshell-handschoenen-1245019.html",
-   "sectie": "Pantoffels van imitatiebont",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-14"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nWollen wintersokken\nOP=OP\n4.99\nPer set\nWollen wintersokken",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246030_Main_CMS_29_nl_nl_wollen_wintersokken_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/wollen-wintersokken-1246030.html",
-   "sectie": "Softshell handschoenen",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-15"
-   }
-  },
-  {
-   "tekst": "Glazen 4-pack\nOP=OP\n12.99\nPer set\nGlazen 4-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246487_Main_CMS_35_nl_nl_glazen_4_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/glazen-4-pack-1246487.html",
-   "sectie": "Feest",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1"
-   }
-  },
-  {
-   "tekst": "Cocktail- of wijnaccessoire\nOP=OP\n1.99\nPer stuk\nCocktail- of wijnaccessoire",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1230888_Main_CMS_22_nl_nl_cocktail_of_wijnaccessoire_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/cocktail-of-wijnaccessoire-1230888.html",
-   "sectie": "Glazen 4-pack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "Herbruikbare rietjes\nOP=OP\n2.99\nPer set\nHerbruikbare rietjes",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246074_Main_CMS_16_nl_nl_herbruikbare_rietjes_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/herbruikbare-rietjes-1246074.html",
-   "sectie": "Cocktail- of wijnaccessoire",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "CROFTON\n\nCocktailprikkers\nOP=OP\n1.49\nPer set\nCocktailprikkers",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246244_Main_CMS_14_nl_nl_cocktailprikkers_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/cocktailprikkers-1246244.html",
-   "sectie": "Herbruikbare rietjes",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "IJsblokjesvorm\nOP=OP\n2.99\nPer stuk/per set\nIJsblokjesvorm",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1246023_Main_CMS_54_nl_nl_ijsblokjesvorm_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/ijsblokjesvorm-1246023.html",
-   "sectie": "Cocktailprikkers",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
-   }
-  },
-  {
-   "tekst": "BUNSEN\n\nGasbrander of stormaansteker\nOP=OP\n2.99\nPer stuk\nGasbrander of stormaansteker",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246565_Main_CMS_4_nl_nl_gasbrander_of_stormaansteker_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/gasbrander-of-stormaansteker-1246565.html",
-   "sectie": "IJsblokjesvorm",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
-   }
-  },
-  {
-   "tekst": "CASALUX\n\nFeestlampen 3-pack\nOP=OP\n3.99\nPer set\nFeestlampen 3-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1246235_Main_CMS_2_nl_nl_feestlampen_3_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/feestlampen-3-pack-1246235.html",
-   "sectie": "Gasbrander of stormaansteker",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
-   }
-  },
-  {
-   "tekst": "999 GAMES\n\nExit escape-spel\nOP=OP\n9.99\nPer stuk\nExit escape-spel",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1243419_Main_CMS_8_nl_nl_exit_escape_spel_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/exit-escape-spel-1243419.html",
-   "sectie": "Feestlampen 3-pack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-8"
-   }
-  },
-  {
-   "tekst": "ENERGIZER\n\nAAA- of AA-batterijen 20-pack\nOP=OP\n4.99\nPer set\nAAA- of AA-batterijen 20-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1237021_Main_CMS_6_nl_nl_aaa_of_aa_batterijen_20_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/aaa-of-aa-batterijen-20-pack-1237021.html",
-   "sectie": "Exit escape-spel",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-9"
-   }
-  },
-  {
-   "tekst": "Courgette\n-18%\n0.59\n0.72\nPer stuk\nCourgette",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1219382_Main_CMS_11_nl_nl_courgette_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/courgette-1219382.html",
-   "sectie": "Weekend: Vers",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1"
-   }
-  },
-  {
-   "tekst": "DAYLICIOUS\n\nVerse friet\n-22%\n1.29\n1.67\n700 g\nkg = 1.84\nVerse friet",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1202944_Main_CMS_2_nl_nl_verse_friet_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/verse-friet-1202944.html",
-   "sectie": "Courgette",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "Rundersaucijzen\n-19%\n3.99\n4.94\nInhoud: 4 stuks, 400 g\nkg = 9.98\nRundersaucijzen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1217946_Main_CMS_8_nl_nl_rundersaucijzen_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/rundersaucijzen-1217946.html",
-   "sectie": "Verse friet",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "GOLDEN SEAFOOD\n\nKabeljauwschnitzels\n-20%\n1.59\n1.99\nInhoud: 2 stuks, 180 g\nkg = 8.83\nKabeljauwschnitzels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1237238_Main_CMS_3_nl_nl_kabeljauwschnitzels_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/kabeljauwschnitzels-1237238.html",
-   "sectie": "Rundersaucijzen",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "Grillworst naturel of met kaas\nTOT -25%\n1.38\n1.85\n150 g\nkg = 9.20\nGrillworst naturel of met kaas",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91206626_Main_CMS_1_nl_nl_grillworst_naturel_of_met_kaas_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/grillworst-naturel-of-met-kaas-91206626.html",
-   "sectie": "Kabeljauwschnitzels",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
-   }
-  },
-  {
-   "tekst": "GOURMET\n\nWitlof ham en kaas\nOP=OP\n3.49\n400 g\nkg = 8.73\nWitlof ham en kaas",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1245314_Main_CMS_1_nl_nl_witlof_ham_en_kaas_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/witlof-ham-en-kaas-1245314.html",
-   "sectie": "Grillworst naturel of met kaas",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
-   }
-  },
-  {
-   "tekst": "RIO D'ORO\n\nVers sap\nTOT -21%\n1.79\n2.29\n500 ml\nl = 3.58\nVers sap",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91229109_Main_CMS_5_nl_nl_vers_sap_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/vers-sap-91229109.html",
-   "sectie": "Witlof ham en kaas",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
-   }
-  },
-  {
-   "tekst": "CONIMEX\n\nAziatische soep\nOP=OP\n1.99\n570 ml\nl = 3.49\nAziatische soep",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91227142_Main_CMS_4_nl_nl_aziatische_soep_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/aziatische-soep-91227142.html",
-   "sectie": "Weekend: A-merken voor ALDI-prijzen",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1"
-   }
-  },
-  {
-   "tekst": "MAGGI\n\nRoerbaknoedels\nOP=OP\n1.49\n185 g\nkg = 8.05\nRoerbaknoedels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91201345_Main_CMS_2_nl_nl_roerbaknoedels_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/roerbaknoedels-91201345.html",
-   "sectie": "Aziatische soep",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "KNORR\n\nSausmix\nOP=OP\n0.79\n24-40 g\nSausmix",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91210300_Main_CMS_4_nl_nl_sausmix_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/sausmix-91210300.html",
-   "sectie": "Roerbaknoedels",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "EUROMA\n\nGedroogde kruiden\nOP=OP\n2.19\n9-14 g\nGedroogde kruiden",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91240691_Main_CMS_3_nl_nl_gedroogde_kruiden_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/gedroogde-kruiden-91240691.html",
-   "sectie": "Sausmix",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "FRUTESSE\n\nMini-stroop\nOP=OP\n0.79\n80 g\nkg = 9.88\nMini-stroop",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1237886_Main_CMS_6_nl_nl_mini_stroop_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/mini-stroop-1237886.html",
-   "sectie": "Gedroogde kruiden",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
-   }
-  },
-  {
-   "tekst": "NESTLÉ\n\nChoclait chips\nOP=OP\n2.99\n115 g\nkg = 26.00\nChoclait chips",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91242503_Main_CMS_1_nl_nl_choclait_chips_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/choclait-chips-91242503.html",
-   "sectie": "Mini-stroop",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
-   }
-  },
-  {
-   "tekst": "RED BAND OF VENCO\n\nSnoep XL\nOP=OP\n2.49\n340-365 g\nSnoep XL",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91217428_Main_CMS_2_nl_nl_snoep_xl_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/snoep-xl-91217428.html",
-   "sectie": "Choclait chips",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
-   }
-  },
-  {
-   "tekst": "DF OF WILHELMINA\n\nPepermunt of mintballen\nOP=OP\n2.19\n200-450 g\nPepermunt of mintballen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91246616_Main_CMS_1_nl_nl_pepermunt_of_mintballen_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/pepermunt-of-mintballen-91246616.html",
-   "sectie": "Snoep XL",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-8"
-   }
-  },
-  {
-   "tekst": "VAN DER MEULEN\n\nMelba toast\nOP=OP\n0.99\n120 g\nkg = 8.25\nMelba toast",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91207044_Main_CMS_5_nl_nl_melba_toast_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/melba-toast-91207044.html",
-   "sectie": "Pepermunt of mintballen",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-9"
-   }
-  },
-  {
-   "tekst": "DORITOS\n\nChips\n2 VOOR\n3.00\n170 g\nkg = 17.65\nChips",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91214107_Main_CMS_5_nl_nl_chips_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/chips-91214107.html",
-   "sectie": "Melba toast",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-10"
-   }
-  },
-  {
-   "tekst": "CROKY\n\nChips\nOP=OP\n1.99\n300 g\nkg = 6.63\nChips",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91246560_Main_CMS_1_nl_nl_chips_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/chips-91246560.html",
-   "sectie": "Chips",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-11"
-   }
-  },
-  {
-   "tekst": "NESTLÉ\n\nNesquik\nOP=OP\n5.99\n800 g\nkg = 7.49\nNesquik",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1236791_Main_CMS_1_nl_nl_nesquik_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/nesquik-1236791.html",
-   "sectie": "Chips",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-12"
-   }
-  },
-  {
-   "tekst": "DUBBELDRANK\n\nVruchtensap\n2 VOOR\n2.50\n1 l\nl = 2.50\nVruchtensap",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91246488_Main_CMS_1_nl_nl_vruchtensap_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/vruchtensap-91246488.html",
-   "sectie": "Nesquik",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-13"
-   }
-  },
-  {
-   "tekst": "BUBBELFRISSS\n\nKinderchampagne appel-perzik\n2.49\n750 ml\nl = 3.32\nKinderchampagne appel-perzik",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246489_Main_CMS_1_nl_nl_kinderchampagne_appel_perzik_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/kinderchampagne-appel-perzik-1246489.html",
-   "sectie": "Vruchtensap",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-14"
-   }
-  },
-  {
-   "tekst": "AJAX\n\nAllesreiniger\nOP=OP\n0.99\n650 ml\nl = 1.52\nAllesreiniger",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91236568_Main_CMS_2_nl_nl_allesreiniger_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/allesreiniger-91236568.html",
-   "sectie": "Kinderchampagne appel-perzik",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-15"
-   }
-  },
-  {
-   "tekst": "DETTOL\n\nReinigingsdoekjes\nOP=OP\n1.99\n72 stuks\nReinigingsdoekjes",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91240874_Main_CMS_3_nl_nl_reinigingsdoekjes_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/reinigingsdoekjes-91240874.html",
-   "sectie": "Allesreiniger",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-16"
-   }
-  },
-  {
-   "tekst": "ORAL-B\n\nTandpasta complete\nOP=OP\n1.50\n75 ml\nl = 20.00\nTandpasta complete",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1240310_Main_CMS_2_nl_nl_tandpasta_complete_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/tandpasta-complete-1240310.html",
-   "sectie": "Reinigingsdoekjes",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-17"
-   }
-  },
-  {
-   "tekst": "NIVEA\n\nAnti-rimpel- dag- of nachtcrème\nOP=OP\n6.99\n50 ml\nl = 139.80\nAnti-rimpel- dag- of nachtcrème",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91246438_Main_CMS_1_nl_nl_anti_rimpel_dag_of_nachtcreme_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/anti-rimpel-dag-of-nachtcreme-91246438.html",
-   "sectie": "Tandpasta complete",
+   "href": "https://www.aldi.nl/product/slagroom-1202582.html",
+   "sectie": "Pico's of scrocchi",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-18"
    }
   },
   {
-   "tekst": "UP2FASHION\n\nMerino pullover\nOP=OP\n16.99\nPer stuk\nMerino pullover",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246408_Main_CMS_7_nl_nl_merino_pullover_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nTruffels\n-16%\n2.49\n2.99\n200 g\nkg = 12.45\nTruffels",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1243773_Main_CMS_4_nl_nl_truffels_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/merino-pullover-1246408.html",
-   "sectie": "Kleding",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nSweat troyer\nOP=OP\n7.99\nPer stuk\nSweat troyer",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246493_Main_CMS_7_nl_nl_sweat_troyer_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/sweat-troyer-1246493.html",
-   "sectie": "Merino pullover",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "CRANE\n\nFleece jack\nOP=OP\n9.99\nPer stuk\nFleece jack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246475_Main_CMS_4_nl_nl_fleece_jack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/fleece-jack-1246475.html",
-   "sectie": "Sweat troyer",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "ADVENTURIDGE\n\nGebreid outdoorjack\nOP=OP\n14.99\nPer stuk\nGebreid outdoorjack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246391_Main_CMS_21_nl_nl_gebreid_outdoorjack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/gebreid-outdoorjack-1246391.html",
-   "sectie": "Fleece jack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nJersey velours loungeshirt\nOP=OP\n4.99\nPer stuk\nJersey velours loungeshirt",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246423_Main_CMS_7_nl_nl_jersey_velours_loungeshirt_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/jersey-velours-loungeshirt-1246423.html",
-   "sectie": "Gebreid outdoorjack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nPullover met kant\nOP=OP\n9.99\nPer stuk\nPullover met kant",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246410_Main_CMS_7_nl_nl_pullover_met_kant_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/pullover-met-kant-1246410.html",
-   "sectie": "Jersey velours loungeshirt",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nKabeltrui\nOP=OP\n9.99\nPer stuk\nKabeltrui",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246415_Main_CMS_11_nl_nl_kabeltrui_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/kabeltrui-1246415.html",
-   "sectie": "Pullover met kant",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nGlittercoltrui\nOP=OP\n6.99\nPer stuk\nGlittercoltrui",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246420_Main_CMS_1_nl_nl_glittercoltrui_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/glittercoltrui-1246420.html",
-   "sectie": "Kabeltrui",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-8"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nGlitterjurk\nOP=OP\n14.99\nPer stuk\nGlitterjurk",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1238273_Main_CMS_13_nl_nl_glitterjurk_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/glitterjurk-1238273.html",
-   "sectie": "Glittercoltrui",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-9"
-   }
-  },
-  {
-   "tekst": "CRANE\n\nOutdoorbroek\nOP=OP\n14.99\nPer stuk\nOutdoorbroek",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246426_Main_CMS_10_nl_nl_outdoorbroek_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/outdoorbroek-1246426.html",
-   "sectie": "Glitterjurk",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-10"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nJersey corduroy loungebroek\nOP=OP\n4.99\nPer stuk\nJersey corduroy loungebroek",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246425_Main_CMS_8_nl_nl_jersey_corduroy_loungebroek_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/jersey-corduroy-loungebroek-1246425.html",
-   "sectie": "Outdoorbroek",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-11"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nPantalon\nOP=OP\n6.99\nPer stuk\nPantalon",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246495_Main_CMS_4_nl_nl_pantalon_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/pantalon-1246495.html",
-   "sectie": "Jersey corduroy loungebroek",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-12"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nPantalon\nOP=OP\n6.99\nPer stuk\nPantalon",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246422_Main_CMS_15_nl_nl_pantalon_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/pantalon-1246422.html",
-   "sectie": "Pantalon",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-13"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nMerino lange onderbroek\nOP=OP\n14.99\nPer stuk\nMerino lange onderbroek",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246421_Main_CMS_8_nl_nl_merino_lange_onderbroek_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/merino-lange-onderbroek-1246421.html",
-   "sectie": "Pantalon",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-14"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nLange onderbroeken 2-pack\nOP=OP\n7.99\nPer set\nLange onderbroeken 2-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1230906_Main_CMS_7_nl_nl_lange_onderbroeken_2_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/lange-onderbroeken-2-pack-1230906.html",
-   "sectie": "Merino lange onderbroek",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-15"
-   }
-  },
-  {
-   "tekst": "Midi of maxi slips 3-pack\nOP=OP\n11.99\n3-pack\nMidi of maxi slips 3-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91242945_Main_CMS_1_nl_nl_midi_of_maxi_slips_3_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/midi-of-maxi-slips-3-pack-91242945.html",
-   "sectie": "Lange onderbroeken 2-pack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-16"
-   }
-  },
-  {
-   "tekst": "Boxershorts 3-pack\nOP=OP\n9.99\nPer set\nBoxershorts 3-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1247203_Main_CMS_29_nl_nl_boxershorts_3_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/boxershorts-3-pack-1247203.html",
-   "sectie": "Midi of maxi slips 3-pack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-17"
-   }
-  },
-  {
-   "tekst": "CRANE\n\nHandschoenen\nOP=OP\n4.99\nPer stuk\nHandschoenen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246453_Main_CMS_1_nl_nl_handschoenen_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/handschoenen-1246453.html",
-   "sectie": "Boxershorts 3-pack",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-18"
-   }
-  },
-  {
-   "tekst": "UP2FASHION\n\nThermoboots\nOP=OP\n17.99\nPer paar\nThermoboots",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246390_Main_CMS_16_nl_nl_thermoboots_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/thermoboots-1246390.html",
-   "sectie": "Handschoenen",
+   "href": "https://www.aldi.nl/product/truffels-1243773.html",
+   "sectie": "Slagroom",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-19"
    }
   },
   {
-   "tekst": "UP2FASHION\n\nOorwarmers\nOP=OP\n3.99\nPer stuk\nOorwarmers",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246419_Main_CMS_4_nl_nl_oorwarmers_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nSchuimrol\n-27%\n3.49\n4.79\n400 g\nkg = 8.73\nSchuimrol",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK51/Product_1241054_Main_CMS_9_nl_nl_schuimrol_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/oorwarmers-1246419.html",
-   "sectie": "Thermoboots",
+   "href": "https://www.aldi.nl/product/schuimrol-1241054.html",
+   "sectie": "Truffels",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-20"
    }
   },
   {
-   "tekst": "UP2FASHION\n\nAluminium of lamswollen inlegzolen\nOP=OP\n1.99\nPer set\nAluminium of lamswollen inlegzolen",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246427_Main_CMS_45_nl_nl_aluminium_of_lamswollen_inlegzolen_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nIJstaart\n-24%\n1.49\n1.99\n450 g\nkg = 3.31\nIJstaart",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1241062_Main_CMS_11_nl_nl_ijstaart_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/aluminium-of-lamswollen-inlegzolen-1246427.html",
-   "sectie": "Oorwarmers",
+   "href": "https://www.aldi.nl/product/ijstaart-1241062.html",
+   "sectie": "Schuimrol",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-21"
    }
   },
   {
-   "tekst": "UP2FASHION\n\nTerry pyjama\nOP=OP\n9.99\nPer set\nTerry pyjama",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246279_Main_CMS_20_nl_nl_terry_pyjama_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "SCHULTENBRäU\n\nSpeciaalbier\n-20%\n0.79\n0.99\n330 ml.\nl = 2.39\nSpeciaalbier",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91240258_Main_CMS_6_nl_nl_speciaalbier_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/terry-pyjama-1246279.html",
-   "sectie": "Lounge",
+   "href": "https://www.aldi.nl/product/speciaalbier-91240258.html",
+   "sectie": "IJstaart",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-22"
+   }
+  },
+  {
+   "tekst": "La Capelude wit of rood of Rivallana Rioja\n-20%\n3.99\n4.99\n0.75 l\nl = 5.32\nLa Capelude wit of rood of Rivallana Rioja",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91214124_Main_CMS_1_nl_nl_la_capelude_wit_of_rood_of_rivallana_rioja_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/la-capelude-wit-of-rood-of-rivallana-rioja-91214124.html",
+   "sectie": "Speciaalbier",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-23"
+   }
+  },
+  {
+   "tekst": "Primitivo di Manduria Riserva, Italië\n-15%\n5.49\n6.49\n0.75 l\nl = 7.32\nPrimitivo di Manduria Riserva, Italië",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1228880_Main_CMS_3_nl_nl_primitivo_di_manduria_riserva_italie_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/primitivo-di-manduria-riserva-italie-1228880.html",
+   "sectie": "La Capelude wit of rood of Rivallana Rioja",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-24"
+   }
+  },
+  {
+   "tekst": "Champagne Brut Veuve Durand\n-25%\n10.49\n13.99\n0.75 l\nl = 13.99\nChampagne Brut Veuve Durand",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1207199_Main_CMS_5_nl_nl_champagne_brut_veuve_durand_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/champagne-brut-veuve-durand-1207199.html",
+   "sectie": "Oud en nieuw",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-1"
    }
   },
   {
-   "tekst": "UP2FASHION\n\nSweatbroek\nOP=OP\n6.99\nPer stuk\nSweatbroek",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246567_Main_CMS_3_nl_nl_sweatbroek_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "Prosecco Grande Alberone Rosè, Italië\nOP=OP\n5.99\n0.75 l\nl = 7.99\nProsecco Grande Alberone Rosè, Italië",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1236917_Main_CMS_1_nl_nl_prosecco_grande_alberone_rose_italie_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/sweatbroek-1246567.html",
-   "sectie": "Terry pyjama",
+   "href": "https://www.aldi.nl/product/prosecco-grande-alberone-rose-italie-1236917.html",
+   "sectie": "Champagne Brut Veuve Durand",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-2"
    }
   },
   {
-   "tekst": "UP2FASHION\n\nPantoffels\nOP=OP\n7.99\nPer paar\nPantoffels",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246564_Main_CMS_10_nl_nl_pantoffels_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "Sparkling rosé alcoholvrij\nOP=OP\n3.49\n0.75 l\nl = 4.65\nSparkling rosé alcoholvrij",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1236915_Main_CMS_3_nl_nl_sparkling_rose_alcoholvrij_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/pantoffels-1246564.html",
-   "sectie": "Sweatbroek",
+   "href": "https://www.aldi.nl/product/sparkling-rose-alcoholvrij-1236915.html",
+   "sectie": "Prosecco Grande Alberone Rosè, Italië",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-3"
    }
   },
   {
-   "tekst": "UP2FASHION\n\nThermo sokken\nOP=OP\n2.99\nPer paar\nThermo sokken",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246378_Main_CMS_6_nl_nl_thermo_sokken_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "RAVINI\n\nLimoncello of amaretto\nTOT -25%\n4.49\n5.99\n0.7 l\nl = 6.41\nLimoncello of amaretto",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_91226643_Main_CMS_1_nl_nl_limoncello_of_amaretto_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/thermo-sokken-1246378.html",
-   "sectie": "Pantoffels",
+   "href": "https://www.aldi.nl/product/limoncello-of-amaretto-91226643.html",
+   "sectie": "Sparkling rosé alcoholvrij",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-4"
    }
   },
   {
-   "tekst": "UP2FASHION\n\nWellness sokken 2-pack\nOP=OP\n2.99\nPer set\nWellness sokken 2-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246432_Main_CMS_8_nl_nl_wellness_sokken_2_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "GOURMET\n\nOliebollenbakmix\nOP=OP\n1.25\n500 g\nkg = 2.50\nOliebollenbakmix",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1217890_Main_CMS_1_nl_nl_oliebollenbakmix_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/wellness-sokken-2-pack-1246432.html",
-   "sectie": "Thermo sokken",
+   "href": "https://www.aldi.nl/product/oliebollenbakmix-1217890.html",
+   "sectie": "Limoncello of amaretto",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-5"
    }
   },
   {
-   "tekst": "HOME CREATION\n\nPlaid met franjes\nOP=OP\n19.99\nPer stuk\nPlaid met franjes",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1238150_Main_CMS_24_nl_nl_plaid_met_franjes_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "SUN SNACKS\n\nSticks & pretzels\nOP=OP\n1.49\n300 g\nkg = 4.97\nSticks & pretzels",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1236684_Main_CMS_1_nl_nl_sticks_en_pretzels_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/plaid-met-franjes-1238150.html",
-   "sectie": "Huis",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-1"
-   }
-  },
-  {
-   "tekst": "HOME CREATION\n\nTapijtloper\nOP=OP\n12.99\nPer stuk\nTapijtloper",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1238178_Main_CMS_34_nl_nl_tapijtloper_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/tapijtloper-1238178.html",
-   "sectie": "Plaid met franjes",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-2"
-   }
-  },
-  {
-   "tekst": "HOME CREATION\n\n(Maxi) theelichten\nOP=OP\n1.99\nPet set\n(Maxi) theelichten",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246389_Main_CMS_32_nl_nl_maxi_theelichten_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/maxi-theelichten-1246389.html",
-   "sectie": "Tapijtloper",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "HOME CREATION\n\nWarmwaterkruik\nOP=OP\n5.99\nPer stuk\nWarmwaterkruik",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1230328_Main_CMS_51_nl_nl_warmwaterkruik_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/warmwaterkruik-1230328.html",
-   "sectie": "(Maxi) theelichten",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "CROFTON\n\nDubbelwandige glazen 2-pack\nOP=OP\n4.99\nPer set\nDubbelwandige glazen 2-pack",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246388_Main_CMS_29_nl_nl_dubbelwandige_glazen_2_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/dubbelwandige-glazen-2-pack-1246388.html",
-   "sectie": "Warmwaterkruik",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
-   }
-  },
-  {
-   "tekst": "HOME CREATION\n\nFotolijst\nOP=OP\n2.99\nPer stuk\nFotolijst",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246435_Main_CMS_20_nl_nl_fotolijst_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/fotolijst-1246435.html",
-   "sectie": "Dubbelwandige glazen 2-pack",
+   "href": "https://www.aldi.nl/product/sticks-en-pretzels-1236684.html",
+   "sectie": "Oliebollenbakmix",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-6"
    }
   },
   {
-   "tekst": "CASALUX\n\nLedplafondlamp\nOP=OP\n14.99\nPer stuk\nLedplafondlamp",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1240498_Main_CMS_5_nl_nl_ledplafondlamp_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "SUBLIMO\n\nServetten\nOP=OP\n0.99\n20 stuks\nServetten",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1210510_Main_CMS_8_nl_nl_servetten_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/ledplafondlamp-1240498.html",
+   "href": "https://www.aldi.nl/product/servetten-1210510.html",
+   "sectie": "Sticks & pretzels",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-7"
+   }
+  },
+  {
+   "tekst": "AMBIANO\n\nElektrische handmixer\nOP=OP\n9.99\nPer stuk\nElektrische handmixer",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246623_Main_CMS_3_nl_nl_elektrische_handmixer_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/elektrische-handmixer-1246623.html",
+   "sectie": "Keuken",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-1"
+   }
+  },
+  {
+   "tekst": "TEFAL\n\nPannenkoekenpan\nOP=OP\n19.99\nPer stuk\nPannenkoekenpan",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1230680_Main_CMS_2_nl_nl_pannenkoekenpan_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/pannenkoekenpan-1230680.html",
+   "sectie": "Elektrische handmixer",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-2"
+   }
+  },
+  {
+   "tekst": "CROFTON\n\nAluminium pan met deksel\nOP=OP\n14.99\nPer stuk\nAluminium pan met deksel",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246406_Main_CMS_9_nl_nl_aluminium_pan_met_deksel_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/aluminium-pan-met-deksel-1246406.html",
+   "sectie": "Roestvrijstalen pan",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-4"
+   }
+  },
+  {
+   "tekst": "AMBIANO\n\nMini-airfryer\nOP=OP\n17.99\nPer stuk\nMini-airfryer",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246622_Main_CMS_8_nl_nl_mini_airfryer_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/mini-airfryer-1246622.html",
+   "sectie": "Aluminium pan met deksel",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-5"
+   }
+  },
+  {
+   "tekst": "AMBIANO\n\nWaterkoker of broodrooster\nOP=OP\n19.99\nPer stuk\nWaterkoker of broodrooster",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246501_Main_CMS_22_nl_nl_waterkoker_of_broodrooster_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/waterkoker-of-broodrooster-1246501.html",
+   "sectie": "Mini-airfryer",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-6"
+   }
+  },
+  {
+   "tekst": "MELITTA\n\nEasy therm filter koffiezetapparaat\nOP=OP\n39.99\nPer stuk\nEasy therm filter koffiezetapparaat",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246333_Main_CMS_2_nl_nl_easy_therm_filter_koffiezetapparaat_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/easy-therm-filter-koffiezetapparaat-1246333.html",
+   "sectie": "Waterkoker of broodrooster",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-7"
+   }
+  },
+  {
+   "tekst": "CROFTON\n\nHeteluchtfriteuse-accessoire\nOP=OP\n2.99\nPer stuk/set\nHeteluchtfriteuse-accessoire",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246515_Main_CMS_18_nl_nl_heteluchtfriteuse_accessoire_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/heteluchtfriteuse-accessoire-1246515.html",
+   "sectie": "Easy therm filter koffiezetapparaat",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-8"
+   }
+  },
+  {
+   "tekst": "CROFTON\n\nAardappelschilmes\nOP=OP\n2.99\nPer stuk\nAardappelschilmes",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1239856_Main_CMS_11_nl_nl_aardappelschilmes_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/aardappelschilmes-1239856.html",
+   "sectie": "Keukenaccessoire",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-10"
+   }
+  },
+  {
+   "tekst": "UP2FASHION\n\nGebreide cardigan\nOP=OP\n12.99\nPer stuk\nGebreide cardigan",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246431_Main_CMS_6_nl_nl_gebreide_cardigan_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/gebreide-cardigan-1246431.html",
+   "sectie": "Kleding",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-1"
+   }
+  },
+  {
+   "tekst": "CRANE\n\nFleecevest of troyer\nOP=OP\n12.99\nPer stuk\nFleecevest of troyer",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246542_Main_CMS_14_nl_nl_fleecevest_of_troyer_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/fleecevest-of-troyer-1246542.html",
+   "sectie": "Gebreide cardigan",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-2"
+   }
+  },
+  {
+   "tekst": "UP2FASHION\n\nBroek\nOP=OP\n9.99\nPer stuk\nBroek",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246537_Main_CMS_6_nl_nl_broek_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/broek-1246537.html",
+   "sectie": "Fleecevest of troyer",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-3"
+   }
+  },
+  {
+   "tekst": "BRUNO BANANI\n\nBoxershorts 3-pack\nOP=OP\n17.99\nPer set\nBoxershorts 3-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246430_Main_CMS_7_nl_nl_boxershorts_3_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/boxershorts-3-pack-1246430.html",
+   "sectie": "Broek",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-4"
+   }
+  },
+  {
+   "tekst": "KAPPA\n\nBoxershorts 2-pack\nOP=OP\n8.99\nPer set\nBoxershorts 2-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246533_Main_CMS_12_nl_nl_boxershorts_2_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/boxershorts-2-pack-1246533.html",
+   "sectie": "Boxershorts 3-pack",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-5"
+   }
+  },
+  {
+   "tekst": "KAPPA\n\nSokken 3-pack\nOP=OP\n2.99\nPer set\nSokken 3-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1244647_Main_CMS_20_nl_nl_sokken_3_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/sokken-3-pack-1244647.html",
+   "sectie": "Boxershorts 2-pack",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-6"
+   }
+  },
+  {
+   "tekst": "UP2FASHION\n\nLeesbril\nOP=OP\n1.99\nPer stuk\nLeesbril",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246641_Main_CMS_4_nl_nl_leesbril_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/leesbril-1246641.html",
+   "sectie": "Sokken 3-pack",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-7"
+   }
+  },
+  {
+   "tekst": "NOVITESSE\n\nBadmat\nOP=OP\n9.99\nPer stuk\nBadmat",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1238348_Main_CMS_16_nl_nl_badmat_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/badmat-1238348.html",
+   "sectie": "Badkamer",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-1"
+   }
+  },
+  {
+   "tekst": "AMBIANO\n\nBeautybox met ledspiegel\nOP=OP\n17.99\nPer stuk\nBeautybox met ledspiegel",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246628_Main_CMS_9_nl_nl_beautybox_met_ledspiegel_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/beautybox-met-ledspiegel-1246628.html",
+   "sectie": "Badmat",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-2"
+   }
+  },
+  {
+   "tekst": "AMBIANO\n\nCompacte luchtontvochtiger\nOP=OP\n29.99\nPer stuk\nCompacte luchtontvochtiger",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1238614_Main_CMS_16_nl_nl_compacte_luchtontvochtiger_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/compacte-luchtontvochtiger-1238614.html",
+   "sectie": "Beautybox met ledspiegel",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-3"
+   }
+  },
+  {
+   "tekst": "AMBIANO\n\nRoterende warmeluchtborstel\nOP=OP\n14.99\nPer stuk\nRoterende warmeluchtborstel",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246428_Main_CMS_17_nl_nl_roterende_warmeluchtborstel_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/roterende-warmeluchtborstel-1246428.html",
+   "sectie": "Compacte luchtontvochtiger",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-4"
+   }
+  },
+  {
+   "tekst": "HOME CREATION\n\nHand- en nagelborstels 4-pack\nOP=OP\n1.99\nPer set\nHand- en nagelborstels 4-pack",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1241542_Main_CMS_40_nl_nl_hand_en_nagelborstels_4_pack_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/hand-en-nagelborstels-4-pack-1241542.html",
+   "sectie": "Roterende warmeluchtborstel",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-5"
+   }
+  },
+  {
+   "tekst": "HOME CREATION\n\nAfvalemmer\nOP=OP\n9.99\nPer stuk\nAfvalemmer",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246385_Main_CMS_13_nl_nl_afvalemmer_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/afvalemmer-1246385.html",
+   "sectie": "Hand- en nagelborstels 4-pack",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-6"
+   }
+  },
+  {
+   "tekst": "GLIBBI\n\nBaff Bombz-badbruisbal\nOP=OP\n2.99\nPer stuk\nBaff Bombz-badbruisbal",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246629_Main_CMS_37_nl_nl_baff_bombz_badbruisbal_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/baff-bombz-badbruisbal-1246629.html",
+   "sectie": "Afvalemmer",
+   "attrs": {
+    "data-testid": "product-tile-grid-product-tile-7"
+   }
+  },
+  {
+   "tekst": "CASALUX\n\nWandnachtlamp met projector\nOP=OP\n4.99\nPer stuk\nWandnachtlamp met projector",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246330_Main_CMS_2_nl_nl_wandnachtlamp_met_projector_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "alt": "",
+   "href": "https://www.aldi.nl/product/wandnachtlamp-met-projector-1246330.html",
    "sectie": "Verlichting",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-1"
    }
   },
   {
-   "tekst": "CASALUX\n\nMultifunctionele lamp\nOP=OP\n14.99\nPer stuk\nMultifunctionele lamp",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1230654_Main_CMS_57_nl_nl_multifunctionele_lamp_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "CASALUX\n\nRGB ledvloerlamp\nOP=OP\n29.99\nPer stuk\nRGB ledvloerlamp",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246332_Main_CMS_3_nl_nl_rgb_ledvloerlamp_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/multifunctionele-lamp-1230654.html",
-   "sectie": "Ledplafondlamp",
+   "href": "https://www.aldi.nl/product/rgb-ledvloerlamp-1246332.html",
+   "sectie": "Wandnachtlamp met projector",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-2"
    }
   },
   {
-   "tekst": "CASALUX\n\nAcculedtafellamp\nOP=OP\n5.99\nPer stuk\nAcculedtafellamp",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246278_Main_CMS_24_nl_nl_acculedtafellamp_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+   "tekst": "CASALUX\n\nAccu-pendellamp\nOP=OP\n14.99\nPer stuk\nAccu-pendellamp",
+   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1246331_Main_CMS_4_nl_nl_accu_pendellamp_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
-   "href": "https://www.aldi.nl/product/acculedtafellamp-1246278.html",
-   "sectie": "Multifunctionele lamp",
+   "href": "https://www.aldi.nl/product/accu-pendellamp-1246331.html",
+   "sectie": "RGB ledvloerlamp",
    "attrs": {
     "data-testid": "product-tile-grid-product-tile-3"
-   }
-  },
-  {
-   "tekst": "CASALUX\n\nAccu-ledlamp press & light\nOP=OP\n9.99\nPer stuk\nAccu-ledlamp press & light",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246336_Main_CMS_32_nl_nl_accu_ledlamp_press_en_light_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/accu-ledlamp-press-en-light-1246336.html",
-   "sectie": "Acculedtafellamp",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-4"
-   }
-  },
-  {
-   "tekst": "CASALUX\n\nStoffen accutafellamp\nOP=OP\n7.99\nPer stuk\nStoffen accutafellamp",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1232547_Main_CMS_9_nl_nl_stoffen_accutafellamp_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/stoffen-accutafellamp-1232547.html",
-   "sectie": "Accu-ledlamp press & light",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-5"
-   }
-  },
-  {
-   "tekst": "WORKZONE\n\n4-voudige stekkerdoos\nOP=OP\n3.49\nPer stuk\n4-voudige stekkerdoos",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246335_Main_CMS_9_nl_nl_4_voudige_stekkerdoos_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/4-voudige-stekkerdoos-1246335.html",
-   "sectie": "Stoffen accutafellamp",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-6"
-   }
-  },
-  {
-   "tekst": "PANTONE\n\nOplader en synchronisatiekabel\nOP=OP\n4.99\nPer stuk\nOplader en synchronisatiekabel",
-   "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1246566_Main_CMS_22_nl_nl_oplader_en_synchronisatiekabel_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-   "alt": "",
-   "href": "https://www.aldi.nl/product/oplader-en-synchronisatiekabel-1246566.html",
-   "sectie": "4-voudige stekkerdoos",
-   "attrs": {
-    "data-testid": "product-tile-grid-product-tile-7"
    }
   }
  ]

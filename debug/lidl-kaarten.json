@@ -3,7 +3,7 @@
  "aantal": 30,
  "kaarten": [
   {
-   "tekst": "Cantaloupe meloen\n1.99\nmet Lidl Plus\n-25%\n1.49\nPer stuk\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Cantaloupe meloen\n1.99\nmet Lidl Plus\n-25%\n1.49\nPer stuk\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp8dc728724d1f4abb84fc099babf4fd2e.png",
    "alt": "Hele cantaloupe meloen en een plak met zaden",
    "href": "https://www.lidl.nl/p/cantaloupe-meloen/p11029992",
@@ -13,7 +13,7 @@
    }
   },
   {
-   "tekst": "Perssinaasappels\n2.49\nmet Lidl Plus\n2 kilo\n1.89\nZonder Lidl Plus 2.49\n1 KG = 1.25\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Perssinaasappels\n2.49\nmet Lidl Plus\n2 kilo\n1.89\nZonder Lidl Plus 2.49\n1 KG = 1.25\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp909395bde8694e449107748bcbebd5be.png",
    "alt": "Verse sinaasappels in een groen netje met een etiket",
    "href": "https://www.lidl.nl/p/perssinaasappels/p11030093",
@@ -23,7 +23,7 @@
    }
   },
   {
-   "tekst": "Honingmeloen\n2.99\nmet Lidl Plus\n-33%\n1.99\nPer stuk\nZonder Lidl Plus 2.99\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Honingmeloen\n2.99\nmet Lidl Plus\n-33%\n1.99\nPer stuk\nZonder Lidl Plus 2.99\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp950d5cd9db9b4ef08977afcd502e5e51.png",
    "alt": "Hele en halfgesneden gele meloen met zaden op een zwarte achtergrond.",
    "href": "https://www.lidl.nl/p/honingmeloen/p11266797",
@@ -33,7 +33,7 @@
    }
   },
   {
-   "tekst": "Haricots verts\n1.89\nmet Lidl Plus\n-10%\n1.69\n250 g\nZonder Lidl Plus 1.89\n100 g = 0.76\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Haricots verts\n1.89\nmet Lidl Plus\n-10%\n1.69\n250 g\nZonder Lidl Plus 1.89\n100 g = 0.76\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpe7cb47e72b6c4f9db5124c93e1435fff.png",
    "alt": "Een verpakking van 250 g haricots verts uit Marokko.",
    "href": "https://www.lidl.nl/p/haricots-verts/p11029703",
@@ -43,7 +43,7 @@
    }
   },
   {
-   "tekst": "Kaaspretzel\n0.59\nPer stuk\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Kaaspretzel\n0.59\nPer stuk\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpd564d669524d4b5a809e1e74facf57ed.png",
    "alt": "Mand vol verse pretzels met kaas op een zwarte achtergrond.",
    "href": "https://www.lidl.nl/p/kaaspretzel/p11028874",
@@ -53,7 +53,7 @@
    }
   },
   {
-   "tekst": "Romanesco\nActie\n1.69\nPer stuk\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Romanesco\nActie\n1.69\nPer stuk\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpbf900ebdde9046a2a1fd863bf4867fab.png",
    "alt": "Een verse, hele groene kool op een witte achtergrond.",
    "href": "https://www.lidl.nl/p/romanesco/p11029649",
@@ -63,7 +63,7 @@
    }
   },
   {
-   "tekst": "Brownietaart\n2.99\n6-8 personen, 300 g\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Brownietaart\n2.99\n6-8 personen, 300 g\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpc8b3874f1cbc46838300eb2feee6944e.png",
    "alt": "Chocoladecake in een ronde bakvorm",
    "href": "https://www.lidl.nl/p/brownietaart/p11267198",
@@ -73,7 +73,7 @@
    }
   },
   {
-   "tekst": "Stokbrood\n0.99\nmet Lidl Plus\n-10%\n0.89\nPer stuk\nZonder Lidl Plus 0.99\n1 KG = 2.48\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Stokbrood\n0.99\nmet Lidl Plus\n-10%\n0.89\nPer stuk\nZonder Lidl Plus 0.99\n1 KG = 2.48\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpc3b519b0bd744925b0081ac93b2f7a82.png",
    "alt": "Versgebakken baguettes, heel en in plakjes, op een zwarte achtergrond",
    "href": "https://www.lidl.nl/p/stokbrood/p11210602",
@@ -83,7 +83,7 @@
    }
   },
   {
-   "tekst": "Gevlochten brioche\n2.99\nPer stuk\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Gevlochten brioche\n2.99\nPer stuk\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpd71cae1c588549ecbb8a9e113b091e40.png",
    "alt": "Gevlochten brioche",
    "href": "https://www.lidl.nl/p/gevlochten-brioche/p11003296",
@@ -93,7 +93,7 @@
    }
   },
   {
-   "tekst": "Half-om-half gehakt\n4.59\nmet Lidl Plus\n-13%\n3.99\n500 g\nZonder Lidl Plus 4.59\n1 KG = 9.18\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Half-om-half gehakt\n4.59\nmet Lidl Plus\n-13%\n3.99\n500 g\nZonder Lidl Plus 4.59\n1 KG = 9.18\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp162a55e982fe4b9f83a4c980c974f4ba.png",
    "alt": "Pak half-om-half gehakt (rund en varken) van 500 g",
    "href": "https://www.lidl.nl/p/half-om-half-gehakt/p11558757",
@@ -103,7 +103,7 @@
    }
   },
   {
-   "tekst": "Geelvin tonijnsteak\n6.49\nmet Lidl Plus\n-15%\n5.49\n200 g\nZonder Lidl Plus 6.49\n100 g = 3.25\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Geelvin tonijnsteak\n6.49\nmet Lidl Plus\n-15%\n5.49\n200 g\nZonder Lidl Plus 6.49\n100 g = 3.25\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp97dfb53c1e8d42fb8995b8af809bc023.png",
    "alt": "Verse geelvintonijnsteak in verpakking met het MSC-keurmerk.",
    "href": "https://www.lidl.nl/p/geelvin-tonijnsteak/p11315638",
@@ -113,7 +113,7 @@
    }
   },
   {
-   "tekst": "FLORALYS\n3-laags keukenpapier\n8 rollen\n4.49\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "FLORALYS\n3-laags keukenpapier\n8 rollen\n4.49\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpb65e3a0c7f474c749560195698bfb733.png",
    "alt": "Verpakking met 8 rollen absorberende en scheurbestendige keukenrol, 3 lagen en 64 vellen.",
    "href": "https://www.lidl.nl/p/floralys-3-laags-keukenpapier/p11005757",
@@ -123,7 +123,7 @@
    }
   },
   {
-   "tekst": "VITA D`OR\nFrituurvet\n5 liter\n8.49\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "VITA D'OR\nFrituurvet\n5 liter\n8.49\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp18106f0e8173409cb198b3bd88590859.png",
    "alt": "Grote fles plantaardige frituurolie (5 liter) met rode dop en handvat, met voedingsinformatie.",
    "href": "https://www.lidl.nl/p/vita-d-or-frituurvet/p11039956",
@@ -133,7 +133,7 @@
    }
   },
   {
-   "tekst": "Culinaire kriel rood\nActie\n1.69\n710 g\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Culinaire kriel rood\nActie\n1.69\n710 g\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp06861ceabe5f4adbbaf9a19569837f35.png",
    "alt": "Een verpakking van 1 kg rode kriel aardappelen met bereidingsinstructies.",
    "href": "https://www.lidl.nl/p/culinaire-kriel-rood/p11151222",
@@ -143,7 +143,7 @@
    }
   },
   {
-   "tekst": "Lychees\n2.99\nmet Lidl Plus\n-23%\n2.29\n500 g\nZonder Lidl Plus 2.99\n1 KG = 5.98\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Lychees\n2.99\nmet Lidl Plus\n-23%\n2.29\n500 g\nZonder Lidl Plus 2.99\n1 KG = 5.98\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpa9376ebc0aa94214b9b33a105abed76a.png",
    "alt": "IcÃ´ne d'un appareil photo barrÃ©, indiquant qu'aucune image n'est disponible.",
    "href": "https://www.lidl.nl/p/lychees/p11271089",
@@ -153,7 +153,7 @@
    }
   },
   {
-   "tekst": "Leffe Blond\n2.34\nmet Lidl Plus\n-25%\n1.62\n0,5 l\nZonder Lidl Plus 2.34\n1 L = 4.68\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Leffe Blond\n2.34\nmet Lidl Plus\n-25%\n1.62\n0,5 l\nZonder Lidl Plus 2.34\n1 L = 4.68\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp9b9b12625c284e8cafd3ab3c2123570d.png",
    "alt": "NIX18-zegel: < 18 jaar verkopen wij geen alcohol, < 25 jaar? laat je legitimatie zien!",
    "href": "",
@@ -163,7 +163,7 @@
    }
   },
   {
-   "tekst": "KORDAAT\nKrat Kordaat\n12.39\nmet Lidl Plus\n-25%\n6.37\n24 x 0,3 l\nZonder Lidl Plus 12.39\n1 L = 1.72\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "KORDAAT\nKrat Kordaat\n12.39\nmet Lidl Plus\n-25%\n6.37\n24 x 0,3 l\nZonder Lidl Plus 12.39\n1 L = 1.72\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp9b9b12625c284e8cafd3ab3c2123570d.png",
    "alt": "NIX18-zegel: < 18 jaar verkopen wij geen alcohol, < 25 jaar? laat je legitimatie zien!",
    "href": "",
@@ -173,7 +173,7 @@
    }
   },
   {
-   "tekst": "La Chouffe\n6.99\n4 x 0,33 l\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "La Chouffe\n6.99\n4 x 0,33 l\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpe1e8ca8c04704bd18f9677452ab26035.png",
    "alt": "Vierpack sterk Belgisch blond bier in blikjes van 330 ml.",
    "href": "https://www.lidl.nl/p/la-chouffe/p11318079",
@@ -183,7 +183,7 @@
    }
   },
   {
-   "tekst": "Liefmans\n4.99\n4 x 0,25 l\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Liefmans\n4.99\n4 x 0,25 l\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpb139ea064619481d8ab1f3a396617bf8.png",
    "alt": "Blikje fruitbier met 3,8% alcohol, te serveren met ijs.",
    "href": "https://www.lidl.nl/p/liefmans/p11318080",
@@ -193,7 +193,7 @@
    }
   },
   {
-   "tekst": "MILBONA\nGoudse kaas jong belegen stuk\n500 g\n3.99\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "MILBONA\nGoudse kaas jong belegen stuk\n500 g\n3.99\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp3875a4e742a842129482ab7c374c092e.png",
    "alt": "Milbona Jong Belegen Goudse 48+ kaasblok van 500g",
    "href": "https://www.lidl.nl/p/milbona-goudse-kaas-jong-belegen-stuk/p11342838",
@@ -203,7 +203,7 @@
    }
   },
   {
-   "tekst": "Bubbelfrisss\n2.49\n0,75 l\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Bubbelfrisss\n2.49\n0,75 l\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp0a1e8dd70bc44f0dbb1eb076abd928eb.png",
    "alt": "DubbelFriss Appel & Perzik",
    "href": "https://www.lidl.nl/p/bubbelfrisss/p11559840",
@@ -213,7 +213,7 @@
    }
   },
   {
-   "tekst": "Appelsientje fruitdrink sinaasappel\n0.89\n1 l\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Appelsientje fruitdrink sinaasappel\n0.89\n1 l\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp2dfd3c75bb084e2eb52094acb88b920e.png",
    "alt": "Sinaasappel fruitdrank pak met een glas sap en vers fruit, 40% minder suiker",
    "href": "https://www.lidl.nl/p/appelsientje-fruitdrink-sinaasappel/p11559879",
@@ -223,7 +223,7 @@
    }
   },
   {
-   "tekst": "Hele zalmzijde\nPer 100 g\n1.65\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Hele zalmzijde\nPer 100 g\n1.65\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp03af3a267f0a484b94fe97415326245d.png",
    "alt": "Verpakte hele zalmzijde op huid op een gouden schaal.",
    "href": "https://www.lidl.nl/p/hele-zalmzijde/p11560095",
@@ -233,7 +233,7 @@
    }
   },
   {
-   "tekst": "Chocomel halfvol\n1.49\n1 l\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Chocomel halfvol\n1.49\n1 l\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp6a4cf9296db14669bdf2783853fbed57.png",
    "alt": "Een geel pak halfvolle chocolademelk met een grote letter P op de voorkant.",
    "href": "https://www.lidl.nl/p/chocomel-halfvol/p11560225",
@@ -243,7 +243,7 @@
    }
   },
   {
-   "tekst": "Sultana\n1.89\n175-218 g\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Sultana\n1.89\n175-218 g\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp91e2bf9967134d13a129c33e5bb258a4.png",
    "alt": "Bosvruchtenbiscuit in een paarse verpakking met afbeeldingen van bessen en tarwe.",
    "href": "https://www.lidl.nl/p/sultana/p11561473",
@@ -253,7 +253,7 @@
    }
   },
   {
-   "tekst": "Danerolles croissants\n2.29\n275-340 g\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Danerolles croissants\n2.29\n275-340 g\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp7b454a72c3d94253aadb5079b30e04f3.png",
    "alt": "Verpakking van Danerolles Croissants Extra Large voor 6 stuks vers deeg.",
    "href": "https://www.lidl.nl/p/danerolles-croissants/p11562349",
@@ -263,7 +263,7 @@
    }
   },
   {
-   "tekst": "Maaza Guava\n1.49\n1 l\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "Maaza Guava\n1.49\n1 l\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp05eeeae61a7a4603a01078152956fb23.png",
    "alt": "Vruchtendrank met guavesmaak in een karton van 1 liter.",
    "href": "https://www.lidl.nl/p/maaza-guava/p11562683",
@@ -273,7 +273,7 @@
    }
   },
   {
-   "tekst": "MORA\nSnacks\n2.89\n400 g\nAlleen in de winkel vanaf 21/12 - 27/12",
+   "tekst": "MORA\nSnacks\n2.89\n400 g\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpd9449a962e47442cafbda74a8ae69661.png",
    "alt": "Verpakking van vier pittige vleessnacks.",
    "href": "https://www.lidl.nl/p/mora-snacks/p11673255",

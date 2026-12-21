@@ -1,43 +1,53 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 168,
+ "aantal": 176,
  "kaarten": [
   {
-   "tekst": "300 gram 3.49\nPLUS Culinaire varkenshaas\n t/m 20 dec\n3.\n49\n4.80 - 4.95",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_110_M/337f92349f93546bfa6437ba1387bb63/4506_110.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nFeestelijk PLUS Gourmet mini's\nBijv. Angus hamburgers, 2 bakken à 200 gram van 6.98 voor 3.49.\n t/m 26 dec\n3.\n49\n6.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_160_M/8f029466ddbd04025e0301fc3745aa1d/4507_160.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-110",
-   "sectie": "Extra scherp geprijsd!",
+   "href": "https://www.plus.nl/aanbiedingen/4507-160",
+   "sectie": "Kerstdeals om van te smullen!",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "1+1 gratis\nAlle Unox Soep in zak\nBijv. Romige tomaten soep, 2 zakken à 570 ml van 6.98 voor 3.49.\n t/m 20 dec\n3.\n49\n6.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/Mtj0tTA8AqQR77asRZRXA/2cf945689f51e77976f5aab434d9c33f/PLUS_Droombuurtje_wk48_APP_1-Zegel_Retina.png?h=50",
+   "tekst": "1+1 gratis\nPLUS Gerookte Noorse zalm en garnalen\nBijv. Gerookte Noorse zalm, 2 schalen à 100 gram van 9.18 voor 4.59.\n t/m 26 dec\n4.\n59\n9.18",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_145_M/34f262b33277fa2128f5012460340f24/4507_145.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-120",
+   "href": "https://www.plus.nl/aanbiedingen/4507-145",
+   "sectie": "Feestelijk PLUS Gourmet mini's",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "300 gram 3.49\nPLUS Culinaire varkenshaas\n t/m 26 dec\n3.\n49\n4.80 - 4.95",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_159_M/26b99ee4e767fd4d245ed24709cbb5af/4507_159.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-159",
+   "sectie": "PLUS Gerookte Noorse zalm en garnalen",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "PLUS Carpaccio\n t/m 26 dec\n2.\n99\n4.09 - 4.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_119_M/e1bb613d6e3285d1cc9837f34c7457c2/4507_119.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-119",
    "sectie": "PLUS Culinaire varkenshaas",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "3 voor 4.99\nCoca-Cola\n t/m 20 dec\n4.\n99\n7.47 - 8.97",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_103_M/bc09e3d7cace7b0cb1300fafc54fb060/4506_103.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-103",
-   "sectie": "Alle Unox Soep in zak",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "1+1 gratis\nAlle PLUS Klaverland Stukken en plakken\nBijv. Belegen 48+, 2 stukken à 495 gram van 18.89 voor 9.44.\n t/m 20 dec\n9.\n44\n18.89",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/Mtj0tTA8AqQR77asRZRXA/2cf945689f51e77976f5aab434d9c33f/PLUS_Droombuurtje_wk48_APP_1-Zegel_Retina.png?h=50",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-17",
-   "sectie": "Coca-Cola",
+   "tekst": "Feestelijk PLUS Feeststol\nPer 500 g\n1.\n99\n3.79",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/149040_M/d7b554d8c2cc103585888eb003d3af6b/149040.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Feestelijk PLUS Feeststol",
+   "href": "https://www.plus.nl/product/feestelijk-plus-feeststol-doos-500-g-149040",
+   "sectie": "Kerst",
    "attrs": {
     "data-container": ""
    }
@@ -47,36 +57,46 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/149043_M/76f03c4392e8096b04a0c9918bdab080/149043.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "Feestelijk PLUS Luxe Appelstol",
    "href": "https://www.plus.nl/product/feestelijk-plus-luxe-appelstol-doos-550-g-149043",
-   "sectie": "Kerst",
+   "sectie": "Feestelijk PLUS Feeststol",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "OP=OP\n2 voor 3.99\nAlle Feestelijk PLUS Kerstkoekjes\n3.\n99\n4.38 - 4.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_94_M/b59a049e23fe1245c19a2c6f87f7a0cb/4506_94.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Carpaccio\n2.\n99\n4.09 - 4.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_119_M/e1bb613d6e3285d1cc9837f34c7457c2/4507_119.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-94",
+   "href": "https://www.plus.nl/aanbiedingen/4507-119",
    "sectie": "Feestelijk PLUS Luxe Appelstol",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "OP=OP\n2 voor 5.99\nFeestelijk PLUS Kerstchocolade\n5.\n99\n7.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_92_M/cc32ba0773b4e02cefef11da52c85b01/4506_92.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "OP=OP\n2 voor 3.99\nAlle Feestelijk PLUS Kerstkoekjes\n3.\n99\n4.38 - 4.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_172_M/2515fed1d98be38b2768a1f4486de2db/4507_172.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-92",
+   "href": "https://www.plus.nl/aanbiedingen/4507-172",
+   "sectie": "PLUS Carpaccio",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "OP=OP\n2 voor 5.99\nFeestelijk PLUS Kerstchocolade\n5.\n99\n7.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_171_M/24b2f9279371d7f18c60429214b87482/4507_171.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-171",
    "sectie": "Alle Feestelijk PLUS Kerstkoekjes",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Feestelijk Uit de Keuken van PLUS Verse soepen\n2.\n99\n3.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_36_M/d17bbebe2515d0951b0bddaf529e0535/4506_36.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-36",
+   "tekst": "Feestelijk PLUS Kiprollade met een takje rozemarijn\nPer 600 g\n7.\n49\n8.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/181869_M/ee621337d0cbf42d11c948edf2fd706f/181869.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Feestelijk PLUS Kiprollade met een takje rozemarijn",
+   "href": "https://www.plus.nl/product/feestelijk-plus-kiprollade-met-een-takje-rozemarijn-tray-600-g-181869",
    "sectie": "Feestelijk PLUS Kerstchocolade",
    "attrs": {
     "data-container": ""
@@ -87,7 +107,7 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_209_M/f04faad339ceaf4b0dc197e7fc136d40/4457_209.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-209",
-   "sectie": "Feestelijk Uit de Keuken van PLUS Verse soepen",
+   "sectie": "Feestelijk PLUS Kiprollade met een takje rozemarijn",
    "attrs": {
     "data-container": ""
    }
@@ -103,11 +123,21 @@
    }
   },
   {
-   "tekst": "PLUS Galia meloen\nPer 1 st\n2.\n49\n2.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/113759_M/fbef21a496d1a56342ceb701929a9917/113759.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "PLUS Galia meloen per stuk",
-   "href": "https://www.plus.nl/product/plus-galia-meloen-stuk-1-st-113759",
+   "tekst": "PLUS Stoofperen Gieser Wildeman los\nPer 1000 gram\n1.\n49\n2.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/269836_M/3cd9aa7648560db2bf80c604c401bbe8/269836.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "PLUS Stoofperen Gieser Wildeman los",
+   "href": "https://www.plus.nl/product/plus-stoofperen-gieser-wildeman-los-kg-1000-g-269836",
    "sectie": "Aardappelen, groente, fruit",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "1+1 gratis\nBiologisch PLUS en Eat Me Diverse exoten\nBijv. Granaatappel\n1.\n79\n3.58",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_198_M/5147a4da4ae2b625e26fcbf11e757e7c/4507_198.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-198",
+   "sectie": "PLUS Stoofperen Gieser Wildeman los",
    "attrs": {
     "data-container": ""
    }
@@ -117,157 +147,137 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/486847_M/e5563731fa6e4ec90a4e8c8f731a7afc/486847.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "PLUS Lychees los",
    "href": "https://www.plus.nl/product/plus-lychees-los-kg-1000-g-486847",
-   "sectie": "PLUS Galia meloen",
+   "sectie": "Biologisch PLUS en Eat Me Diverse exoten",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Kleine zoete appeltjes\nPer 1500 g\n2.\n99\n4.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/961898_M/230e08a00b0479917a19977636df2829/961898.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "PLUS Kleine zoete appeltjes",
-   "href": "https://www.plus.nl/product/plus-kleine-zoete-appeltjes-zak-1500-g-961898",
+   "tekst": "Eat Me Mango\nPer 2 st\n2.\n99\n3.69",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/389647_M/18e8a6c451746839d52a376f20c0f6b3/389647.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Eat Me Mango",
+   "href": "https://www.plus.nl/product/eat-me-mango-bakje-met-deksel-2-st-389647",
    "sectie": "PLUS Lychees los",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Voordeelverpakking\nPLUS Mandarijnen extra groot GVP\nPer 1500 g\n3.\n49\n4.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/796552_M/212cb4bed457dd6932cc2d260ed1ec7c/796552.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "PLUS Mandarijnen GVP per net 1500 gr",
-   "href": "https://www.plus.nl/product/plus-mandarijnen-extra-groot-gvp-net-1500-g-796552",
-   "sectie": "PLUS Kleine zoete appeltjes",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "PLUS Blauwe bessen\nPer 300 g\n3.\n99\n4.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/392059_M/e59de9d4a7e8e4774441b1b8a8816656/392059.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "PLUS Blauwe bessen per bak 300 gr",
-   "href": "https://www.plus.nl/product/plus-blauwe-bessen-bakje-300-g-392059",
-   "sectie": "PLUS Mandarijnen extra groot GVP",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "PLUS Kaki\nPer 1 kg\n2.\n99\n3.55",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/384856_M/0415a4e754c82acb427a0a58e991dfa1/384856.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Krieltjes en rode krieltjes\n0.\n99\n1.79",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_204_M/d50f7bd7db2494e4e0ea175cdd2f75f0/4507_204.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/product/plus-kaki-schaal-1-kg-384856",
-   "sectie": "PLUS Blauwe bessen",
+   "href": "https://www.plus.nl/aanbiedingen/4507-204",
+   "sectie": "Eat Me Mango",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Nederlandse Aardappelen\n0.\n99\n1.39",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_163_M/bf14543d756475af40ad6e5349d67093/4506_163.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-163",
-   "sectie": "PLUS Kaki",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "PLUS Aardappelgratin\n2.\n19\n2.49 - 3.29",
+   "tekst": "PLUS Snoeptomaten rood\nPer 500 g\n2.\n49\n3.29",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-156",
-   "sectie": "PLUS Nederlandse Aardappelen",
+   "href": "https://www.plus.nl/product/plus-snoeptomaten-rood-tray-500-g-180860",
+   "sectie": "PLUS Krieltjes en rode krieltjes",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Cocktailtrostomaten\nPer 500 g\n2.\n99\n3.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/172751_M/2d620996b2750bd7906052bb40a91a7c/172751.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/product/plus-cocktailtrostomaten-schaal-500-g-172751",
-   "sectie": "PLUS Aardappelgratin",
+   "tekst": "Eat Me Avocado\nPer 2 st\n2.\n49\n3.19",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/561137_M/2cb54743c0abedab1a8d6dec7218069f/561137.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Eat Me Avocado",
+   "href": "https://www.plus.nl/product/eat-me-avocado-bakje-met-deksel-2-st-561137",
+   "sectie": "PLUS Snoeptomaten rood",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Bloemkool-, broccoliroosjes en groentemix\n1.\n79\n2.69",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_158_M/fec1d9d3caa12601d4affda8168459f4/4506_158.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-158",
-   "sectie": "PLUS Cocktailtrostomaten",
+   "tekst": "PLUS Puntpaprika rood\nPer 500 g\n2.\n49\n3.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/455440_M/7c30daf0096b07697331841ff3b2d8e6/455440.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "PLUS Puntpaprika rood",
+   "href": "https://www.plus.nl/product/plus-puntpaprika-rood-zak-500-g-455440",
+   "sectie": "Eat Me Avocado",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "500 gram 0.99\nPLUS Witlof\nPer 500 gram\n0.\n99\n1.19",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/113948_M/cd9ba6714bf1d001b17c0c1c63dba5ff/113948.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Luxe botersla, kropslamelange, rucolamelange en romaine sla\n1.\n29\n1.39 - 2.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_201_M/2f3e51a7cb96f3b82f5a43cabbff289a/4507_201.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/product/plus-witlof-kg-1000-g-113948",
-   "sectie": "PLUS Bloemkool-, broccoliroosjes en groentemix",
+   "href": "https://www.plus.nl/aanbiedingen/4507-201",
+   "sectie": "PLUS Puntpaprika rood",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Worteltjes\n0.\n99\n1.39 - 1.59",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_157_M/4f833d56fb1ad6e0a58c2eb1ae398f19/4506_157.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-157",
-   "sectie": "PLUS Witlof",
+   "tekst": "PLUS Spruiten\nPer 750 g\n0.\n99\n2.19",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/188088_M/440ce06a3d100136d91bc7bd80ac0f29/188088.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "PLUS Spruiten",
+   "href": "https://www.plus.nl/product/plus-spruiten-zak-750-g-188088",
+   "sectie": "PLUS Luxe botersla, kropslamelange, rucolamelange en romaine sla",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Biologisch PLUS  Nederlandse Gele en rode uien\n0.\n89\n1.09 - 1.15",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_166_M/60de383a63d4913418a3a6befe86e6c2/4506_166.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-166",
-   "sectie": "PLUS Worteltjes",
+   "tekst": "Bimi Broccoli\nPer 200 g\n1.\n99\n2.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/900263_M/78e7d3ca2b5f79890c53cb53dd8e92f8/900263.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Neutraal Bimi",
+   "href": "https://www.plus.nl/product/bimi-broccoli-wikkel-200-g-900263",
+   "sectie": "PLUS Spruiten",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "500 gram 2.99\nPLUS Gember los\nPer 150 gram\n0.\n90\n1.79",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/484297_M/6c9db531bdd30bc89bafa67b207a02ff/484297.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Sperziebonen gebroken en snijbonen gesneden\n1.\n79\n2.39 - 2.59",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_205_M/d0eb714a2818e50845779b5a55ad01a3/4507_205.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/product/plus-gember-los-kg-1000-g-484297",
-   "sectie": "Biologisch PLUS  Nederlandse Gele en rode uien",
+   "href": "https://www.plus.nl/aanbiedingen/4507-205",
+   "sectie": "Bimi Broccoli",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Nasi-Bami, macaroni-spaghetti, roerbak Italiaanse stijl en wokgroente Chinese stijl\n1.\n79\n2.35 - 3.19",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_160_M/8fe1efea5b492c73f7994924b44976db/4506_160.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Flespompoen en pompoen\n1.\n99\n2.99 - 3.59",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_203_M/f286b88b32a42d1729868da630d1f7a0/4507_203.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-160",
-   "sectie": "PLUS Gember los",
+   "href": "https://www.plus.nl/aanbiedingen/4507-203",
+   "sectie": "PLUS Sperziebonen gebroken en snijbonen gesneden",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Verspakket Lasagne, eenpansgerecht Griekse stijl, teriyaki Japanse stijl en pasta met zalm\n4.\n99\n5.79 - 5.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_161_M/b97ee7b0eb85a4b4fe62374dc04c4318/4506_161.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Gesneden uien en champignons\n0.\n99\n1.49 - 1.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_197_M/ae6b31ff43bfcf9b5c103b0f55e3bf89/4507_197.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-161",
-   "sectie": "PLUS Nasi-Bami, macaroni-spaghetti, roerbak Italiaanse stijl en wokgroente Chine",
+   "href": "https://www.plus.nl/aanbiedingen/4507-197",
+   "sectie": "PLUS Flespompoen en pompoen",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Vers sap en smoothie\n2.\n99\n3.99 - 4.19",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_16_M/d1b4183a6d9a8a42b744ff4da1a07685/4506_16.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Fruitpunch en meloenmix\n2.\n99\n4.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_210_M/d036e32291841b42e7f7bb3d365c3f23/4507_210.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-16",
-   "sectie": "PLUS Verspakket Lasagne, eenpansgerecht Griekse stijl, teriyaki Japanse stijl en",
+   "href": "https://www.plus.nl/aanbiedingen/4507-210",
+   "sectie": "PLUS Gesneden uien en champignons",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Coolbest 100% juice en Healthy People\n2.\n49\n3.19 - 3.79",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_85_M/b76c18805f2cd00fa10b678bafff38cc/4507_85.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-85",
+   "sectie": "PLUS Fruitpunch en meloenmix",
    "attrs": {
     "data-container": ""
    }
@@ -277,7 +287,7 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_199_M/7e66745e9d18657040699122e3b79aba/4457_199.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-199",
-   "sectie": "PLUS Vers sap en smoothie",
+   "sectie": "Coolbest 100% juice en Healthy People",
    "attrs": {
     "data-container": ""
    }
@@ -293,21 +303,21 @@
    }
   },
   {
-   "tekst": "PLUS Stamppot 2-vaks\n3.\n99\n4.49 - 4.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_33_M/b91292f3bc22974ce13e1f01f2afb995/4506_33.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-33",
-   "sectie": "Verse maaltijden, gemak, salades",
+   "tekst": "Eat Me Avocado\nPer 2 st\nt/m 26 dec\n2.\n49\n3.19",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/561137_M/2cb54743c0abedab1a8d6dec7218069f/561137.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "Eat Me Avocado",
+   "href": "https://www.plus.nl/product/eat-me-avocado-bakje-met-deksel-2-st-561137",
+   "sectie": "Zet de sterren van EAT ME op tafel",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "3 voor 4.99\nPLUS en Biologisch PLUS Salades\n4.\n99\n5.37 - 9.87",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_182_M/c373e0e03f7bc49d096b1489622ab8d2/4506_182.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-182",
-   "sectie": "PLUS Stamppot 2-vaks",
+   "tekst": "Eat Me Mango\nPer 2 st\nt/m 26 dec\n2.\n99\n3.69",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/389647_M/18e8a6c451746839d52a376f20c0f6b3/389647.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "Eat Me Mango",
+   "href": "https://www.plus.nl/product/eat-me-mango-bakje-met-deksel-2-st-389647",
+   "sectie": "Eat Me Avocado",
    "attrs": {
     "data-container": ""
    }
@@ -317,27 +327,17 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/738558_M/00a67763bb360508bc9edc5c6eb77fbe/738558.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "Uit de keuken van PLUS Daging Rendang",
    "href": "https://www.plus.nl/product/uit-de-keuken-van-plus-daging-rendang-kg-450-g-738558",
-   "sectie": "PLUS en Biologisch PLUS Salades",
+   "sectie": "Verse maaltijden, gemak, salades",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Oosterse maaltijd\n3.\n99\n4.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_34_M/50e8e2ed3c567a2596dbbbfdbf6a357e/4506_34.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Stamppot 2-vaks\n3.\n99\n4.49 - 4.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_124_M/9b7da8da60819294c9b5faa0b7432b6a/4507_124.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-34",
+   "href": "https://www.plus.nl/aanbiedingen/4507-124",
    "sectie": "Uit de keuken van PLUS Daging Rendang",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "PLUS Maaltijdsalade\n4.\n49\n4.99 - 5.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_35_M/61a0679f37ae4e1d01aff8b771720bfe/4506_35.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-35",
-   "sectie": "PLUS Oosterse maaltijd",
    "attrs": {
     "data-container": ""
    }
@@ -347,7 +347,17 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/184661_M/f6f759045ae0617300e0ea2bf6e5ce42/184661.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/product/uit-de-keuken-van-plus-lunchsalade-geitenkaas-bakje-435-g-184661",
-   "sectie": "PLUS Maaltijdsalade",
+   "sectie": "PLUS Stamppot 2-vaks",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "PLUS Lichte salade\n3.\n99\n4.79 - 5.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_125_M/0c223922389a80d89506471ec702c773/4507_125.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-125",
+   "sectie": "Uit de keuken van PLUS Lunchsalade Geitenkaas",
    "attrs": {
     "data-container": ""
    }
@@ -357,7 +367,17 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/184073_M/6254f3deaaa440c937c526dc17ac209f/184073.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "Uit de keuken van PLUS Pizza Quattro formaggi Stuk 1 ST",
    "href": "https://www.plus.nl/product/uit-de-keuken-van-plus-pizza-quattro-formaggi-stuk-1-st-184073",
-   "sectie": "Uit de keuken van PLUS Lunchsalade Geitenkaas",
+   "sectie": "PLUS Lichte salade",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "2e halve prijs\nAlle Maggi\nBijv. Jus naturel\n1.\n18\n1.58",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_134_M/551fadc1aaceb478610559a693e64973/4507_134.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-134",
+   "sectie": "Uit de keuken van PLUS Pizza Quattro formaggi",
    "attrs": {
     "data-container": ""
    }
@@ -367,7 +387,7 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_184_M/a086ef23b435fa90b93372b05c9f68b3/4457_184.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-184",
-   "sectie": "Uit de keuken van PLUS Pizza Quattro formaggi",
+   "sectie": "Alle Maggi",
    "attrs": {
     "data-container": ""
    }
@@ -383,91 +403,151 @@
    }
   },
   {
-   "tekst": "PLUS Boerentrots Kipschnitzels, -burgers en -cordon bleu's\n4.\n99\n5.89 - 7.19",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_106_M/19e915342329fc08c8510157083253f2/4506_106.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "15 % korting\nAlle Biologisch PLUS Kip\nBijv. Kipfilet 2 stuks\n8.\n36\n9.84",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_137_M/158a510fe4988362c0fa98007a89e143/4507_137.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-106",
+   "href": "https://www.plus.nl/aanbiedingen/4507-137",
    "sectie": "Vlees, kip",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "100 gram 3.19\nPLUS Blonde d'Aquitaine Entrecote en ribeye\n3.\n19\n3.57 - 4.27",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_113_M/739edfb305986e88bbbbd966601a0907/4506_113.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Boerentrots Kippenbouten, -poten en -braadsticks\n3.\n79\n4.25 - 5.09",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_139_M/e7a94b2b004203a415810b817dc9beb0/4507_139.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-113",
-   "sectie": "PLUS Boerentrots Kipschnitzels, -burgers en -cordon bleu's",
+   "href": "https://www.plus.nl/aanbiedingen/4507-139",
+   "sectie": "Alle Biologisch PLUS Kip",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "100 gram 4.99\nPLUS Blonde d'Aquitaine Ossenhaas\n4.\n99\n5.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_114_M/cf51c48717c889a21cf60243fff19abe/4506_114.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "100 gram 2.79\nPLUS Blonde d'Aquitaine Biefstuk\n2.\n79\n3.47 - 3.60",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_161_M/c3a5ff89b388ccde4f4a3fcd17516a31/4507_161.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-114",
-   "sectie": "PLUS Blonde d'Aquitaine Entrecote en ribeye",
+   "href": "https://www.plus.nl/aanbiedingen/4507-161",
+   "sectie": "PLUS Boerentrots Kippenbouten, -poten en -braadsticks",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "250 gram 4.49\nPLUS Blonde d'Aquitaine Runderstoof- en runderbraadlappen\n4.\n49\n5.13 - 6.16",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_111_M/2556fc6104b2b2e1cb5887be4b90d993/4506_111.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "100 gram 2.99\nPLUS Blonde d'Aquitaine Kogelbiefstuk\n2.\n99\n3.65 - 3.79",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_163_M/bf811f223383c03f63289bd2d9bb6b45/4507_163.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-111",
-   "sectie": "PLUS Blonde d'Aquitaine Ossenhaas",
+   "href": "https://www.plus.nl/aanbiedingen/4507-163",
+   "sectie": "PLUS Blonde d'Aquitaine Biefstuk",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "PLUS Gehaktschnitzels\n1.\n99\n2.75",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_138_M/b2ec4a38e3243eb91730a80bb26b0fb1/4507_138.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-138",
+   "sectie": "PLUS Blonde d'Aquitaine Kogelbiefstuk",
    "attrs": {
     "data-container": ""
    }
   },
   {
    "tekst": "300 gram 3.49\nPLUS Culinaire varkenshaas\n3.\n49\n4.80 - 4.95",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_110_M/337f92349f93546bfa6437ba1387bb63/4506_110.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_159_M/26b99ee4e767fd4d245ed24709cbb5af/4507_159.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-110",
-   "sectie": "PLUS Blonde d'Aquitaine Runderstoof- en runderbraadlappen",
+   "href": "https://www.plus.nl/aanbiedingen/4507-159",
+   "sectie": "PLUS Gehaktschnitzels",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "450 gram 3.99\nPLUS Boerentrots Shoarma en gyros\n3.\n99\n4.46 - 4.72",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_112_M/57a9e443efe430e185210748e81dbcf9/4506_112.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nFeestelijk PLUS Gourmet mini's\nBijv. Gourmet mini Angus hamburgers\n3.\n49\n6.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_160_M/8f029466ddbd04025e0301fc3745aa1d/4507_160.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-112",
+   "href": "https://www.plus.nl/aanbiedingen/4507-160",
    "sectie": "PLUS Culinaire varkenshaas",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nWahid Lahmacun en kipdöner\nBijv. Lahmacun\n2.\n99\n3.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_41_M/e0c9b72efb857353c079305f0d212f1f/4506_41.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "250 gram 4.99\nPLUS Zalmfilet met huid\n4.\n99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_147_M/fd0866d326c89ad3e450ee47f420269c/4507_147.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-41",
-   "sectie": "PLUS Boerentrots Shoarma en gyros",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "1+1 gratis\nGerookte Noorse zalm En garnalen\nBijv. Gerookte Noorse zalm\n4.\n59\n9.18",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_108_M/db12a04f0534b1afe8e23fa219bfebdc/4506_108.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-108",
+   "href": "https://www.plus.nl/aanbiedingen/4507-147",
    "sectie": "Vis",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nPLUS Vleesvervangers\nBijv. Plantaardige kipstukjes\n1.\n71\n2.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_107_M/0244d04b929ace9aa75567f17be7d310/4506_107.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "Klooster Vistrio\nPer 500 g\n t/m 31 dec\n7.\n99\n14.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/474380_M/fdcfb858a1d9f68c4cf4ed09920264a5/474380.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Klooster Vistrio",
+   "href": "https://www.plus.nl/product/klooster-vistrio-tray-500-g-474380",
+   "sectie": "PLUS Zalmfilet met huid",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "1+1 gratis\nPLUS Gerookte Noorse zalm en garnalen\nBijv. Gerookte Noorse zalm\n4.\n59\n9.18",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_145_M/34f262b33277fa2128f5012460340f24/4507_145.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-107",
+   "href": "https://www.plus.nl/aanbiedingen/4507-145",
+   "sectie": "Klooster Vistrio",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nPLUS Vleesvervangers\nBijv. Plantaardige kipstukjes\n1.\n71\n2.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_143_M/bc1e38a2a77b5763c07f3ee3c51e46c3/4507_143.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-143",
    "sectie": "Vleesvervangers vegetarisch, vegan, plantaardig",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nGalbani Mascarpone\nPer 250 g\nt/m 26 dec\n2.\n77\n3.69",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
+   "alt": "",
+   "href": "https://www.plus.nl/product/galbani-mascarpone-kuipje-250-g-320039",
+   "sectie": "Genieten tijdens de feestdagen met de kazen van Galbani",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nGalbani Ricotta\nPer 250 g\nt/m 26 dec\n2.\n32\n3.09",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
+   "alt": "",
+   "href": "https://www.plus.nl/product/galbani-ricotta-pot-250-g-320007",
+   "sectie": "Galbani Mascarpone",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nGalbani Mozzarella mini\nPer 285 g\nt/m 26 dec\n2.\n17\n2.89",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
+   "alt": "",
+   "href": "https://www.plus.nl/product/galbani-mozzarella-mini-stazak-285-g-319999",
+   "sectie": "Galbani Ricotta",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nGalbani Mozzarella maxi\nPer 385 g\nt/m 26 dec\n2.\n24\n2.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
+   "alt": "",
+   "href": "https://www.plus.nl/product/galbani-mozzarella-maxi-zak-385-g-899323",
+   "sectie": "Galbani Mozzarella mini",
    "attrs": {
     "data-container": ""
    }
@@ -476,28 +556,38 @@
    "tekst": "1+1 gratis\nAlle PLUS Klaverland Stukken en plakken\nBijv. Belegen 48+ stuk\n9.\n44\n18.89",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/Mtj0tTA8AqQR77asRZRXA/2cf945689f51e77976f5aab434d9c33f/PLUS_Droombuurtje_wk48_APP_1-Zegel_Retina.png?h=50",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-17",
+   "href": "https://www.plus.nl/aanbiedingen/4507-86",
    "sectie": "Kaas",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "1+1 gratis\nHeks'nkaas Smeerdip origineel en Vegan\nBijv. Smeerdip origineel\n3.\n39\n6.78",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_18_M/03638d61630126dd9d911a13cb7c7153/4506_18.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nHeks'nkaas Smeerdip origineel en vegan\nBijv. Smeerdip origineel\n3.\n39\n6.78",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_89_M/a1770817d1bd507ca2b35989656c7302/4507_89.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-18",
+   "href": "https://www.plus.nl/aanbiedingen/4507-89",
    "sectie": "Alle PLUS Klaverland Stukken en plakken",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "30 % korting\nPhiladelphia\nBijv. Roomkaas knoflook & kruiden\n2.\n09\n2.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_19_M/f59ea5ec892cd0bff6cd6ed59237c89a/4506_19.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nAlle Galbani Kaas\nBijv. Mozzarella\n1.\n31\n1.75",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-19",
-   "sectie": "Heks'nkaas Smeerdip origineel en Vegan",
+   "href": "https://www.plus.nl/aanbiedingen/4507-88",
+   "sectie": "Heks'nkaas Smeerdip origineel en vegan",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "1+1 gratis\nBeemster Signature\nBijv. Signature Extra Aged 48+ borrelstuk\n4.\n99\n9.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_87_M/b50af80fa08ccae1fdd451aad66b3bd3/4507_87.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-87",
+   "sectie": "Alle Galbani Kaas",
    "attrs": {
     "data-container": ""
    }
@@ -507,37 +597,77 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_188_M/dfc07d2e2a972ca73e418c476ca5e044/4457_188.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-188",
-   "sectie": "Philadelphia",
+   "sectie": "Beemster Signature",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "100 gram 2.89\nPLUS Puur van Smaak vleeswaren Ovengebakken kipfilet, boeren achterham en ovengebakken ham\n2.\n89\n3.17 - 3.44",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_127_M/3ae9967b385ad7285052fd05056c517e/4506_127.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nAlle GIJS Gesneden vleeswaren\nBijv. Slagers boterhamworst\n1.\n86\n2.48",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_111_M/dbb927f76cae5660d2945258f57e774c/4507_111.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-127",
+   "href": "https://www.plus.nl/aanbiedingen/4507-111",
    "sectie": "Vleeswaren, broodsalades",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Slagersachterham, palingworst en gerookte scharrel kipfilet\n1.\n99\n2.49 - 2.79",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_39_M/b3a8c786b38f85ac748e28a26356bdbe/4506_39.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "100 gram 3.29\nPLUS Puur van Smaak Rosbief of runderrookvlees\n3.\n29\n3.59 - 3.65",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_108_M/5c18e48c15bb8d43599d2859a336aa1f/4507_108.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-39",
-   "sectie": "PLUS Puur van Smaak vleeswaren Ovengebakken kipfilet, boeren achterham en ovenge",
+   "href": "https://www.plus.nl/aanbiedingen/4507-108",
+   "sectie": "Alle GIJS Gesneden vleeswaren",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nAlle Biologisch PLUS Gesneden vleeswaren\nBijv. Kipfilet\n2.\n61\n3.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_40_M/0dbd6c87277f51ca0aaf1e094f4f6a5e/4506_40.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nAlle Zandvliet\nBijv. Gekookte worst halve ring\n1.\n86\n2.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_118_M/9a60cbb60a9a9f5ba548bc19e30f5295/4507_118.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-40",
-   "sectie": "PLUS Slagersachterham, palingworst en gerookte scharrel kipfilet",
+   "href": "https://www.plus.nl/aanbiedingen/4507-118",
+   "sectie": "PLUS Puur van Smaak Rosbief of runderrookvlees",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "2 voor 1.99\nPLUS Vleeswaren\n1.\n99\n2.58 - 3.58",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_117_M/11501f1afb903900db3b2facd137ef39/4507_117.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-117",
+   "sectie": "Alle Zandvliet",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "3 voor 4.99\nPLUS en Biologisch PLUS Salades\n4.\n99\n5.37 - 9.87",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_107_M/f88a1129c9aa3c9accde9357c8c8f685/4507_107.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-107",
+   "sectie": "PLUS Vleeswaren",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "PLUS en GIJS Droge worst\n2.\n69\n2.99 - 4.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_184_M/82ca87c6e2abd3a288119e3f04e5a2f8/4507_184.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-184",
+   "sectie": "PLUS en Biologisch PLUS Salades",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nPLUS en Aperitivo Italiaanse vleeswarenschotels\nBijv. Piatto di antipasti Misti\n2.\n99\n3.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_120_M/94379c2d63e2db7859115dbde3df69df/4507_120.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-120",
+   "sectie": "PLUS en GIJS Droge worst",
    "attrs": {
     "data-container": ""
    }
@@ -547,47 +677,67 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_181_M/7ea8edc43b6901156ae9cf0783f718ff/4457_181.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-181",
-   "sectie": "Kips Paté",
+   "sectie": "PLUS en Aperitivo Italiaanse vleeswarenschotels",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nAlle Nestlé, Oreo, Toblerone en Daim Desserts\nBijv. Bros krakende mousse melkchocolade 4st\n2.\n24\n2.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_9_M/37a855fc57af745a3f9ad2c7133c1e75/4506_9.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nCampina Kwark\nBijv. Magere kwark naturel\n1.\n99\n3.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_173_M/80811d06eefc41e71c2aa220413ff9f3/4507_173.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-9",
-   "sectie": "Alle Danio Romige kwark",
+   "href": "https://www.plus.nl/aanbiedingen/4507-173",
+   "sectie": "Zuivel, eieren, boter",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "1+1 gratis\nAlle Becel en Becel ProActiv Uit de koeling\nBijv. Original\n2.\n09\n4.18",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_11_M/4a5dab3c600fba2a2952da3fc5819657/4506_11.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "2 voor 2.49\nAlmhof Mousse, choco met slagroom dessert en triple\n2.\n49\n3.18 - 5.58",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_65_M/d467b65fc8cf71c1de1983878eb33c11/4507_65.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-11",
-   "sectie": "Alle Nestlé, Oreo, Toblerone en Daim Desserts",
+   "href": "https://www.plus.nl/aanbiedingen/4507-65",
+   "sectie": "Campina Kwark",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Optimel Yoghurt en drinkyoghurt\n0.\n99\n1.99 - 2.59",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_7_M/dde71a0abd778068a7ad83929d7b04bc/4506_7.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nCampina Boter\nBijv. Botergoud verse roomboter ongezouten\n3.\n39\n6.78",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_67_M/0d4dead82fca26282099a251b697ec82/4507_67.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-7",
-   "sectie": "Alle Becel en Becel ProActiv Uit de koeling",
+   "href": "https://www.plus.nl/aanbiedingen/4507-67",
+   "sectie": "Almhof Mousse, choco met slagroom dessert en triple",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nCroma en Bertolli Vloeibaar uit de koeling\nBijv. Bakken en braden vloeibaar\n3.\n74\n4.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_68_M/1ef0d0ddc02b3ec447b53a448eb779cf/4507_68.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-68",
+   "sectie": "Campina Boter",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Optimel Drinkyoghurt en yoghurt\n0.\n99\n1.99 - 2.59",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_63_M/e7593df3d490da631ecd6837de145fe8/4507_63.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-63",
+   "sectie": "Croma en Bertolli Vloeibaar uit de koeling",
    "attrs": {
     "data-container": ""
    }
   },
   {
    "tekst": "Alpro Houdbaar\n1.\n99\n2.09 - 3.69",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_10_M/1b675360aa0cd4ba368f1d45afcd751c/4506_10.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_66_M/c40e01b5f1a52f9b1140eb4db83aca45/4507_66.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-10",
-   "sectie": "Optimel Yoghurt en drinkyoghurt",
+   "href": "https://www.plus.nl/aanbiedingen/4507-66",
+   "sectie": "Optimel Drinkyoghurt en yoghurt",
    "attrs": {
     "data-container": ""
    }
@@ -603,81 +753,41 @@
    }
   },
   {
-   "tekst": "PLUS Korenlanders Rond brood\n2.\n29\n2.79",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_26_M/bfbd6e040dae8f270208c317983c994a/4506_26.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "PLUS Korenlanders Vloerbrood\n1.\n99\n2.89",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_95_M/54f61d7ed388475434215445b4b9a188/4507_95.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-26",
+   "href": "https://www.plus.nl/aanbiedingen/4507-95",
    "sectie": "Brood, gebak, bakproducten",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Korenlanders Witte- en volkoren meergranen bollen\n1.\n49\n1.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_28_M/78e0a81daa9904feedb4be11f0f6c16d/4506_28.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "50 % korting\nAlle PLUS Korenlanders Desembrood\nBijv. Desem Bruin Pompoen\n1.\n49\n2.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_99_M/b6d05b2ee038d30b98da29b4e2350079/4507_99.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-28",
-   "sectie": "PLUS Korenlanders Rond brood",
+   "href": "https://www.plus.nl/aanbiedingen/4507-99",
+   "sectie": "PLUS Korenlanders Vloerbrood",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "PLUS Peer karamel-, stoofpeerflap, stolknoop en crème brûlée croissant\n0.\n79\n0.99 - 1.39",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_171_M/8fe7e812b7e7bb2af516a5faadc3cd53/4506_171.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "5 voor 1.49\nPLUS Mini beignets\n1.\n49\n2.00",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_100_M/9b18a71a45449387ab3594f5ac12ddcd/4507_100.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-171",
-   "sectie": "PLUS Korenlanders Witte- en volkoren meergranen bollen",
+   "href": "https://www.plus.nl/aanbiedingen/4507-100",
+   "sectie": "Alle PLUS Korenlanders Desembrood",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Alle PLUS Korenlanders Stokbroden\n0.\n99\n1.29 - 2.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_31_M/03620d04f9356ed654e840942411d3bd/4506_31.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "Alle PLUS Korenlanders Halve vlaaien\n6.\n99\n7.99 - 10.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_93_M/c0dc86ee56dcbc416eb0da1e866ea503/4507_93.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-31",
-   "sectie": "PLUS Peer karamel-, stoofpeerflap, stolknoop en crème brûlée croissant",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "PLUS Baguette wit\nPer 1 st\n0.\n74\n0.75",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/662346_M/f3a7aa4d9b5b864a66d304ad2d29149a/662346.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/product/plus-baguette-wit-stuk-1-st-662346",
-   "sectie": "Alle PLUS Korenlanders Stokbroden",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "2e halve prijs\nAlle Danerolles\nBijv. Croissants\n3.\n28\n4.38",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_23_M/75a97f07819bb31f3d238b04cec3f08c/4506_23.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-23",
-   "sectie": "PLUS Baguette wit",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "PLUS Korenlanders Lekkerste appeltaart en stroopwafel appeltaart\n3.\n99\n4.99 - 5.79",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_30_M/7ba135423db7beb1a191990937669a62/4506_30.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-30",
-   "sectie": "Alle Danerolles",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "PLUS Korenlanders Stoofpeer, hazelino crème gebak en kerst tompoucen Doos 2-4 stuks\n2.\n99\n4.49 - 4.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_22_M/017aad81777a027b9d84693bfdba8469/4506_22.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-22",
-   "sectie": "PLUS Korenlanders Lekkerste appeltaart en stroopwafel appeltaart",
+   "href": "https://www.plus.nl/aanbiedingen/4507-93",
+   "sectie": "PLUS Mini beignets",
    "attrs": {
     "data-container": ""
    }
@@ -687,7 +797,7 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4456_144_M/8fa481f89510473b022e9f487c08c20f/4456_144.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4456-144",
-   "sectie": "PLUS Korenlanders Stoofpeer, hazelino crème gebak en kerst tompoucen Doos 2-4 st",
+   "sectie": "Alle PLUS Korenlanders Halve vlaaien",
    "attrs": {
     "data-container": ""
    }
@@ -723,60 +833,20 @@
    }
   },
   {
-   "tekst": "35 % korting\nHero Jam mini mix minder zoet\nPer 10 st\nt/m 20 dec\n2.\n46\n3.79",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/184915_M/39df578ee69d65221240d99bebdf26f4/184915.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Hero Jam cupjes minder zoet Doos 10 ST",
-   "href": "https://www.plus.nl/product/hero-jam-mini-mix-minder-zoet-doos-10-st-184915",
-   "sectie": "Kerst smaakt ouderwets lekker met Hero",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "35 % korting\nHero Jam Zero Aardbeien\nPer 300 g\nt/m 20 dec\n2.\n33\n3.59",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/937762_M/3d1d3b68e2b7c1aba7772a0218f14323/937762.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Hero Aardbeien Zero",
-   "href": "https://www.plus.nl/product/hero-jam-zero-aardbeien-pot-300-g-937762",
-   "sectie": "Hero Jam mini mix minder zoet",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "35 % korting\nHero Jam minder zoet bosvruchten\nPer 325 g\nt/m 20 dec\n2.\n27\n3.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/496985_M/8d644d93c59cd7f05255f8b66c2c5523/496985.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Hero Minder zoet bosvruchten Pot 325 GR",
-   "href": "https://www.plus.nl/product/hero-jam-minder-zoet-bosvruchten-pot-325-g-496985",
-   "sectie": "Hero Jam Zero Aardbeien",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "35 % korting\nHero Jam minder zoet aardbeien\nPer 325 g\nt/m 20 dec\n2.\n27\n3.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/496981_M/1f34370c33606cb46826f35edede8d69/496981.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Hero Minder zoet aardbeien Pot 325 GR",
-   "href": "https://www.plus.nl/product/hero-jam-minder-zoet-aardbeien-pot-325-g-496981",
-   "sectie": "Hero Jam minder zoet bosvruchten",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "35 % korting\nAlle A-merk Zoet broodbeleg en pindakaas\nBijv. Extra jam aardbei\n2.\n20\n3.39",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_95_M/3aae8ae14c8c216d1cbe9d9b50d055f2/4506_95.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_11_M/be388f5d3d422a94c2754f34d9f2e248/4507_11.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-95",
+   "href": "https://www.plus.nl/aanbiedingen/4507-11",
    "sectie": "Broodbeleg, ontbijtgranen",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2e halve prijs\nAlle Quaker Oats\nBijv. Havermout\n2.\n77\n3.70",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_97_M/13c21cf5b70182f2f05a68b84444aafc/4506_97.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "Alle Kellogg's Ontbijtgranen\n2.\n79\n3.19 - 4.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_12_M/5b1a7a0aa3bb73a2de089fb7cf99ade7/4507_12.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-97",
+   "href": "https://www.plus.nl/aanbiedingen/4507-12",
    "sectie": "Alle A-merk Zoet broodbeleg en pindakaas",
    "attrs": {
     "data-container": ""
@@ -786,18 +856,8 @@
    "tekst": "3 voor 4.99\nAlle Wasa\n4.\n99\n5.25 - 14.07",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-96",
-   "sectie": "Alle Quaker Oats",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nZonnatura Ontbijtgranen\nBijv. ZNT Muesli Rood Fruit\n2.\n46\n3.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_75_M/b769f0eeaa71ec0cbbc124e259409e50/4506_75.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-75",
-   "sectie": "Alle Wasa",
+   "href": "https://www.plus.nl/aanbiedingen/4507-10",
+   "sectie": "Alle Kellogg's Ontbijtgranen",
    "attrs": {
     "data-container": ""
    }
@@ -807,287 +867,237 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_186_M/c1d602d8619eb7e9391a6608d59fe6e9/4457_186.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-186",
-   "sectie": "Zonnatura Ontbijtgranen",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "3 voor 4.99\nCoca-Cola Original taste\nPer 1500 ml\nt/m 20 dec\n2.\n49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/991673_M/5707a550ed6f58ec11b55e668d126c11/991673.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "CocaCola Regular per fles 1500 l",
-   "href": "https://www.plus.nl/product/coca-cola-original-taste-fles-1500-ml-991673",
-   "sectie": "Haal de magie van kerst in huis!",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "3 voor 4.99\nCoca-Cola Zero sugar\nPer 1500 ml\nt/m 20 dec\n2.\n49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/837291_M/7a05dff52f4af1206f0e61dc1ed9142f/837291.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "CocaCola Zero per fles 150 l",
-   "href": "https://www.plus.nl/product/coca-cola-zero-sugar-fles-1500-ml-837291",
-   "sectie": "Coca-Cola Original taste",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "3 voor 4.99\nCoca-Cola Zero sugar zero cafeine\nPer 1500 ml\nt/m 20 dec\n2.\n69",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/736934_M/be136f557c1a3b53f195a52c08725f97/736934.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "CocaCola Zero cafeinevrij per fles 150 cl",
-   "href": "https://www.plus.nl/product/coca-cola-zero-sugar-zero-cafeine-fles-1500-ml-736934",
-   "sectie": "Coca-Cola Zero sugar",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "3 voor 4.99\nCoca-Cola Creamy Vanilla\nPer 1500 ml\nt/m 20 dec\n2.\n99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/622413_M/c8ab86ab1d10cbcdacff43b34996bf33/622413.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Coca-Cola Creamy Vanilla",
-   "href": "https://www.plus.nl/product/coca-cola-creamy-vanilla-fles-1500-ml-622413",
-   "sectie": "Coca-Cola Zero sugar zero cafeine",
+   "sectie": "Alle Wasa",
    "attrs": {
     "data-container": ""
    }
   },
   {
    "tekst": "3 voor 4.99\nCoca-Cola\n4.\n99\n7.47 - 8.97",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_103_M/bc09e3d7cace7b0cb1300fafc54fb060/4506_103.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_46_M/710f52605fe6334f71eab84926d4b271/4507_46.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-103",
+   "href": "https://www.plus.nl/aanbiedingen/4507-46",
    "sectie": "Frisdrank, siropen, water, sappen",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2 voor 0.99\nPepsi, Rivella en Royal Club\n0.\n99\n1.78 - 2.38",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_102_M/fe54127edb5df2da71603a00c57f2676/4506_102.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-102",
-   "sectie": "Coca-Cola",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "Coca-Cola\n3.\n49\n4.59 - 5.19",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_105_M/f62af1f742bf76faeb632eed6fb3806f/4506_105.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-105",
-   "sectie": "Pepsi, Rivella en Royal Club",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "Hero Cassis en cherry\n1.\n89\n2.69 - 2.85",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_66_M/b10cdba7c273526997d6dff01759b445/4506_66.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_41_M/bf39f91554dc37714a0dee355c01d123/4507_41.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-66",
+   "href": "https://www.plus.nl/aanbiedingen/4507-41",
    "sectie": "Coca-Cola",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Capri-Sun, Arizona en Oasis\n0.\n99\n1.49 - 2.19",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_68_M/e209d59025e66b1f5fe1884681cba569/4506_68.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "San Pellegrino en Solan de Cabras\n0.\n99\n1.19 - 1.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_47_M/b7848ef8082a23448bc334dad0f0d55e/4507_47.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-68",
+   "href": "https://www.plus.nl/aanbiedingen/4507-47",
    "sectie": "Hero Cassis en cherry",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2 voor 5.99\nKarvan Cévitam\n5.\n99\n8.38 - 8.58",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/26aOs1fv2z2zoGeM5jfKFn/0194ab25844de983cd83e76039605054/PLUS_Glazen-2025_APP_2-Zegels_Retina.png?h=50",
+   "tekst": "Capri-Sun, Arizona en Oasis\n0.\n99\n1.49 - 2.19",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_42_M/45970ab4f8ea86e072158e0e25c229c4/4507_42.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-67",
+   "href": "https://www.plus.nl/aanbiedingen/4507-42",
+   "sectie": "San Pellegrino en Solan de Cabras",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "2 voor 3.99\nDubbelfrisss en Appelsientje\n3.\n99\n4.78 - 7.18",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-45",
    "sectie": "Capri-Sun, Arizona en Oasis",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2 voor 2.99\nWicky mini's\n2.\n99\n4.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_104_M/cf09ab9ef23e3ab30a7f0aed9dbfda01/4506_104.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "L'Or Lungo profondo voordeelpak koffiecups\nPer 20 st\nt/m 26 dec\n4.\n99\n8.19",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/255289_M/06728461195810123b1fdbb91a8036a4/255289.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "LOr Espresso capsules lungo profondo Doos 20 ST",
+   "href": "https://www.plus.nl/product/l-or-lungo-profondo-voordeelpak-koffiecups-doos-20-st-255289",
+   "sectie": "Prikkel je zintuigen deze kerst",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "L'Or Lungo elegante voordeelpak koffiecups\nPer 20 st\nt/m 26 dec\n4.\n99\n8.19",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/255287_M/a765153603842b57649ae0787d84b5c7/255287.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "LOr Espresso capsules lungo elegante Doos 20 ST",
+   "href": "https://www.plus.nl/product/l-or-lungo-elegante-voordeelpak-koffiecups-doos-20-st-255287",
+   "sectie": "L'Or Lungo profondo voordeelpak koffiecups",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "L'Or Lungo estremo voordeelpak koffiecups\nPer 20 st\nt/m 26 dec\n4.\n99\n8.19",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/596816_M/9b7bc31bf0700f6e209f231a7808d37f/596816.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "LOr Espresso capsules lungo estremo Doos 20 ST",
+   "href": "https://www.plus.nl/product/l-or-lungo-estremo-voordeelpak-koffiecups-doos-20-st-596816",
+   "sectie": "L'Or Lungo elegante voordeelpak koffiecups",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "L'Or Ristretto voordeelpak koffiecups\nPer 20 st\nt/m 26 dec\n4.\n99\n8.19",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/255285_M/a9242db41269744aa395a102021285e9/255285.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "LOr Espresso capsules ristretto Doos 20 ST",
+   "href": "https://www.plus.nl/product/l-or-ristretto-voordeelpak-koffiecups-doos-20-st-255285",
+   "sectie": "L'Or Lungo estremo voordeelpak koffiecups",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "PLUS Snelfilterkoffie\n2.\n99\n4.49 - 4.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_6_M/d6441fc67a7645816f06168e77078872/4507_6.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-104",
-   "sectie": "Karvan Cévitam",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nSmirnoff Crush Lemon & Lime\nPer 440 ml\nt/m 20 dec\n2.\n69\n3.59",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/820380_M/77d5b7fa350efb1ca52279ebcfcfbd25/820380.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Smirnoff Crush Lemon & Lime",
-   "href": "https://www.plus.nl/product/smirnoff-crush-lemon-lime-blik-440-ml-820380",
-   "sectie": "Bigger can. Bigger Flavour.",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nSmirnoff Crush Mango & Peach\nPer 440 ml\nt/m 20 dec\n2.\n69\n3.59",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/820376_M/18dfbd7939e7b7760e9557511a3926c4/820376.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Smirnoff Crush Mango & Peach",
-   "href": "https://www.plus.nl/product/smirnoff-crush-mango-peach-blik-440-ml-820376",
-   "sectie": "Smirnoff Crush Lemon & Lime",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nSmirnoff Ice Raspberry\nPer 250 ml\nt/m 20 dec\n1.\n72\n2.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/749162_M/f53b81c5afc2750a476ac85b2f2cb1e7/749162.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Smirnoff Ice Raspberry",
-   "href": "https://www.plus.nl/product/smirnoff-ice-raspberry-blik-250-ml-749162",
-   "sectie": "Smirnoff Crush Mango & Peach",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nSmirnoff Ice\nPer 700 ml\nt/m 20 dec\n3.\n14\n4.19",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/637594_M/dfda52810aa7bd909babd8bbaf8a4e51/637594.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Smirnoff Ice per fles 700 ml",
-   "href": "https://www.plus.nl/product/smirnoff-ice-fles-700-ml-637594",
-   "sectie": "Smirnoff Ice Raspberry",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "L'Or Koffiecups Nespresso compatible\n4.\n99\n7.79 - 8.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/Mtj0tTA8AqQR77asRZRXA/2cf945689f51e77976f5aab434d9c33f/PLUS_Droombuurtje_wk48_APP_1-Zegel_Retina.png?h=50",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-82",
+   "href": "https://www.plus.nl/aanbiedingen/4507-6",
    "sectie": "Koffie, thee",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2 voor 7.99\nNescafé en Starbucks Dolce Gusto koffiecups\n7.\n99\n10.98 - 12.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_84_M/5f3c865783431631690f544c1c17a1e7/4506_84.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "L'Or Koffiecups nespresso compatible\n4.\n99\n7.79 - 8.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_3_M/6d2a4d306ec34941cb70ff2774f64231/4507_3.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-84",
-   "sectie": "L'Or Koffiecups Nespresso compatible",
+   "href": "https://www.plus.nl/aanbiedingen/4507-3",
+   "sectie": "PLUS Snelfilterkoffie",
    "attrs": {
     "data-container": ""
    }
   },
   {
    "tekst": "1+1 gratis\nClipper Thee\nBijv. Rooibos & Orange\n3.\n79\n7.58",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_83_M/e2712e3703b53d077cc3b77148e2f9f6/4506_83.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_2_M/298064cee92fe31ff3095e65e854c493/4507_2.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-83",
-   "sectie": "Nescafé en Starbucks Dolce Gusto koffiecups",
+   "href": "https://www.plus.nl/aanbiedingen/4507-2",
+   "sectie": "L'Or Koffiecups nespresso compatible",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nHeineken Premium pilsener bier blik\nPer 1980 ml\nt/m 20 dec\n4.\n99\n6.65",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/239343_M/ff8fecf2520c3d8af9ccbdb18aa57b8c/239343.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nHertog Jan 0.0 Alcoholvrij bier\nPer 7200 ml\nt/m 26 dec\n15.\n74\n20.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/276836_M/a81c08e096122c88a9f5ad32ea756b05/276836.png?w=96&h=96&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/product/heineken-premium-pilsener-bier-blik-set-1980-ml-239343",
-   "sectie": "Bestel verfrissend Heineken bier bij jou thuis",
+   "href": "https://www.plus.nl/product/hertog-jan-0-0-alcoholvrij-bier-krat-7200-ml-276836",
+   "sectie": "Geniet van de lekkerste (0.0) bieren",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nHeineken Premium pilsener bier blik\nPer 3000 ml\nt/m 20 dec\n6.\n59\n8.79",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/239346_M/156bc9d0c613271df989e92f3511a0b7/239346.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/product/heineken-premium-pilsener-bier-blik-set-3000-ml-239346",
-   "sectie": "Heineken Premium pilsener bier blik",
+   "tekst": "25 % korting\nHertog Jan Pilsener\nPer 7200 ml\nt/m 26 dec\n16.\n49\n21.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/80019_M/8ec7876d8a24c058b8d8d2872b7afa86/80019.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "Hertog Jan Pilsener uit krat per fles 30 cl",
+   "href": "https://www.plus.nl/product/hertog-jan-pilsener-krat-7200-ml-80019",
+   "sectie": "Hertog Jan 0.0 Alcoholvrij bier",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nHeineken Premium pilsener bier fles\nPer 1500 ml\nt/m 20 dec\n5.\n99\n7.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/827934_M/a27e5017757badf00691a677509e75da/827934.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "Heineken Twisterpack per fles 25 cl",
-   "href": "https://www.plus.nl/product/heineken-premium-pilsener-bier-fles-set-1500-ml-827934",
-   "sectie": "Heineken Premium pilsener bier blik",
+   "tekst": "25 % korting\nLeffe Blond Belgisch abdijbier 0.0%\nPer 1800 ml\nt/m 26 dec\n5.\n62\n7.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/922233_M/9014a37f26dd1235d3bb0446ea4c34a9/922233.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "Leffe Blond 0.0 Fles 180 CL",
+   "href": "https://www.plus.nl/product/leffe-blond-belgisch-abdijbier-0-0-set-1800-ml-922233",
+   "sectie": "Hertog Jan Pilsener",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nHeineken Premium pilsener bier blik\nPer 330 ml\nt/m 20 dec\n0.\n88\n1.17",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/239342_M/7de2b840c4d417fa8870d49b55d80d53/239342.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/product/heineken-premium-pilsener-bier-blik-blik-330-ml-239342",
-   "sectie": "Heineken Premium pilsener bier fles",
+   "tekst": "25 % korting\nTripel Karmeliet 0.4%\nPer 1320 ml\nt/m 26 dec\n6.\n74\n8.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/819070_M/22f9eabe312cebb360fe30c4e5164840/819070.png?w=96&h=96&fit=pad&fm=webp&q=85",
+   "alt": "Tripel Karmeliet 0.4%",
+   "href": "https://www.plus.nl/product/tripel-karmeliet-0-4-set-1320-ml-819070",
+   "sectie": "Leffe Blond Belgisch abdijbier 0.0%",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nGrolsch, Amstel, Warsteiner en Alfa Pils\nBijv. Premium pilsner bier fles\n15.\n00\n19.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_54_M/b25ec78ce15fd16f540f72a5aa84a49a/4506_54.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nHertog Jan Pils en 0.0%, Bavaria en Stella Artois Pils\nBijv. Pilsener\n16.\n50\n21.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_17_M/6e2004a007ef2ed397a467ebc07b4398/4507_17.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-54",
+   "href": "https://www.plus.nl/aanbiedingen/4507-17",
    "sectie": "Bier",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nHeineken, Grolsch en Amstel Pils en 0.0%\nBijv. Premium pilsener bier blik\n4.\n99\n6.65",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_55_M/fb5506c913f441446be5807495549d60/4506_55.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nHertog Jan Pils en 0.0% en Brand en Veltins Pils\nBijv. Traditioneel pilsener\n5.\n70\n7.59",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_18_M/ccec8eeb524bc4e09d96e63742306ba2/4507_18.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-55",
-   "sectie": "Grolsch, Amstel, Warsteiner en Alfa Pils",
+   "href": "https://www.plus.nl/aanbiedingen/4507-18",
+   "sectie": "Hertog Jan Pils en 0.0%, Bavaria en Stella Artois Pils",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nAffligem, Texels en Brewdog\nBijv. Skuumkoppe bier fles\n7.\n50\n9.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_56_M/d159f9a3dc3dbb384ff72828c90d89a3/4506_56.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nLeffe, Duvel en Tripel Karmeliet\nBijv. Blond Belgisch abdijbier\n6.\n60\n8.79",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_19_M/846ada4673355be3fe423f14ad1bdc64/4507_19.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-56",
-   "sectie": "Heineken, Grolsch en Amstel Pils en 0.0%",
+   "href": "https://www.plus.nl/aanbiedingen/4507-19",
+   "sectie": "Hertog Jan Pils en 0.0% en Brand en Veltins Pils",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nHertog Jan Speciaalbier, Jopen en Brugse\nBijv. Herfstbok bier\n6.\n75\n8.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_57_M/1c32ad8989ad0e76c5bd907199b0701c/4506_57.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nLiefmans, Corona en Uiltje\nBijv. Fruitesse\n5.\n25\n6.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_16_M/9eb324cd66b381c3cda3a64ba24b1659/4507_16.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-57",
-   "sectie": "Affligem, Texels en Brewdog",
+   "href": "https://www.plus.nl/aanbiedingen/4507-16",
+   "sectie": "Leffe, Duvel en Tripel Karmeliet",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nCorvezzo Magnum Prosecco Biologisch DOC\nPer 1500 ml\n12.\n99\n17.32",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/454195_M/6b3f9bdadb7e85095bd02149b8953e5a/454195.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Corvezzo Biologische Prosecco DOC magnum",
-   "href": "https://www.plus.nl/product/corvezzo-magnum-prosecco-biologisch-doc-fles-1500-ml-454195",
+   "tekst": "1+1 gratis\nAlle Heineken, Amstel, Affligem, Brand en Desperados 0.0%\nBijv. Radler citroen 0.0%\n5.\n79\n11.58",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_20_M/f1b97386ffe934c4ef0b1e8d80aed12f/4507_20.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-20",
+   "sectie": "Liefmans, Corona en Uiltje",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Heritage de Chasse Haut Medoc\nPer 750 ml\n9.\n99\n13.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183900_M/dc60d1a2978b61aca126bc695be1017e/183900.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Heritage de Chasse Haut Medoc",
+   "href": "https://www.plus.nl/product/heritage-de-chasse-haut-medoc-fles-750-ml-183900",
    "sectie": "Wijn, aperitieven",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Gato Negro\n3.\n99\n5.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_64_M/44ca6b71b5222954423a93a109559add/4506_64.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-64",
-   "sectie": "Corvezzo Magnum Prosecco Biologisch DOC",
+   "tekst": "Colò Primitivo Puglia IGP velvet\nPer 750 ml\n8.\n99\n11.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183903_M/ebed1b433b680344905262c26ffbb4e4/183903.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Colò Primitivo Puglia IGP velvet",
+   "href": "https://www.plus.nl/product/colo-primitivo-puglia-igp-velvet-fles-750-ml-183903",
+   "sectie": "Heritage de Chasse Haut Medoc",
    "attrs": {
     "data-container": ""
    }
@@ -1097,67 +1107,57 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/381052_M/2d6292264c347cac9f295f25d3fbf008/381052.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/product/fritz-frieda-dac-gruner-veltliner-fles-750-ml-381052",
-   "sectie": "Gato Negro",
+   "sectie": "Colò Primitivo Puglia IGP velvet",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Plaimont l'Art d'Être Ensemble Rouge en blanc\n7.\n49\n9.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_60_M/dd7e68dc5e58a2f20bc30afea84250f6/4506_60.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-60",
+   "tekst": "25 % korting\nCorvezzo Magnum Prosecco Biologisch DOC\nPer 1500 ml\n12.\n99\n17.32",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/454195_M/6b3f9bdadb7e85095bd02149b8953e5a/454195.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Corvezzo Biologische Prosecco DOC magnum",
+   "href": "https://www.plus.nl/product/corvezzo-magnum-prosecco-biologisch-doc-fles-1500-ml-454195",
    "sectie": "Fritz & Frieda DAC Grüner Veltliner",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Gallo en Barefoot\n5.\n29\n6.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_59_M/6f740360d3768f0af9ddc5b7635f3bce/4506_59.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "El Descanso Reserva\n4.\n99\n6.65",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_39_M/4e84440cd3fc2349c594e5aca174b4b5/4507_39.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-59",
-   "sectie": "Plaimont l'Art d'Être Ensemble Rouge en blanc",
+   "href": "https://www.plus.nl/aanbiedingen/4507-39",
+   "sectie": "Corvezzo Magnum Prosecco Biologisch DOC",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nNéphalia 0.0% en Maison Castel\nBijv. Grande Réserve Chardonnay\n4.\n99\n6.65",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_65_M/a3c977f08e194b78fd642ad24a7daa45/4506_65.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "Andrés Alonso Garnacha & Syrah\nPer 750 ml\n6.\n99\n8.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/780517_M/edf7b4b2b87ed702a7deb5ddd2228219/780517.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-65",
-   "sectie": "Gallo en Barefoot",
+   "href": "https://www.plus.nl/product/andres-alonso-garnacha-syrah-fles-750-ml-780517",
+   "sectie": "El Descanso Reserva",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nZwarte Kip Advocaat, Tokkelroom en Boerenjongens\nBijv. Advocaat\n4.\n87\n6.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_63_M/f77d31e9754562f1892f13e290da9472/4506_63.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "Gato Negro\n3.\n99\n5.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_30_M/72edb5d2243a7d9a591eeb3e7327d391/4507_30.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-63",
-   "sectie": "Néphalia 0.0% en Maison Castel",
+   "href": "https://www.plus.nl/aanbiedingen/4507-30",
+   "sectie": "Andrés Alonso Garnacha & Syrah",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "25 % korting\nAlle Premixen\nBijv. Razz & Up\n1.\n80\n2.39",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_117_M/84f760d95284a2b29b6acc35b271930e/4506_117.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-117",
-   "sectie": "Zwarte Kip Advocaat, Tokkelroom en Boerenjongens",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nOffley Port\nBijv. Port Ruby\n6.\n75\n8.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_62_M/05ee33b2c60875cb6a89473f65af95dd/4506_62.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-62",
-   "sectie": "Alle Premixen",
+   "tekst": "Villa Belvedere Amarone della Valpolicella DOCG\nPer 750 ml\n9.\n99\n13.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/598079_M/b3dae2495c4e2f274375ad2b8b2348dd/598079.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Villa Belvedere Amarone della Valpolicella DOCG",
+   "href": "https://www.plus.nl/product/villa-belvedere-amarone-della-valpolicella-docg-fles-750-ml-598079",
+   "sectie": "Gato Negro",
    "attrs": {
     "data-container": ""
    }
@@ -1167,7 +1167,97 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_175_M/b93e610bfa8193bbd8fb1c0229f65b2a/4457_175.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-175",
-   "sectie": "Offley Port",
+   "sectie": "Villa Belvedere Amarone della Valpolicella DOCG",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Patriarche Prestige Pinot Noir\nPer 750 ml\n4.\n99\n6.65",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/366132_M/553ae785d4e345a5cf7b5ffd9578b920/366132.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Patriarche Prestige Pinot Noir",
+   "href": "https://www.plus.nl/product/patriarche-prestige-pinot-noir-fles-750-ml-366132",
+   "sectie": "Wijn van de maand December Chateau de l'Horte Reservé Spéciale",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Plaimont l'Art d'Être Ensemble Rouge en Blanc\n7.\n49\n9.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_28_M/413bbf11f00d95a8e6b7b3291c692842/4507_28.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-28",
+   "sectie": "Patriarche Prestige Pinot Noir",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Marqués de Cáceres Reserva Rioja DOC\nPer 750 ml\n9.\n99\n13.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/648215_M/2aaa3849f51835a2f530c66cfa046795/648215.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/product/marques-de-caceres-reserva-rioja-doc-fles-750-ml-648215",
+   "sectie": "Plaimont l'Art d'Être Ensemble Rouge en Blanc",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Marqués de Cáceres Rioja Crianza DOCa\nPer 750 ml\n6.\n99\n8.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/842096_M/9705d262916fccc9f604f1d789b33ee8/842096.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/product/marques-de-caceres-rioja-crianza-doca-fles-750-ml-842096",
+   "sectie": "Marqués de Cáceres Reserva Rioja DOC",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Les Etoiles de Doisy Sauternes\nPer 375 ml\n13.\n49\n17.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183897_M/8f1a813027f44e1fe1a2bb8971a3a929/183897.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Les Etoiles de Doisy Sauternes",
+   "href": "https://www.plus.nl/product/les-etoiles-de-doisy-sauternes-fles-375-ml-183897",
+   "sectie": "Marqués de Cáceres Rioja Crianza DOCa",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nItaliaanse wijnen\nBijv. Rosso Puglia\n4.\n87\n6.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_25_M/a05c204784e2ae42d7957b1aa481b031/4507_25.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-25",
+   "sectie": "Les Etoiles de Doisy Sauternes",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nPLUS Premium selectie\nBijv. DAC Grüner Veltliner\n5.\n99\n7.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_32_M/f10197583f54935bcdd5ae85505421c0/4507_32.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-32",
+   "sectie": "Italiaanse wijnen",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Gallo en Barefoot\n5.\n29\n6.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_38_M/9344a1221bd58148815285cc74138d09/4507_38.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-38",
+   "sectie": "PLUS Premium selectie",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Andrés Alonso Verdejo Albillo\nPer 750 ml\n6.\n99\n8.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/960262_M/aec4c61e5dd05494e4bc2702753a1ced/960262.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/product/andres-alonso-verdejo-albillo-fles-750-ml-960262",
+   "sectie": "Gallo en Barefoot",
    "attrs": {
     "data-container": ""
    }
@@ -1177,136 +1267,166 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_176_M/a8fffef065f43f849505f77d6f8c3d93/4457_176.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-176",
-   "sectie": "Wijn van de maand December Chateau de l'Horte Reservé Spéciale",
+   "sectie": "Andrés Alonso Verdejo Albillo",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Patriarche Prestige Chardonnay\nPer 750 ml\n4.\n99\n6.65",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/704963_M/e1f7207d6ee59383001407d2369258d1/704963.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Patriarche Prestige Chardonnay",
+   "href": "https://www.plus.nl/product/patriarche-prestige-chardonnay-fles-750-ml-704963",
+   "sectie": "Wijn top 5 December",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Chateau de l'Horte Blanquette de Limoux brut\nPer 750 ml\n8.\n99\n11.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/183906_M/10d6e76c036d2e3200bcbc8630321f98/183906.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Chateau de l'Horte Blanquette de Limoux brut",
+   "href": "https://www.plus.nl/product/chateau-de-l-horte-blanquette-de-limoux-brut-fles-750-ml-183906",
+   "sectie": "Patriarche Prestige Chardonnay",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nBarone Montalto en Viaggio Alcoholvrij\nBijv. Passivento Bianco 0%\n5.\n24\n6.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_31_M/d4e003114e7411bd3f197bab57774981/4507_31.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-31",
+   "sectie": "Chateau de l'Horte Blanquette de Limoux brut",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nZwarte Kip Advocaat, Delica Tokkelroom en Eliterna Boerenjongens\nBijv. Advocaat\n4.\n87\n6.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_29_M/79b9fcf598238b107eeb9b6865dd1314/4507_29.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-29",
+   "sectie": "Barone Montalto en Viaggio Alcoholvrij",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nAlle Premixen\nBijv. Razz & Up\n1.\n87\n2.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_170_M/249d820710569bd0720b9d3f62d7eb87/4507_170.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-170",
+   "sectie": "Zwarte Kip Advocaat, Delica Tokkelroom en Eliterna Boerenjongens",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nOffley Port\nBijv. Port Ruby\n6.\n75\n8.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_27_M/8aceec16fad111c3a1536485e29298ae/4507_27.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-27",
+   "sectie": "Alle Premixen",
    "attrs": {
     "data-container": ""
    }
   },
   {
    "tekst": "1+1 gratis\nAlle La Molisana\nBijv. Spaghetti no 15\n2.\n39\n4.78",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_100_M/e39334d27e41dc89d179eea76e0c4152/4506_100.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_15_M/4d92ef76c117847f0b3ef9baded43058/4507_15.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-100",
+   "href": "https://www.plus.nl/aanbiedingen/4507-15",
    "sectie": "Pasta, rijst, wereldkeukens",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Heinz Basis tomaten producten\n0.\n99\n1.29 - 2.35",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_98_M/709933b0cfb702fa815fedec2e8ab86b/4506_98.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "2 voor 2.99\nAlle Honig Mix voor maaltijd\n2.\n99\n3.78 - 3.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_14_M/4f0e3cb2468e509e4066a31baba5763f/4507_14.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-98",
+   "href": "https://www.plus.nl/aanbiedingen/4507-14",
    "sectie": "Alle La Molisana",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2e halve prijs\nAlle Patak's, Itsu en Koh Thai\nBijv. Naan knoflook en kruiden\n4.\n48\n5.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_99_M/552cb34789af4df833bcf26dd764a419/4506_99.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nAlle Calvé en Hellmann's Mayonaise, party-en snacksauzen\nBijv. Saus whisky cocktail\n2.\n99\n5.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_133_M/9f79c2597a2a85c6ee13b28a472d5063/4507_133.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-99",
-   "sectie": "Heinz Basis tomaten producten",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "1+1 gratis\nAlle Calvé en Hellmann's Mayonaise,  party- en snacksauzen\nBijv. Saus whisky cocktail\n2.\n99\n5.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_123_M/1dd7d92e66ee518d3fea171f287adb7a/4506_123.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-123",
+   "href": "https://www.plus.nl/aanbiedingen/4507-133",
    "sectie": "Sauzen, soepen, conserven, smaakmakers",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "1+1 gratis\nAlle Unox Soep in zak\nBijv. Soep in zak Tomaat Creme Masc\n3.\n49\n6.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/Mtj0tTA8AqQR77asRZRXA/2cf945689f51e77976f5aab434d9c33f/PLUS_Droombuurtje_wk48_APP_1-Zegel_Retina.png?h=50",
+   "tekst": "2 voor 2.99\nAlle Spagheroni en Honig pasta\n2.\n99\n3.58 - 5.58",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_13_M/d6e89eae30ada85cb99458c28453db67/4507_13.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-120",
-   "sectie": "Alle Calvé en Hellmann's Mayonaise,  party- en snacksauzen",
+   "href": "https://www.plus.nl/aanbiedingen/4507-13",
+   "sectie": "Alle Calvé en Hellmann's Mayonaise, party-en snacksauzen",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2 voor 2.99\nAlle Honig Soepen\n2.\n99\n3.58 - 3.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_118_M/0b252a82bf05b716144251981a841997/4506_118.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nAlle Unox Soep in zak\nBijv. Soep in zak Tomaat Creme Masc\n3.\n49\n6.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_132_M/77e08a62cf15f8fa0795e3351fb1badd/4507_132.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-118",
+   "href": "https://www.plus.nl/aanbiedingen/4507-132",
+   "sectie": "Alle Spagheroni en Honig pasta",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Del Monte Ananas, perzik en fruitcocktail\n2.\n49\n3.19 - 3.65",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_1_M/0988ffef0f94134fed668758f2df14e6/4507_1.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-1",
    "sectie": "Alle Unox Soep in zak",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2e halve prijs\nAlle Maggi\nBijv. Jus naturel\n1.\n18\n1.58",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_124_M/81b7943f62d08dc2a9fc312d73c4fe6f/4506_124.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "30 % korting\nAlle Fishtales Tonijn en ansjovis\nBijv. Skipjack tonijn in water MSC\n2.\n65\n3.79",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_135_M/42967fb64cb7a5b4b2e6a1e5fe8f20aa/4507_135.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-124",
-   "sectie": "Alle Honig Soepen",
+   "href": "https://www.plus.nl/aanbiedingen/4507-135",
+   "sectie": "Del Monte Ananas, perzik en fruitcocktail",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2+1 gratis\nHak Groenteconserven\nBijv. Appelmoes extra kwaliteit\n4.\n58\n6.87",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_85_M/2e2fd424c93df18980b8f00696c63310/4506_85.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "Diamant Frituurvet en -olie\n9.\n99\n12.69 - 13.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_4_M/0734d8cbdb20f2385d19c7988cfcd321/4507_4.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-85",
-   "sectie": "Alle Maggi",
+   "href": "https://www.plus.nl/aanbiedingen/4507-4",
+   "sectie": "Alle Fishtales Tonijn en ansjovis",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Del Monte Ananasschijven, fruitcocktail en halve perziken\n2.\n49\n3.19 - 3.65",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_86_M/4683b8e61a522b32740452396846e6f4/4506_86.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "25 % korting\nAarts Peren en asperges\nBijv. Gestoofde peertjes\n2.\n46\n3.29",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_177_M/866f874d4d44eaab072012779f8b5c5b/4507_177.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-86",
-   "sectie": "Hak Groenteconserven",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "2 voor 5.99\nAlle Stegeman Droge worst\n5.\n99\n7.18 - 8.90",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_122_M/88b0303f6523f5ac7be9a53b23899fea/4506_122.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-122",
-   "sectie": "Del Monte Ananasschijven, fruitcocktail en halve perziken",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "Alle PLUS Ragout\n1.\n39\n1.49 - 1.79",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_119_M/c059517ba4eb0e95246dfa07d7733634/4506_119.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-119",
-   "sectie": "Alle Stegeman Droge worst",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nAlle Monini en Ponti Olijfolie en azijn\nBijv. Glassa al aceto di balsamico di Modena\n2.\n99\n3.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_87_M/129584d8b000ff31c52ab8d30532c1be/4506_87.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-87",
-   "sectie": "Alle PLUS Ragout",
+   "href": "https://www.plus.nl/aanbiedingen/4507-177",
+   "sectie": "Diamant Frituurvet en -olie",
    "attrs": {
     "data-container": ""
    }
   },
   {
    "tekst": "2 voor 2.99\nVerkade Originals\n2.\n99\n3.58 - 4.58",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_91_M/35c74ae83d5423967d812e22465a7595/4506_91.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/3zyJVvRY0QvwnpsUiMB6at/1f12dc1e31e4598c2105975d61e2873a/PLUS_Glazen-2025_APP_1-Zegel_Retina.png?h=50",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-91",
+   "href": "https://www.plus.nl/aanbiedingen/4507-7",
    "sectie": "Koek, snoep, chocolade, tussendoortjes",
    "attrs": {
     "data-container": ""
@@ -1314,9 +1434,9 @@
   },
   {
    "tekst": "Alle Côte D'or\n3.\n49\n3.89 - 6.25",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_90_M/85483defc1c05a8f9814bf2b84ad9dd9/4506_90.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_8_M/2f77bf4387031d57359fe863381d7bcc/4507_8.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-90",
+   "href": "https://www.plus.nl/aanbiedingen/4507-8",
    "sectie": "Verkade Originals",
    "attrs": {
     "data-container": ""
@@ -1324,70 +1444,90 @@
   },
   {
    "tekst": "Alle Lonka\n1.\n79\n2.29 - 2.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_89_M/8ab8e8168907b1ca6e17a7a502a0cca2/4506_89.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_9_M/2b036bead259046a0f2631424cdd159d/4507_9.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-89",
+   "href": "https://www.plus.nl/aanbiedingen/4507-9",
    "sectie": "Alle Côte D'or",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Mentos Pepermunt, Dropmunt en Fruitballen\n1.\n99\n2.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_88_M/7bbabe7d8eec2181ac1c715d7aea7dda/4506_88.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "2 voor 3.99\nLay's Sensations en Oven Baked\n3.\n99\n4.58 - 5.18",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_22_M/8cfb643092987182a282bd18f78d1d90/4507_22.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-88",
-   "sectie": "Alle Lonka",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nPoppies Macarons\nPer 72 g\n2.\n02\n2.69",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/400211_M/0387ffd2c5c68414c17b994a44cef9c0/400211.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Poppies Macarons",
-   "href": "https://www.plus.nl/product/poppies-macarons-doos-72-g-400211",
-   "sectie": "Mentos Pepermunt, Dropmunt en Fruitballen",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "2 voor 4.49\nLay's, Cheetos en Doritos Partypacks\n4.\n49\n5.78 - 5.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/26aOs1fv2z2zoGeM5jfKFn/0194ab25844de983cd83e76039605054/PLUS_Glazen-2025_APP_2-Zegels_Retina.png?h=50",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-58",
+   "href": "https://www.plus.nl/aanbiedingen/4507-22",
    "sectie": "Borrel, chips, noten, snacks",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2+1 gratis\nPLUS Noten cups\nBijv. Pinda's Extra Groot (gez)\n5.\n20\n7.80",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_46_M/c6b6ea9fdef5f820bc81c714499814e2/4506_46.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "2 voor 4.69\nLay's, Cheetos en Doritos Partypacks\n4.\n69\n5.78 - 5.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_21_M/6b664762bbf18cd04fd0a4e109a48944/4507_21.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-46",
+   "href": "https://www.plus.nl/aanbiedingen/4507-21",
+   "sectie": "Lay's Sensations en Oven Baked",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "2 voor 2.99\nChio Heartbreakers, pom-bär en mixplosions\n2.\n99\n3.78 - 3.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_23_M/9186e525bff2e076f98efe9e97ccd0ba/4507_23.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-23",
    "sectie": "Lay's, Cheetos en Doritos Partypacks",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Lu Minicrackers\n1.\n79\n2.19 - 2.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_101_M/3fb37d78924cb50281d7e33d089cb247/4506_101.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "2 voor 2.99\nMaretti Bruschette en Elephant Pretzels\nBijv. Bruschette Knoflook \n2.\n99\n4.58",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_44_M/68950ce5b5fd0743c156e566467e9d12/4507_44.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-101",
-   "sectie": "PLUS Noten cups",
+   "href": "https://www.plus.nl/aanbiedingen/4507-44",
+   "sectie": "Chio Heartbreakers, pom-bär en mixplosions",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2 voor 2.99\nHaust party\n2.\n99\n3.78",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_69_M/d2fd2d2d21e3f57e025eb2720668c376/4506_69.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "2+1 gratis\nAlle PLUS Noten cups\nBijv. Pinda's Extra Groot (gez)\n5.\n20\n7.80",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_40_M/26414d3b30a6b9fc3f152376400ebbc5/4507_40.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-69",
-   "sectie": "Lu Minicrackers",
+   "href": "https://www.plus.nl/aanbiedingen/4507-40",
+   "sectie": "Maretti Bruschette en Elephant Pretzels",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "2 voor 2.99\nHaust Party\n2.\n99\n3.78",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_43_M/041ef20412408820057e1dc0ef6d6ef6/4507_43.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-43",
+   "sectie": "Alle PLUS Noten cups",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "Chovi Aioli\nPer 180 ml\n1.\n49\n1.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/561376_M/262917e396065f909acc9f484dbdfede/561376.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "Chovi Aioli Kuipje 180 ML",
+   "href": "https://www.plus.nl/product/chovi-aioli-kuipje-180-ml-561376",
+   "sectie": "Haust Party",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "2 voor 4.49\nPLUS Luxe tapas\n4.\n49\n4.98 - 7.18",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_121_M/c41b50b3ce6a138babf2a67b970c533e/4507_121.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-121",
+   "sectie": "Chovi Aioli",
    "attrs": {
     "data-container": ""
    }
@@ -1397,7 +1537,7 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4456_145_M/25c273e9acd236d3c7f8ed03fb979379/4456_145.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4456-145",
-   "sectie": "Haust party",
+   "sectie": "PLUS Luxe tapas",
    "attrs": {
     "data-container": ""
    }
@@ -1433,20 +1573,30 @@
    }
   },
   {
-   "tekst": "1+1 gratis\nAlle Ola Viennetta\nBijv. Viennetta Vanille\n3.\n75\n7.50",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_5_M/9393554e4ddb7ffce5d4b440243428f4/4506_5.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nAlle Hertog Ijs\nBijv. Classic slagroomijs\n4.\n89\n9.78",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/Mtj0tTA8AqQR77asRZRXA/2cf945689f51e77976f5aab434d9c33f/PLUS_Droombuurtje_wk48_APP_1-Zegel_Retina.png?h=50",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-5",
+   "href": "https://www.plus.nl/aanbiedingen/4507-84",
    "sectie": "Diepvries",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "1+1 gratis\nAlle Kwekkeboom\nBijv. Oven croquetten\n4.\n99\n9.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_4_M/684948c2cf09b3e03ec8b6086bf4cd86/4506_4.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nAlle Ola Viennetta\nBijv. Viennetta Vanille\n3.\n75\n7.50",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_81_M/3039d0d9c73cbd3f7d3c1e1078180d64/4507_81.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-4",
+   "href": "https://www.plus.nl/aanbiedingen/4507-81",
+   "sectie": "Alle Hertog Ijs",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "25 % korting\nDiepvriesspecialist Snacks\nBijv. Bamischijf\n2.\n91\n3.89",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_83_M/9d6fae9fc719fdc4cd32825a9138d477/4507_83.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4507-83",
    "sectie": "Alle Ola Viennetta",
    "attrs": {
     "data-container": ""
@@ -1457,27 +1607,17 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/696494_M/281da3d859f4449a0d59783534732d11/696494.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/product/plus-oven-garnalen-kroketten-doos-280-g-696494",
-   "sectie": "Alle Kwekkeboom",
+   "sectie": "Diepvriesspecialist Snacks",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "2 voor 3.99\nAviko Zoete aardappel, supercrunch en wavy blends\n3.\n99\n5.18 - 7.38",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_1_M/50dc8449ade9e01e69685e0050ec09d7/4506_1.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nAviko Kroketten, duchesse, rosti rondjes en gratins\nBijv. Aardappeltoefjes Pom' Duchesse\n2.\n99\n5.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_82_M/7de597e8889d04d01dccdc1c87a2d940/4507_82.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-1",
+   "href": "https://www.plus.nl/aanbiedingen/4507-82",
    "sectie": "PLUS Oven garnalen kroketten",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nCoppenrath & Wiese en Almondy Gebak\nBijv. Appelstrudel\n2.\n24\n2.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_3_M/31d524ec0d282430fb0f48928449d7ea/4506_3.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-3",
-   "sectie": "Aviko Zoete aardappel, supercrunch en wavy blends",
    "attrs": {
     "data-container": ""
    }
@@ -1487,7 +1627,7 @@
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_194_M/5714ad397f95e95310d80fbc59202b7a/4457_194.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-194",
-   "sectie": "Coppenrath & Wiese en Almondy Gebak",
+   "sectie": "Aviko Kroketten, duchesse, rosti rondjes en gratins",
    "attrs": {
     "data-container": ""
    }
@@ -1504,9 +1644,9 @@
   },
   {
    "tekst": "1+1 gratis\nAlle Kneipp en Therme\nBijv. Douche lavendel\n6.\n99\n13.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_50_M/00e70f7b9453cefef0b56ae356472fb8/4506_50.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_60_M/b1790ca817fb8b711585d13738c3b67e/4507_60.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-50",
+   "href": "https://www.plus.nl/aanbiedingen/4507-60",
    "sectie": "Drogisterij",
    "attrs": {
     "data-container": ""
@@ -1514,50 +1654,20 @@
   },
   {
    "tekst": "3 voor 9.99\nSensodyne en Parodontax Tandpasta\n9.\n99\n13.05 - 26.37",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_44_M/25fed8ba349cd4353d0edd93949e936d/4506_44.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_58_M/5e7cbe1109ecf90b5cedf0d84f04e2db/4507_58.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-44",
+   "href": "https://www.plus.nl/aanbiedingen/4507-58",
    "sectie": "Alle Kneipp en Therme",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "50 % korting\nAlle Oral-B\nBijv. Floss essential munt\n1.\n24\n2.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_48_M/874a1ed63a4030586f86c9a885fcce20/4506_48.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-48",
-   "sectie": "Sensodyne en Parodontax Tandpasta",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "Alle Happy Soaps\n5.\n99\n7.99 - 9.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_51_M/343ad99d22d54b75d08c54e6a0b2d7ba/4506_51.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-51",
-   "sectie": "Alle Oral-B",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "1+1 gratis\nAlle Elvive en Loving Blends\nBijv. Argan & camelia sublieme shampoo\n4.\n99\n9.98",
+   "tekst": "1+1 gratis\nAlle Elvive en Loving Blends\nBijv. Argan & camelia sublieme shampoo\n4.\n65\n9.30",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/Mtj0tTA8AqQR77asRZRXA/2cf945689f51e77976f5aab434d9c33f/PLUS_Droombuurtje_wk48_APP_1-Zegel_Retina.png?h=50",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-49",
-   "sectie": "Alle Happy Soaps",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "50 % korting\nAlle Seepje, Marcel's Green Soap en Ecover\nBijv. Allesreiniger Sandelwood & Kardomom\n1.\n84\n3.69",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_70_M/10f344a37c999efcca9ddcb7d57b8e52/4506_70.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-70",
-   "sectie": "Alle Elvive en Loving Blends",
+   "href": "https://www.plus.nl/aanbiedingen/4507-61",
+   "sectie": "Sensodyne en Parodontax Tandpasta",
    "attrs": {
     "data-container": ""
    }
@@ -1573,10 +1683,10 @@
    }
   },
   {
-   "tekst": "60 % korting\nAlle Nalys Giga packs\nBijv. Keukenpapier Vochtvangers Giga\n6.\n79\n16.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_79_M/e47bae01de14e80ce5399629916f59e5/4506_79.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "60 % korting\nAlle Nalys Giga Packs\nBijv. Keukenpapier Vochtvangers Giga\n6.\n79\n16.99",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_51_M/80dffdfb4406fe28ea700126b161a04e/4507_51.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-79",
+   "href": "https://www.plus.nl/aanbiedingen/4507-51",
    "sectie": "PLUS Toiletpapier 4-laags",
    "attrs": {
     "data-container": ""
@@ -1584,19 +1694,19 @@
   },
   {
    "tekst": "1+1 gratis\nAlle Dreft Vaatwascapsules en 3in1 spray\nBijv. Platinum plus vaatwascapsules lemon\n14.\n99\n29.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_72_M/d19694a524ca2c7b9181ddd08daa944e/4506_72.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_55_M/c6fa6807e5e090a599a62f376c6e0124/4507_55.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-72",
-   "sectie": "Alle Nalys Giga packs",
+   "href": "https://www.plus.nl/aanbiedingen/4507-55",
+   "sectie": "Alle Nalys Giga Packs",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "Dreft Handafwas Max Power\n1.\n99\n4.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_74_M/51548a74fb2b60ca27227eeab818af9c/4506_74.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "2 voor 4.99\nAlle Dreft Handafwas\n4.\n99\n3.98 - 15.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_57_M/eb7dda40de6007f4c9772f6af6f8bd74/4507_57.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-74",
+   "href": "https://www.plus.nl/aanbiedingen/4507-57",
    "sectie": "Alle Dreft Vaatwascapsules en 3in1 spray",
    "attrs": {
     "data-container": ""
@@ -1606,17 +1716,17 @@
    "tekst": "50 % korting\nAlle Lenor en Ariel\nBijv. Collection zeebries Wasverzachter 55sc\n4.\n99\n9.99",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/26aOs1fv2z2zoGeM5jfKFn/0194ab25844de983cd83e76039605054/PLUS_Glazen-2025_APP_2-Zegels_Retina.png?h=50",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-52",
-   "sectie": "Dreft Handafwas Max Power",
+   "href": "https://www.plus.nl/aanbiedingen/4507-52",
+   "sectie": "Alle Dreft Handafwas",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "OP=OP\n2 voor 3.99\nAjax, Wc Eend en 3G professioneel Alle flessen à 500-1250 ml\n3.\n99\n5.98 - 11.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_73_M/4b171defa780166077951d718bdc3a0b/4506_73.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "1+1 gratis\nAlle Fleuril, Witte Reus en Ambipur\nBijv. WC Gel pink\n3.\n79\n7.58",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_56_M/f55f918860d292f22e5bbdb22fe8c105/4507_56.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-73",
+   "href": "https://www.plus.nl/aanbiedingen/4507-56",
    "sectie": "Alle Lenor en Ariel",
    "attrs": {
     "data-container": ""
@@ -1633,51 +1743,21 @@
    }
   },
   {
-   "tekst": "OP=OP\n50 % korting\nBolsius Theelichten\nBijv. Theelicht 6-uur zak 60\n4.\n24\n8.49",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_144_M/245f74e8df1b3d5c91c979cd349dd4c6/4506_144.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "OP=OP\n50 % korting\nAlle Bolsius Theelichten\nBijv. Theelicht 6-uur zak 60\n4.\n24\n8.49",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_191_M/5d6c47520d098acf5df500bd99f4a31b/4507_191.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-144",
+   "href": "https://www.plus.nl/aanbiedingen/4507-191",
    "sectie": "Koken, non-food, service",
    "attrs": {
     "data-container": ""
    }
   },
   {
-   "tekst": "50 % korting\nAlle Philips LED\nBijv. LED bulb 60W E27\n5.\n19\n10.39",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_80_M/66c380a41577f1d54381c80d69df72ea/4506_80.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "tekst": "50 % korting\nAlle Philips LED lampen\nBijv. LED bulb 60W E27\n5.\n19\n10.39",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_192_M/176197e8dfd76608ae83d7dea2aca976/4507_192.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-80",
-   "sectie": "Bolsius Theelichten",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "OP=OP\n50 % korting\nNeutraal Panty/legging\nPer 1 st\n3.\n00\n5.99",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/119449_M/19a2966b3ecc76a68d56be33f97f14fb/119449.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "Neutraal Panty/legging",
-   "href": "https://www.plus.nl/product/neutraal-panty-legging-kaart-1-st-119449",
-   "sectie": "Alle Philips LED",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "25 % korting\nAlle Whiskas\nBijv. 7+Classic - Selectie in saus\n4.\n71\n6.29",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/Mtj0tTA8AqQR77asRZRXA/2cf945689f51e77976f5aab434d9c33f/PLUS_Droombuurtje_wk48_APP_1-Zegel_Retina.png?h=50",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-76",
-   "sectie": "Huisdier",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "4+2 gratis\nAlle Sheba en Cesar\nBijv. Fresh bowl Gevogelte\n10.\n36\n15.54",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4506_77_M/9208a8f517368d71836fec82a9697b86/4506_77.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4506-77",
-   "sectie": "Alle Whiskas",
+   "href": "https://www.plus.nl/aanbiedingen/4507-192",
+   "sectie": "Alle Bolsius Theelichten",
    "attrs": {
     "data-container": ""
    }

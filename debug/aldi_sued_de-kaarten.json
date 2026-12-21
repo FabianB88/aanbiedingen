@@ -1,9 +1,129 @@
 {
  "url": "https://www.aldi-sued.de/de/angebote.html",
- "aantal": 32,
+ "aantal": 44,
  "kaarten": [
   {
-   "tekst": "Verfügbar ab 21.12.2026\nAktion\n\nCROFTON\n\nCharcuterie-Brett mit Deckel, Rechteckige Platte\n\n5,99 €¹",
+   "tekst": "NATUR LIEBLINGE\n\nChampignons braun 400 g\n\n400 g\n\n(3,98 €/1 kg)\n\nSpare 20 %\n1,59 €²1,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b5a977bf-3f5b-4714-b642-97aeb0a455dd/Champignons%20braun%20400%20g",
+   "alt": "Champignons braun 400 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-champignons-braun-400-g-000000000000228121",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nPaprika rot 500 g\n\n500 g\n\n(2,38 €/1 kg)\n\n1,19 €²1,35 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6621b4e0-4d6b-4b4a-ba6d-12cf182286f8/Paprika%20rot%20500%20g",
+   "alt": "Paprika rot 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-paprika-rot-500-g-000000000000228204",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nBrokkoli 500 g\n\n500 g\n\n(1,90 €/1 kg)\n\nSpare 20 %\n0,95 €²1,19 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/30499d21-e569-4ffc-8528-0b357f4a77a0/Brokkoli%20500%20g",
+   "alt": "Brokkoli 500 g",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-brokkoli-500-g-000000000000228451",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nRiesen-Orangen 4 kg\n\n4 kg\n\n(1,25 €/1 kg)\n\n4,99 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/775497d9-4936-4afb-ac1d-6477c4d151a2/RiesenOrangen%204%20kg",
+   "alt": "Riesen-Orangen 4 kg",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-riesen-orangen-4-kg-000000000000230816",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nMandarinen kernlos 1 kg\n\n1 kg\n\n(1,59 €/1 kg)\n\n1,59 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0396d98e-0a84-4f24-a900-2e6493f0e6e2/Mandarinen%20kernlos%201%20kg",
+   "alt": "Mandarinen kernlos 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-mandarinen-kernlos-1-kg-000000000000307311",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Granatapfelkerne 90 g\n\n90 g\n\n(19,89 €/1 kg)\n\n1,79 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/696e8d5f-eb29-498c-8f28-b490477c3307/Granatapfelkerne%2090%20g",
+   "alt": "Granatapfelkerne 90 g",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-granatapfelkerne-90-g-000000000000603308",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "NATUR LIEBLINGE\n\nSpeisezwiebeln rot 1 kg\n\n1 kg\n\n(1,29 €/1 kg)\n\n1,29 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/4fa76e60-96ec-43c6-a4fb-8f0b8a9c13e4/Speisezwiebeln%20rot%201%20kg",
+   "alt": "Speisezwiebeln rot 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-speisezwiebeln-rot-1-kg-000000000000662394",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "VALENSINA\n\nOrangensaft 1 l\n\n1 l\n\n(1,29 €/1 l)\n\nSpare 48 %\n1,29 €²2,49 €\n+ 0,25 € Pfand EINWEG",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/62a2cdd5-c642-4f71-a57e-08b7da164bf4/Orangensaft%201%20l",
+   "alt": "Orangensaft 1 l",
+   "href": "https://www.aldi-sued.de/produkt/valensina-orangensaft-1-l-000000000000297348",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Feldsalat 150 g\n\n150 g\n\n(8,60 €/1 kg)\n\n1,29 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1eb866da-71ce-4fa1-9917-4f89c4242972/Feldsalat%20150%20g",
+   "alt": "Feldsalat 150 g",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-feldsalat-150-g-000000000000228492",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "ALDI KLEINE SCHÄTZE\n\nDrillinge 1 kg\n\n1 kg\n\n(1,69 €/1 kg)\n\nSpare 22 %\n1,69 €²2,19 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2ca30463-3449-4645-8031-517b41b7df23/Drillinge%201%20kg",
+   "alt": "Drillinge 1 kg",
+   "href": "https://www.aldi-sued.de/produkt/aldi-kleine-schaetze-drillinge-1-kg-000000000000228577",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Rotkohl, lose\n\n0,88 €/1 kg",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a27053df-a074-4122-8d86-b85bed00aa96/Rotkohl%20lose",
+   "alt": "Rotkohl, lose",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-rotkohl-lose-000000000000229417",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Gurke, Stück\n\n0,59 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/729abf9c-da68-492f-a943-64c647f736e1/Gurke%20Stck",
+   "alt": "Gurke, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-gurke-stueck-000000000000229921",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Verfügbar seit 21.12.2026\nAktion\n\nCROFTON\n\nCharcuterie-Brett mit Deckel, Rechteckige Platte\n\n5,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/02ab74e4-ff46-49be-9ff5-8b056e6d6922/CharcuterieBrett%20mit%20Deckel%20Rechteckige%20Platte",
    "alt": "Charcuterie-Brett mit Deckel, Rechteckige Platte",
    "href": "https://www.aldi-sued.de/produkt/crofton-charcuterie-brett-mit-deckel-rechteckige-platte-000000000761759001",
@@ -13,7 +133,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\n\nCROFTON\n\nCocktailshaker aus Edelstahl\n\n3,49 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\n\nCROFTON\n\nCocktailshaker aus Edelstahl\n\n3,49 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c45bb1d0-f404-4c26-bf10-305cfd180c8e/Cocktailshaker%20aus%20Edelstahl",
    "alt": "Cocktailshaker aus Edelstahl",
    "href": "https://www.aldi-sued.de/produkt/crofton-cocktailshaker-aus-edelstahl-000000000756322001",
@@ -23,7 +143,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\n\nCASALUX\n\nTischleuchte aus Stoff, Gold\n\n7,99 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\n\nCASALUX\n\nTischleuchte aus Stoff, Gold\n\n7,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/78d76dd8-a62c-4665-a917-264cf27dfb58/Tischleuchte%20aus%20Stoff%20Gold",
    "alt": "Tischleuchte aus Stoff, Gold",
    "href": "https://www.aldi-sued.de/produkt/casalux-tischleuchte-aus-stoff-gold-000000000759376004",
@@ -33,7 +153,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\n\nCRANE\n\nSoftshell-Jacke, Herren, Schwarz, L 44/46\n\n9,99 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\n\nCRANE\n\nSoftshell-Jacke, Herren, Schwarz, L 44/46\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/4ca5ad6d-0fe8-454e-93bc-030e2524f5de/SoftshellJacke%20Herren%20Schwarz%20L%204446",
    "alt": "Softshell-Jacke, Herren, Schwarz, L 44/46",
    "href": "https://www.aldi-sued.de/produkt/crane-softshell-jacke-herren-schwarz-l-44-46-000000000749538005",
@@ -43,7 +163,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\nAktion\n\nUP2FASHION\n\nHoodie-Decke, Damen und Herren, Weiß, One Size\n\n7,99 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\nAktion\n\nUP2FASHION\n\nHoodie-Decke, Damen und Herren, Weiß, One Size\n\n7,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/92c15342-d189-49aa-8cf7-8c37f0a55be8/HoodieDecke%20Damen%20und%20Herren%20Wei%20One%20Size",
    "alt": "Hoodie-Decke, Damen und Herren, Weiß, One Size",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-hoodie-decke-damen-und-herren-weiss-one-size-000000000746687001",
@@ -53,7 +173,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\nKühlung\nAktion\n\nALPENHAIN\n\nBack-Käse 200 g, Camembert Winter Edition\n\n200 g\n\n(9,95 €/1 kg)\n\n1,99 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\nKühlung\nAktion\n\nALPENHAIN\n\nBack-Käse 200 g, Camembert Winter Edition\n\n200 g\n\n(9,95 €/1 kg)\n\n1,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/d869c32c-cedd-414d-9629-b5647263364d/BackKse%20200%20g%20Camembert%20Winter%20Edition",
    "alt": "Back-Käse 200 g, Camembert Winter Edition",
    "href": "https://www.aldi-sued.de/produkt/alpenhain-back-kaese-200-g-camembert-winter-edition-000000000692833006",
@@ -63,7 +183,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\nKühlung\nAktion\n\nALMETTE\n\nFrischkäse Fass 150 g, Kräuter\n\n150 g\n\n(6,60 €/1 kg)\n\n0,99 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\nKühlung\nAktion\n\nALMETTE\n\nFrischkäse Fass 150 g, Kräuter\n\n150 g\n\n(6,60 €/1 kg)\n\n0,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/def6dc4b-7833-4b54-a09c-32d41fb843d5/Frischkse%20Fass%20150%20g%20Kruter",
    "alt": "Frischkäse Fass 150 g, Kräuter",
    "href": "https://www.aldi-sued.de/produkt/almette-frischkaese-fass-150-g-kraeuter-000000000640711002",
@@ -73,7 +193,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\nKühlung\nAktion\n\nGOLDEN SEAFOOD\n\nLachsfilet-Portionen 1 kg\n\n1 kg\n\n(15,99 €/1 kg)\n\n15,99 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\nKühlung\nAktion\n\nGOLDEN SEAFOOD\n\nLachsfilet-Portionen 1 kg\n\n1 kg\n\n(15,99 €/1 kg)\n\n15,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/5f666274-185b-4d83-ad02-40b0346e30cb/LachsfiletPortionen%201%20kg",
    "alt": "Lachsfilet-Portionen 1 kg",
    "href": "https://www.aldi-sued.de/produkt/golden-seafood-lachsfilet-portionen-1-kg-000000000000212738",
@@ -83,7 +203,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\nAktion\n\nFUNNY FRISCH\n\nKesselchips 120 g, Salt & Vinegar\n\n120 g\n\n(12,42 €/1 kg)\n\n1,49 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\nAktion\n\nFUNNY FRISCH\n\nKesselchips 120 g, Salt & Vinegar\n\n120 g\n\n(12,42 €/1 kg)\n\n1,49 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/defcf4b8-59d9-4091-8a62-ee32f40e5af9/Kesselchips%20120%20g%20Salt%20%20Vinegar",
    "alt": "Kesselchips 120 g, Salt & Vinegar",
    "href": "https://www.aldi-sued.de/produkt/funny-frisch-kesselchips-120-g-salt-vinegar-000000000275444006",
@@ -93,7 +213,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 21.12.2026\nAktion\n\nAOSTE\n\nStickado, High Protein 60 g\n\n60 g\n\n(29,83 €/1 kg)\n\n1,79 €¹",
+   "tekst": "Verfügbar seit 21.12.2026\nAktion\n\nAOSTE\n\nStickado, High Protein 60 g\n\n60 g\n\n(29,83 €/1 kg)\n\n1,79 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/4a7e55b1-ec2a-4f96-a8f3-148feac8b0a0/Stickado%20High%20Protein%2060%20g",
    "alt": "Stickado, High Protein 60 g",
    "href": "https://www.aldi-sued.de/produkt/aoste-stickado-high-protein-60-g-000000000583783006",
