@@ -65591,7 +65591,7 @@
     {
      "id": "AH",
      "label": "AH",
-     "count": 7721,
+     "count": 7722,
      "display": true
     },
     {
@@ -65603,7 +65603,7 @@
     {
      "id": "AH Excellent",
      "label": "AH Excellent",
-     "count": 1135,
+     "count": 1134,
      "display": true
     },
     {
@@ -65687,7 +65687,7 @@
     {
      "id": "Blue Home",
      "label": "Blue Home",
-     "count": 61,
+     "count": 62,
      "display": true
     },
     {
@@ -66344,7 +66344,7 @@
     {
      "id": "12044",
      "label": "Koken",
-     "count": 463,
+     "count": 464,
      "display": true
     },
     {
@@ -66617,7 +66617,7 @@
     {
      "id": "sp_include_intolerance_geen_lupine",
      "label": "lupine",
-     "count": 15243,
+     "count": 15244,
      "display": true
     },
     {
@@ -66629,13 +66629,13 @@
     {
      "id": "sp_include_intolerance_geen_mosterd",
      "label": "mosterd",
-     "count": 13901,
+     "count": 13903,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_noten",
      "label": "noten",
-     "count": 13069,
+     "count": 13070,
      "display": true
     },
     {
@@ -66653,13 +66653,13 @@
     {
      "id": "sp_include_intolerance_geen_selderij",
      "label": "selderij",
-     "count": 14493,
+     "count": 14494,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_sesam",
      "label": "sesam",
-     "count": 14450,
+     "count": 14451,
      "display": true
     },
     {
@@ -66671,13 +66671,13 @@
     {
      "id": "sp_include_intolerance_geen_sulfiet",
      "label": "sulfiet",
-     "count": 14671,
+     "count": 14673,
      "display": true
     },
     {
      "id": "sp_include_intolerance_geen_vis",
      "label": "vis",
-     "count": 14814,
+     "count": 14815,
      "display": true
     }
    ],
@@ -66692,7 +66692,7 @@
     {
      "id": "sp_include_dieet_laag_suiker",
      "label": "Laag suiker",
-     "count": 7287,
+     "count": 7286,
      "display": true
     },
     {
@@ -66743,7 +66743,7 @@
     {
      "id": "c",
      "label": "Score C",
-     "count": 2973,
+     "count": 2974,
      "display": true
     },
     {
@@ -66776,7 +66776,7 @@
     {
      "id": "Bonus",
      "label": "Bonus",
-     "count": 15412,
+     "count": 15417,
      "display": true
     }
    ],

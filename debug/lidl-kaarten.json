@@ -1,6 +1,6 @@
 {
  "url": "https://www.lidl.nl/c/aanbiedingen/a10008785",
- "aantal": 29,
+ "aantal": 27,
  "kaarten": [
   {
    "tekst": "Cantaloupe meloen\n1.99\nmet Lidl Plus\n-25%\n1.49\nPer stuk\nAlleen in de winkel 21/12 - 27/12",
@@ -163,16 +163,6 @@
    }
   },
   {
-   "tekst": "KORDAAT\nKrat Kordaat\n12.39\nmet Lidl Plus\n-25%\n6.37\n24 x 0,3 l\nZonder Lidl Plus 12.39\n1 L = 1.72\nAlleen in de winkel 21/12 - 27/12",
-   "img": "https://www.lidl.nl/assets/gcp9b9b12625c284e8cafd3ab3c2123570d.png",
-   "alt": "NIX18-zegel: < 18 jaar verkopen wij geen alcohol, < 25 jaar? laat je legitimatie zien!",
-   "href": "",
-   "sectie": "Aanbiedingen vanaf maandag",
-   "attrs": {
-    "data-v-b0199f12": ""
-   }
-  },
-  {
    "tekst": "La Chouffe\n6.99\n4 x 0,33 l\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcpe1e8ca8c04704bd18f9677452ab26035.png",
    "alt": "Vierpack sterk Belgisch blond bier in blikjes van 330 ml.",
@@ -277,16 +267,6 @@
    "img": "https://www.lidl.nl/assets/gcpd9449a962e47442cafbda74a8ae69661.png",
    "alt": "Verpakking van vier pittige vleessnacks.",
    "href": "https://www.lidl.nl/p/mora-snacks/p11673255",
-   "sectie": "Aanbiedingen vanaf maandag",
-   "attrs": {
-    "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "DELUXE\nOvenverse oliebollen\n1.99\n10 Stk.\nAlleen in de winkel vanaf 27/12",
-   "img": "https://www.lidl.nl/assets/gcp10093d14e78c4524add09859d272c60a.png",
-   "alt": "DELUXE oliebollen.",
-   "href": "https://www.lidl.nl/p/deluxe-ovenverse-oliebollen/p11558499",
    "sectie": "Aanbiedingen vanaf maandag",
    "attrs": {
     "data-v-da35d506": ""
