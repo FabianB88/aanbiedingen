@@ -1,6 +1,6 @@
 {
  "url": "https://www.lidl.nl/c/aanbiedingen/a10008785",
- "aantal": 30,
+ "aantal": 29,
  "kaarten": [
   {
    "tekst": "Cantaloupe meloen\n1.99\nmet Lidl Plus\n-25%\n1.49\nPer stuk\nAlleen in de winkel 21/12 - 27/12",
@@ -13,7 +13,7 @@
    }
   },
   {
-   "tekst": "Perssinaasappels\n2.49\nmet Lidl Plus\n2 kilo\n1.89\nZonder Lidl Plus 2.49\n1 KG = 1.25\nAlleen in de winkel 21/12 - 27/12",
+   "tekst": "Perssinaasappels\n2.59\nmet Lidl Plus\n2 kilo\n1.89\nZonder Lidl Plus 2.59\n1 KG = 1.30\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp909395bde8694e449107748bcbebd5be.png",
    "alt": "Verse sinaasappels in een groen netje met een etiket",
    "href": "https://www.lidl.nl/p/perssinaasappels/p11030093",
@@ -280,16 +280,6 @@
    "sectie": "Aanbiedingen vanaf maandag",
    "attrs": {
     "data-v-da35d506": ""
-   }
-  },
-  {
-   "tekst": "Champagne Comte de Brismand Brut Reserve\n10.99\n750 ml\n1 L = 14.65\nAlleen in de winkel vanaf 27/12",
-   "img": "https://www.lidl.nl/assets/gcp9b9b12625c284e8cafd3ab3c2123570d.png",
-   "alt": "NIX18-zegel: < 18 jaar verkopen wij geen alcohol, < 25 jaar? laat je legitimatie zien!",
-   "href": "",
-   "sectie": "Aanbiedingen vanaf maandag",
-   "attrs": {
-    "data-v-b0199f12": ""
    }
   },
   {

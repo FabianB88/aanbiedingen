@@ -103,26 +103,6 @@
    }
   },
   {
-   "tekst": "3 voor 2.50\nKies & Mix Feestelijk PLUS Mini stollen\n t/m 5 jan\n2.\n50\n2.97 - 3.57",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_209_M/f04faad339ceaf4b0dc197e7fc136d40/4457_209.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4457-209",
-   "sectie": "Feestelijk PLUS Kiprollade met een takje rozemarijn",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "2 voor 5.99\nFeestelijk PLUS (Kies & Mix) Mousse\n t/m 19 jan\n5.\n99\n7.98",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_163_M/baf40a7861654ec3d97104c4be68031f/4459_163.png?w=120&h=120&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/aanbiedingen/4459-163",
-   "sectie": "Kies & Mix Feestelijk PLUS Mini stollen",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
    "tekst": "PLUS Stoofperen Gieser Wildeman los\nPer 1000 gram\n1.\n49\n2.29",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/269836_M/3cd9aa7648560db2bf80c604c401bbe8/269836.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "PLUS Stoofperen Gieser Wildeman los",
@@ -753,6 +733,16 @@
    }
   },
   {
+   "tekst": "2 voor 5.99\nFeestelijk PLUS Kies & Mix Mousse\n t/m 19 jan\n5.\n99\n7.98",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4459_163_M/baf40a7861654ec3d97104c4be68031f/4459_163.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4459-163",
+   "sectie": "PLUS Kies & Mix Toetjes Italiaanse stijl",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
    "tekst": "PLUS Korenlanders Vloerbrood\n1.\n99\n2.89",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_95_M/54f61d7ed388475434215445b4b9a188/4507_95.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
@@ -828,6 +818,16 @@
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-200",
    "sectie": "PLUS Kies & Mix Mini gebakjes",
+   "attrs": {
+    "data-container": ""
+   }
+  },
+  {
+   "tekst": "3 voor 2.50\nFeestelijk PLUS Kies & Mix Mini stollen\n t/m 5 jan\n2.\n50\n2.97 - 3.57",
+   "img": "https://images.ctfassets.net/s0lodsnpsezb/4457_209_M/f04faad339ceaf4b0dc197e7fc136d40/4457_209.png?w=120&h=120&fit=pad&fm=webp&q=85",
+   "alt": "",
+   "href": "https://www.plus.nl/aanbiedingen/4457-209",
+   "sectie": "PLUS Kies & Mix American Bakery Cookies, vanille- of chocolade muffins",
    "attrs": {
     "data-container": ""
    }
@@ -1483,7 +1483,7 @@
    }
   },
   {
-   "tekst": "2 voor 2.99\nMaretti Bruschette en Elephant Pretzels\nBijv. Bruschette Knoflook \n2.\n99\n4.58",
+   "tekst": "2 voor 2.99\nMaretti Bruschette en Elephant Pretzels\n2.\n99",
    "img": "https://images.ctfassets.net/s0lodsnpsezb/4507_44_M/68950ce5b5fd0743c156e566467e9d12/4507_44.png?w=120&h=120&fit=pad&fm=webp&q=85",
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4507-44",

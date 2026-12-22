@@ -583,12 +583,12 @@
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_16.png",
    "alt": "Alle Duyvis",
    "href": "https://www.jumbo.com/aanbiedingen/alle-duyvis/3023854",
-   "sectie": "Jumbo's boterhampasta",
+   "sectie": "Chocolade in kerstcadeauverpakking",
    "attrs": {
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-0"
+    "data-testid": "promotion-card-1"
    }
   },
   {
@@ -601,7 +601,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-1"
+    "data-testid": "promotion-card-2"
    }
   },
   {
@@ -614,7 +614,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-2"
+    "data-testid": "promotion-card-3"
    }
   },
   {
@@ -627,7 +627,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-6"
+    "data-testid": "promotion-card-7"
    }
   },
   {
@@ -640,7 +640,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-7"
+    "data-testid": "promotion-card-8"
    }
   },
   {
@@ -948,7 +948,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-2"
+    "data-testid": "promotion-card-3"
    }
   },
   {
@@ -961,7 +961,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-3"
+    "data-testid": "promotion-card-4"
    }
   },
   {

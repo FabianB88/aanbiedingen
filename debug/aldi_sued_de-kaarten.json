@@ -3,7 +3,7 @@
  "aantal": 44,
  "kaarten": [
   {
-   "tekst": "NATUR LIEBLINGE\n\nChampignons braun 400 g\n\n400 g\n\n(3,98 €/1 kg)\n\nSpare 20 %\n1,59 €²1,99 €",
+   "tekst": "NATUR LIEBLINGE\n\nChampignons braun 400 g\n\n400 g\n\n(4,73 €/1 kg)\n\n1,89 €²2,19 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b5a977bf-3f5b-4714-b642-97aeb0a455dd/Champignons%20braun%20400%20g",
    "alt": "Champignons braun 400 g",
    "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-champignons-braun-400-g-000000000000228121",
@@ -13,7 +13,7 @@
    }
   },
   {
-   "tekst": "NATUR LIEBLINGE\n\nPaprika rot 500 g\n\n500 g\n\n(2,38 €/1 kg)\n\n1,19 €²1,35 €",
+   "tekst": "NATUR LIEBLINGE\n\nPaprika rot 500 g\n\n500 g\n\n(3,18 €/1 kg)\n\n1,59 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6621b4e0-4d6b-4b4a-ba6d-12cf182286f8/Paprika%20rot%20500%20g",
    "alt": "Paprika rot 500 g",
    "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-paprika-rot-500-g-000000000000228204",
@@ -23,20 +23,10 @@
    }
   },
   {
-   "tekst": "NATUR LIEBLINGE\n\nBrokkoli 500 g\n\n500 g\n\n(1,90 €/1 kg)\n\nSpare 20 %\n0,95 €²1,19 €",
+   "tekst": "NATUR LIEBLINGE\n\nBrokkoli 500 g\n\n500 g\n\n(1,98 €/1 kg)\n\n0,99 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/30499d21-e569-4ffc-8528-0b357f4a77a0/Brokkoli%20500%20g",
    "alt": "Brokkoli 500 g",
    "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-brokkoli-500-g-000000000000228451",
-   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "NATUR LIEBLINGE\n\nRiesen-Orangen 4 kg\n\n4 kg\n\n(1,25 €/1 kg)\n\n4,99 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/775497d9-4936-4afb-ac1d-6477c4d151a2/RiesenOrangen%204%20kg",
-   "alt": "Riesen-Orangen 4 kg",
-   "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-riesen-orangen-4-kg-000000000000230816",
    "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
    "attrs": {
     "data-track-type": "internal"
@@ -47,16 +37,6 @@
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0396d98e-0a84-4f24-a900-2e6493f0e6e2/Mandarinen%20kernlos%201%20kg",
    "alt": "Mandarinen kernlos 1 kg",
    "href": "https://www.aldi-sued.de/produkt/natur-lieblinge-mandarinen-kernlos-1-kg-000000000000307311",
-   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
-   "tekst": "Granatapfelkerne 90 g\n\n90 g\n\n(19,89 €/1 kg)\n\n1,79 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/696e8d5f-eb29-498c-8f28-b490477c3307/Granatapfelkerne%2090%20g",
-   "alt": "Granatapfelkerne 90 g",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-granatapfelkerne-90-g-000000000000603308",
    "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
    "attrs": {
     "data-track-type": "internal"
@@ -83,7 +63,7 @@
    }
   },
   {
-   "tekst": "Feldsalat 150 g\n\n150 g\n\n(8,60 €/1 kg)\n\n1,29 €",
+   "tekst": "Feldsalat 150 g\n\n150 g\n\n(6,33 €/1 kg)\n\nSpare 20 %\n0,95 €²1,19 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1eb866da-71ce-4fa1-9917-4f89c4242972/Feldsalat%20150%20g",
    "alt": "Feldsalat 150 g",
    "href": "https://www.aldi-sued.de/produkt/no-brand-feldsalat-150-g-000000000000228492",
@@ -93,7 +73,7 @@
    }
   },
   {
-   "tekst": "ALDI KLEINE SCHÄTZE\n\nDrillinge 1 kg\n\n1 kg\n\n(1,69 €/1 kg)\n\nSpare 22 %\n1,69 €²2,19 €",
+   "tekst": "ALDI KLEINE SCHÄTZE\n\nDrillinge 1 kg\n\n1 kg\n\n(1,39 €/1 kg)\n\nSpare 17 %\n1,39 €²1,69 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/2ca30463-3449-4645-8031-517b41b7df23/Drillinge%201%20kg",
    "alt": "Drillinge 1 kg",
    "href": "https://www.aldi-sued.de/produkt/aldi-kleine-schaetze-drillinge-1-kg-000000000000228577",
@@ -103,20 +83,40 @@
    }
   },
   {
-   "tekst": "Rotkohl, lose\n\n0,88 €/1 kg",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a27053df-a074-4122-8d86-b85bed00aa96/Rotkohl%20lose",
-   "alt": "Rotkohl, lose",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-rotkohl-lose-000000000000229417",
+   "tekst": "Gurke, Stück\n\n0,66 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/729abf9c-da68-492f-a943-64c647f736e1/Gurke%20Stck",
+   "alt": "Gurke, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-gurke-stueck-000000000000229921",
    "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
    "attrs": {
     "data-track-type": "internal"
    }
   },
   {
-   "tekst": "Gurke, Stück\n\n0,59 €",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/729abf9c-da68-492f-a943-64c647f736e1/Gurke%20Stck",
-   "alt": "Gurke, Stück",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-gurke-stueck-000000000000229921",
+   "tekst": "Kleine Schätze Zitronen, Stück\n\n0,49 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6bbf389e-e133-4ff7-ae07-bb0e3938c706/Kleine%20Schtze%20Zitronen%20Stck",
+   "alt": "Kleine Schätze Zitronen, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-kleine-schaetze-zitronen-stueck-000000000000230672",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Mango, Stück\n\n1,29 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c52cd378-15a8-4b6c-af80-595a0bf8a1a5/Mango%20Stck",
+   "alt": "Mango, Stück",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-mango-stueck-000000000000457125",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
+   "tekst": "Sonnentomaten, lose\n\n4,98 €/1 kg",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/dab7133b-8421-49c6-8d53-6fac46a0e812/Sonnentomaten%20lose",
+   "alt": "Sonnentomaten, lose",
+   "href": "https://www.aldi-sued.de/produkt/no-brand-sonnentomaten-lose-000000000000525392",
    "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
    "attrs": {
     "data-track-type": "internal"
