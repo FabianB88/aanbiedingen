@@ -857,9 +857,9 @@
    "img": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1244137_Main_CMS_1_nl_nl_kleintjes_strooibeleg_CW01_2024.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
    "alt": "",
    "href": "https://www.aldi.nl/product/kleintjes-strooibeleg-1244137.html",
-   "sectie": "Appel-kaneelstroop met rozijn",
+   "sectie": "Groente, bonen of appelcompote",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-11"
+    "data-testid": "product-tile-grid-product-tile-12"
    }
   },
   {
@@ -869,7 +869,7 @@
    "href": "https://www.aldi.nl/product/ijssalon-91232642.html",
    "sectie": "Kleintjes strooibeleg",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-12"
+    "data-testid": "product-tile-grid-product-tile-13"
    }
   },
   {
@@ -879,7 +879,7 @@
    "href": "https://www.aldi.nl/product/peanut-butter-bar-of-dipped-peanuts-91246395.html",
    "sectie": "IJssalon",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-13"
+    "data-testid": "product-tile-grid-product-tile-14"
    }
   },
   {
@@ -889,7 +889,7 @@
    "href": "https://www.aldi.nl/product/peanut-butter-cups-sticks-of-overload-91246394.html",
    "sectie": "Peanut butter bar of dipped peanuts",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-14"
+    "data-testid": "product-tile-grid-product-tile-15"
    }
   },
   {
@@ -899,7 +899,7 @@
    "href": "https://www.aldi.nl/product/4-pack-rolo-of-5-pack-nuts-91241152.html",
    "sectie": "Peanut butter cups, sticks of overload",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-15"
+    "data-testid": "product-tile-grid-product-tile-16"
    }
   },
   {
@@ -909,7 +909,7 @@
    "href": "https://www.aldi.nl/product/kauwgom-91245195.html",
    "sectie": "4-pack Rolo of 5-pack Nuts",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-16"
+    "data-testid": "product-tile-grid-product-tile-17"
    }
   },
   {
@@ -919,7 +919,7 @@
    "href": "https://www.aldi.nl/product/max-chips-91234334.html",
    "sectie": "Kauwgom",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-17"
+    "data-testid": "product-tile-grid-product-tile-18"
    }
   },
   {
@@ -929,7 +929,7 @@
    "href": "https://www.aldi.nl/product/oven-baked-chips-91239477.html",
    "sectie": "Max chips",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-18"
+    "data-testid": "product-tile-grid-product-tile-19"
    }
   },
   {
@@ -939,7 +939,7 @@
    "href": "https://www.aldi.nl/product/japanse-snackmix-91246436.html",
    "sectie": "Oven baked chips",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-19"
+    "data-testid": "product-tile-grid-product-tile-20"
    }
   },
   {
@@ -949,7 +949,7 @@
    "href": "https://www.aldi.nl/product/krokante-groentesnacks-91245862.html",
    "sectie": "Japanse snackmix",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-20"
+    "data-testid": "product-tile-grid-product-tile-21"
    }
   },
   {
@@ -959,7 +959,7 @@
    "href": "https://www.aldi.nl/product/tuc-91244600.html",
    "sectie": "Krokante groentesnacks",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-21"
+    "data-testid": "product-tile-grid-product-tile-22"
    }
   },
   {
@@ -969,7 +969,7 @@
    "href": "https://www.aldi.nl/product/pindas-91237746.html",
    "sectie": "Tuc",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-22"
+    "data-testid": "product-tile-grid-product-tile-23"
    }
   },
   {
@@ -979,7 +979,7 @@
    "href": "https://www.aldi.nl/product/thee-91233474.html",
    "sectie": "Pinda's",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-23"
+    "data-testid": "product-tile-grid-product-tile-24"
    }
   },
   {
@@ -989,7 +989,7 @@
    "href": "https://www.aldi.nl/product/fruitdrink-91210305.html",
    "sectie": "Thee",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-24"
+    "data-testid": "product-tile-grid-product-tile-25"
    }
   },
   {
@@ -999,7 +999,7 @@
    "href": "https://www.aldi.nl/product/limonadesiroop-91223519.html",
    "sectie": "Fruitdrink",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-25"
+    "data-testid": "product-tile-grid-product-tile-26"
    }
   },
   {
@@ -1009,7 +1009,7 @@
    "href": "https://www.aldi.nl/product/coca-cola-regular-of-zero-91235285.html",
    "sectie": "Limonadesiroop",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-26"
+    "data-testid": "product-tile-grid-product-tile-27"
    }
   },
   {
@@ -1019,7 +1019,7 @@
    "href": "https://www.aldi.nl/product/breezer-91233362.html",
    "sectie": "Coca-Cola regular of zero",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-27"
+    "data-testid": "product-tile-grid-product-tile-28"
    }
   },
   {
@@ -1029,7 +1029,7 @@
    "href": "https://www.aldi.nl/product/vlekverwijderaar-1245812.html",
    "sectie": "Breezer",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-28"
+    "data-testid": "product-tile-grid-product-tile-29"
    }
   },
   {
@@ -1039,7 +1039,7 @@
    "href": "https://www.aldi.nl/product/max-power-afwasmiddel-91229165.html",
    "sectie": "Vlekverwijderaar",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-29"
+    "data-testid": "product-tile-grid-product-tile-30"
    }
   },
   {
@@ -1049,7 +1049,7 @@
    "href": "https://www.aldi.nl/product/wasparfum-91240700.html",
    "sectie": "Max power afwasmiddel",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-30"
+    "data-testid": "product-tile-grid-product-tile-31"
    }
   },
   {
@@ -1059,7 +1059,7 @@
    "href": "https://www.aldi.nl/product/waspoeder-of-wasmiddel-91235196.html",
    "sectie": "Wasparfum",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-31"
+    "data-testid": "product-tile-grid-product-tile-32"
    }
   },
   {
@@ -1069,7 +1069,7 @@
    "href": "https://www.aldi.nl/product/deodorant-91231227.html",
    "sectie": "Waspoeder of wasmiddel",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-32"
+    "data-testid": "product-tile-grid-product-tile-33"
    }
   },
   {
@@ -1079,7 +1079,7 @@
    "href": "https://www.aldi.nl/product/discreet-91238379.html",
    "sectie": "Deodorant",
    "attrs": {
-    "data-testid": "product-tile-grid-product-tile-33"
+    "data-testid": "product-tile-grid-product-tile-34"
    }
   },
   {

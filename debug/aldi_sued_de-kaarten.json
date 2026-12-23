@@ -3,6 +3,16 @@
  "aantal": 44,
  "kaarten": [
   {
+   "tekst": "Verfügbar seit 21.12.2026\n\nFERRERO\n\nNutella 750 + 75 g\n\n825 g\n\n(3,62 €/1 kg)\n\nSpare 48 %\n2,99 €¹˒ ²5,79 €",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/7defe3ec-3836-4fa5-b36e-bd55bd4364a4/Nutella%20750%20%2075%20g",
+   "alt": "Nutella 750 + 75 g",
+   "href": "https://www.aldi-sued.de/produkt/ferrero-nutella-750-75-g-000000000000621449",
+   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
+   "attrs": {
+    "data-track-type": "internal"
+   }
+  },
+  {
    "tekst": "NATUR LIEBLINGE\n\nChampignons braun 400 g\n\n400 g\n\n(4,73 €/1 kg)\n\n1,89 €²2,19 €",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b5a977bf-3f5b-4714-b642-97aeb0a455dd/Champignons%20braun%20400%20g",
    "alt": "Champignons braun 400 g",
@@ -113,16 +123,6 @@
    }
   },
   {
-   "tekst": "Sonnentomaten, lose\n\n4,98 €/1 kg",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/dab7133b-8421-49c6-8d53-6fac46a0e812/Sonnentomaten%20lose",
-   "alt": "Sonnentomaten, lose",
-   "href": "https://www.aldi-sued.de/produkt/no-brand-sonnentomaten-lose-000000000000525392",
-   "sectie": "WOCHENANGEBOTE MO., 21.12. – DO., 24.12.",
-   "attrs": {
-    "data-track-type": "internal"
-   }
-  },
-  {
    "tekst": "Verfügbar seit 21.12.2026\nAktion\n\nCROFTON\n\nCharcuterie-Brett mit Deckel, Rechteckige Platte\n\n5,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/02ab74e4-ff46-49be-9ff5-8b056e6d6922/CharcuterieBrett%20mit%20Deckel%20Rechteckige%20Platte",
    "alt": "Charcuterie-Brett mit Deckel, Rechteckige Platte",
@@ -223,7 +223,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\n\nUP2FASHION WOMEN\n\nFrottee-Pyjama, Damen, Gestreift, S 36/38\n\n7,99 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\n\nUP2FASHION WOMEN\n\nFrottee-Pyjama, Damen, Gestreift, S 36/38\n\n7,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/969b8f80-bc23-48fc-a833-610d2201640c/FrotteePyjama%20Damen%20Gestreift%20S%203638",
    "alt": "Frottee-Pyjama, Damen, Gestreift, S 36/38",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-women-frottee-pyjama-damen-gestreift-s-36-38-000000000751623005",
@@ -233,7 +233,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\nAktion\n\nTOPCRAFT\n\nLED-Mütze, Kinder, Gelb\n\n1 je\n\n(2,49 €/1 je)\n\n2,49 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\nAktion\n\nTOPCRAFT\n\nLED-Mütze, Kinder, Gelb\n\n1 je\n\n(2,49 €/1 je)\n\n2,49 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/6860246f-b9e5-4ca6-9d24-a780b563f69f/LEDMtze%20Kinder%20Gelb",
    "alt": "LED-Mütze, Kinder, Gelb",
    "href": "https://www.aldi-sued.de/produkt/topcraft-led-muetze-kinder-gelb-000000000752568006",
@@ -243,7 +243,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\nAktion\n\nUP2FASHION WOMEN\n\nThermostiefel, Damen, Grau, 38\n\n9,99 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\nAktion\n\nUP2FASHION WOMEN\n\nThermostiefel, Damen, Grau, 38\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0feb0b3a-46b9-4c4e-8a39-1decde35875c/Thermostiefel%20Damen%20Grau%2038",
    "alt": "Thermostiefel, Damen, Grau, 38",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-women-thermostiefel-damen-grau-38-000000000756187005",
@@ -253,7 +253,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\n\nMULTINORM\n\nMULTINORM Vitamingummies 120 g, Immun Gummies\n\n120 g\n\n(32,92 €/1 kg)\n\n3,95 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\n\nMULTINORM\n\nMULTINORM Vitamingummies 120 g, Immun Gummies\n\n120 g\n\n(32,92 €/1 kg)\n\n3,95 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/483559a5-1e04-4abc-a169-1dc8351e2d1c/MULTINORM%20Vitamingummies%20120%20g%20Immun%20Gummies",
    "alt": "MULTINORM Vitamingummies 120 g, Immun Gummies",
    "href": "https://www.aldi-sued.de/produkt/multinorm-multinorm-vitamingummies-120-g-immun-gummies-000000000767087002",
@@ -263,7 +263,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\n\nADVENTURIDGE\n\nOutdoor-Strickjacke, Damen, Grau, S 36/38\n\n12,99 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\n\nADVENTURIDGE\n\nOutdoor-Strickjacke, Damen, Grau, S 36/38\n\n12,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/a4b1955c-63f3-4709-94e7-5e441e1ede49/OutdoorStrickjacke%20Damen%20Grau%20S%203638",
    "alt": "Outdoor-Strickjacke, Damen, Grau, S 36/38",
    "href": "https://www.aldi-sued.de/produkt/adventuridge-outdoor-strickjacke-damen-grau-s-36-38-000000000756921001",
@@ -273,7 +273,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\n\nUP2FASHION EXCLUSIVE\n\nKaschmir-Wollschal, Herren, Grün / Melange\n\n19,99 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\n\nUP2FASHION EXCLUSIVE\n\nKaschmir-Wollschal, Herren, Grün / Melange\n\n19,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/c9ddaca6-5cde-4b61-98e2-987ea1ee9741/KaschmirWollschal%20Herren%20Grn%20%20Melange",
    "alt": "Kaschmir-Wollschal, Herren, Grün / Melange",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-exclusive-kaschmir-wollschal-herren-gruen-melange-000000000753931003",
@@ -283,7 +283,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\nAktion\n\nUP2FASHION MEN\n\nRollkragenpullover, Herren, Braun, M\n\n5,99 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\nAktion\n\nUP2FASHION MEN\n\nRollkragenpullover, Herren, Braun, M\n\n5,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/0d9f6157-2ec9-4cb3-9284-35609bbf00fb/Rollkragenpullover%20Herren%20Braun%20M",
    "alt": "Rollkragenpullover, Herren, Braun, M",
    "href": "https://www.aldi-sued.de/produkt/up2fashion-men-rollkragenpullover-herren-braun-m-000000000748693007",
@@ -293,7 +293,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\n\nSOS\n\nWärmetherapie, Wärme-Pflaster\n\n6,49 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\n\nSOS\n\nWärmetherapie, Wärme-Pflaster\n\n6,49 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/b2bae759-8b79-4678-b2c0-2f0242020611/Wrmetherapie%20WrmePflaster",
    "alt": "Wärmetherapie, Wärme-Pflaster",
    "href": "https://www.aldi-sued.de/produkt/sos-waermetherapie-waerme-pflaster-000000000466921001",
@@ -303,7 +303,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\nAktion\n\nWORKZONE\n\nEnergiespar-Zubehör, Zugluftstopper Schwarz\n\n1,29 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\nAktion\n\nWORKZONE\n\nEnergiespar-Zubehör, Zugluftstopper Schwarz\n\n1,29 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/5c3635b9-5b0b-414c-8a40-17ad5ca6064b/EnergiesparZubehr%20Zugluftstopper%20Schwarz",
    "alt": "Energiespar-Zubehör, Zugluftstopper Schwarz",
    "href": "https://www.aldi-sued.de/produkt/workzone-energiespar-zubehoer-zugluftstopper-schwarz-000000000739601001",
@@ -313,7 +313,7 @@
    }
   },
   {
-   "tekst": "Verfügbar ab 23.12.2026\nAktion\n\nWORKZONE\n\nTransporthilfe mit Griff\n\n9,99 €¹",
+   "tekst": "Verfügbar seit 23.12.2026\nAktion\n\nWORKZONE\n\nTransporthilfe mit Griff\n\n9,99 €¹",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/8c8e08bd-9c27-44a6-b21e-ef348926e2e3/Transporthilfe%20mit%20Griff",
    "alt": "Transporthilfe mit Griff",
    "href": "https://www.aldi-sued.de/produkt/workzone-transporthilfe-mit-griff-000000000000742425",

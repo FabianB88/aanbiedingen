@@ -3,7 +3,7 @@
  "aantal": 84,
  "kaarten": [
   {
-   "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m di 12 jan",
+   "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m wo 13 jan",
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png",
    "alt": "Alle gourmet of pizzarette",
    "href": "https://www.jumbo.com/aanbiedingen/alle-gourmet-of-pizzarette/3022726",
@@ -341,7 +341,7 @@
    }
   },
   {
-   "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m di 12 jan",
+   "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m wo 13 jan",
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png",
    "alt": "Alle gourmet of pizzarette",
    "href": "https://www.jumbo.com/aanbiedingen/alle-gourmet-of-pizzarette/3022726",
@@ -890,7 +890,7 @@
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2025/Omdozen/HeinekenTray.png",
    "alt": "Heineken",
    "href": "",
-   "sectie": "Ontvang een gratis glas bij een Stella artikel",
+   "sectie": "Amstel",
    "attrs": {
     "data-v-0d7607c7": ""
    }
