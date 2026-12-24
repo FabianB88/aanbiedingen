@@ -1,13 +1,13 @@
 {
  "url": "https://www.jumbo.com/aanbiedingen/nu",
- "aantal": 84,
+ "aantal": 86,
  "kaarten": [
   {
    "tekst": "5 voor 10,00\nAlle gourmet of pizzarette\n\nwo 25 nov t/m wo 13 jan",
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png",
    "alt": "Alle gourmet of pizzarette",
    "href": "https://www.jumbo.com/aanbiedingen/alle-gourmet-of-pizzarette/3022726",
-   "sectie": "Jumbo gerookte zalm",
+   "sectie": "Afprijzing kerst",
    "attrs": {
     "data-testid": "heavy-promotion-card",
     "data-v-826ac64e": "",
@@ -20,7 +20,7 @@
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_44.png",
    "alt": "Johma salades",
    "href": "https://www.jumbo.com/aanbiedingen/johma-salades/3023727",
-   "sectie": "Alle gourmet of pizzarette",
+   "sectie": "Jumbo gerookte zalm",
    "attrs": {
     "data-testid": "heavy-promotion-card",
     "data-v-826ac64e": "",
@@ -417,9 +417,9 @@
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_50.png",
    "alt": "Jumbo's cheesecake",
    "href": "https://www.jumbo.com/aanbiedingen/jumbos-cheesecake/3023855",
-   "sectie": "Kiprollade met spek",
+   "sectie": "Afprijzing kerst",
    "attrs": {
-    "data-testid": "promotion-card-0",
+    "data-testid": "promotion-card-1",
     "data-v-bb725044": "",
     "data-v-826ac64e": "",
     "data-v-0d7607c7": ""
@@ -432,7 +432,7 @@
    "href": "https://www.jumbo.com/aanbiedingen/mini-stolletjes/3023447",
    "sectie": "Deense knoop",
    "attrs": {
-    "data-testid": "promotion-card-2",
+    "data-testid": "promotion-card-3",
     "data-v-bb725044": "",
     "data-v-826ac64e": "",
     "data-v-0d7607c7": ""
@@ -588,7 +588,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-1"
+    "data-testid": "promotion-card-2"
    }
   },
   {
@@ -601,7 +601,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-2"
+    "data-testid": "promotion-card-3"
    }
   },
   {
@@ -614,7 +614,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-3"
+    "data-testid": "promotion-card-4"
    }
   },
   {
@@ -622,7 +622,7 @@
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/KMkoekV2.png",
    "alt": "Jumbo koek",
    "href": "https://www.jumbo.com/aanbiedingen/jumbo-koek/3013765",
-   "sectie": "Alle adventkalenders",
+   "sectie": "Lay's multipack",
    "attrs": {
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
@@ -840,6 +840,16 @@
    }
   },
   {
+   "tekst": "OP=OP\nVanaf 8,99",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Stelz.png",
+   "alt": "Stelz Iced Tea Sparkling",
+   "href": "",
+   "sectie": "Diverse bieren",
+   "attrs": {
+    "data-v-0d7607c7": ""
+   }
+  },
+  {
    "tekst": "voor 7,99\nWestmalle\n\nma 14 dec t/m zo 3 jan",
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_91.png",
    "alt": "Westmalle",
@@ -849,7 +859,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-18"
+    "data-testid": "promotion-card-19"
    }
   },
   {
@@ -862,7 +872,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-19"
+    "data-testid": "promotion-card-20"
    }
   },
   {
@@ -939,6 +949,19 @@
    }
   },
   {
+   "tekst": "voor 5,99\nKerstblik met koekjes\n\ndo 24 t/m do 31 dec",
+   "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Koekblik.png",
+   "alt": "Kerstblik met koekjes",
+   "href": "https://www.jumbo.com/aanbiedingen/kerstblik-met-koekjes/3026152",
+   "sectie": "Kerstdecoratie of -tafelbenodigdheden",
+   "attrs": {
+    "data-v-826ac64e": "",
+    "data-v-0d7607c7": "",
+    "data-v-bb725044": "",
+    "data-testid": "promotion-card-2"
+   }
+  },
+  {
    "tekst": "voor 3,49\nJumbo Gingerbread Knuffel Vriendje\n\ndo 17 t/m za 26 dec",
    "img": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Knuffel.png",
    "alt": "Jumbo Gingerbread Knuffel Vriendje",
@@ -948,7 +971,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-3"
+    "data-testid": "promotion-card-4"
    }
   },
   {
@@ -961,7 +984,7 @@
     "data-v-826ac64e": "",
     "data-v-0d7607c7": "",
     "data-v-bb725044": "",
-    "data-testid": "promotion-card-4"
+    "data-testid": "promotion-card-5"
    }
   },
   {

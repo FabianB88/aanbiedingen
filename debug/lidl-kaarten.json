@@ -1,6 +1,6 @@
 {
  "url": "https://www.lidl.nl/c/aanbiedingen/a10008785",
- "aantal": 27,
+ "aantal": 30,
  "kaarten": [
   {
    "tekst": "Cantaloupe meloen\n1.99\nmet Lidl Plus\n-25%\n1.49\nPer stuk\nAlleen in de winkel 21/12 - 27/12",
@@ -23,7 +23,7 @@
    }
   },
   {
-   "tekst": "Honingmeloen\n2.99\nmet Lidl Plus\n-33%\n1.99\nPer stuk\nZonder Lidl Plus 2.99\nAlleen in de winkel 21/12 - 27/12",
+   "tekst": "Honingmeloen\n2.99\nmet Lidl Plus\n-50%\n1.49\nPer stuk\nZonder Lidl Plus 2.99\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp950d5cd9db9b4ef08977afcd502e5e51.png",
    "alt": "Hele en halfgesneden gele meloen met zaden op een zwarte achtergrond.",
    "href": "https://www.lidl.nl/p/honingmeloen/p11266797",
@@ -123,7 +123,7 @@
    }
   },
   {
-   "tekst": "VITA D'OR\nFrituurvet\n5 liter\n8.49\nAlleen in de winkel 21/12 - 27/12",
+   "tekst": "VITA D'OR\nFrituurvet\n8.49\n5 liter\nAlleen in de winkel 21/12 - 27/12",
    "img": "https://www.lidl.nl/assets/gcp18106f0e8173409cb198b3bd88590859.png",
    "alt": "Grote fles plantaardige frituurolie (5 liter) met rode dop en handvat, met voedingsinformatie.",
    "href": "https://www.lidl.nl/p/vita-d-or-frituurvet/p11039956",
@@ -154,6 +154,16 @@
   },
   {
    "tekst": "Leffe Blond\n2.34\nmet Lidl Plus\n-25%\n1.62\n0,5 l\nZonder Lidl Plus 2.34\n1 L = 4.68\nAlleen in de winkel 21/12 - 27/12",
+   "img": "https://www.lidl.nl/assets/gcp9b9b12625c284e8cafd3ab3c2123570d.png",
+   "alt": "NIX18-zegel: < 18 jaar verkopen wij geen alcohol, < 25 jaar? laat je legitimatie zien!",
+   "href": "",
+   "sectie": "Aanbiedingen vanaf maandag",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "KORDAAT\nKrat Kordaat\n12.39\nmet Lidl Plus\n-25%\n6.37\n24 x 0,3 l\nZonder Lidl Plus 12.39\n1 L = 1.72\nAlleen in de winkel vanaf 28/12 - 03/01",
    "img": "https://www.lidl.nl/assets/gcp9b9b12625c284e8cafd3ab3c2123570d.png",
    "alt": "NIX18-zegel: < 18 jaar verkopen wij geen alcohol, < 25 jaar? laat je legitimatie zien!",
    "href": "",
@@ -267,6 +277,26 @@
    "img": "https://www.lidl.nl/assets/gcpd9449a962e47442cafbda74a8ae69661.png",
    "alt": "Verpakking van vier pittige vleessnacks.",
    "href": "https://www.lidl.nl/p/mora-snacks/p11673255",
+   "sectie": "Aanbiedingen vanaf maandag",
+   "attrs": {
+    "data-v-da35d506": ""
+   }
+  },
+  {
+   "tekst": "Champagne Comte de Brismand Brut Reserve\nActie\n9.99\n750 ml\nAlleen in de winkel vanaf 27/12 - 03/01",
+   "img": "https://www.lidl.nl/assets/gcp9b9b12625c284e8cafd3ab3c2123570d.png",
+   "alt": "NIX18-zegel: < 18 jaar verkopen wij geen alcohol, < 25 jaar? laat je legitimatie zien!",
+   "href": "",
+   "sectie": "Aanbiedingen vanaf maandag",
+   "attrs": {
+    "data-v-b0199f12": ""
+   }
+  },
+  {
+   "tekst": "DELUXE\nOvenverse oliebollen\n1.99\n10 stuks\nAlleen in de winkel vanaf 27/12 - 03/01",
+   "img": "https://www.lidl.nl/assets/gcp10093d14e78c4524add09859d272c60a.png",
+   "alt": "DELUXE oliebollen.",
+   "href": "https://www.lidl.nl/p/deluxe-ovenverse-oliebollen/p11558499",
    "sectie": "Aanbiedingen vanaf maandag",
    "attrs": {
     "data-v-da35d506": ""
