@@ -3,9 +3,9 @@
   "naam": "Albert Heijn",
   "land": "NL",
   "ok": true,
-  "aantal": 431,
-  "met_korting": 428,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "aantal": 445,
+  "met_korting": 442,
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "jumbo": {
@@ -14,7 +14,7 @@
   "ok": true,
   "aantal": 83,
   "met_korting": 34,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "lidl": {
@@ -23,7 +23,7 @@
   "ok": true,
   "aantal": 30,
   "met_korting": 10,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "aldi": {
@@ -32,7 +32,7 @@
   "ok": true,
   "aantal": 166,
   "met_korting": 59,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "plus": {
@@ -41,7 +41,7 @@
   "ok": true,
   "aantal": 163,
   "met_korting": 160,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "aldi_sued": {
@@ -50,25 +50,25 @@
   "ok": true,
   "aantal": 44,
   "met_korting": 24,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "kaufland": {
   "naam": "Kaufland",
   "land": "DE",
   "ok": true,
-  "aantal": 510,
-  "met_korting": 364,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "aantal": 638,
+  "met_korting": 420,
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "lidl_online": {
   "naam": "Lidl webshop",
   "land": "NL",
   "ok": true,
-  "aantal": 1996,
+  "aantal": 1975,
   "met_korting": 785,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "bol": {
@@ -79,7 +79,7 @@
   "met_korting": 0,
   "bijgewerkt": "",
   "fout": "RuntimeError: geen enkele URL bereikbaar",
-  "geprobeerd": "2026-12-25T11:35+00:00"
+  "geprobeerd": "2026-12-26T11:00+00:00"
  },
  "coolblue": {
   "naam": "Coolblue",
@@ -89,7 +89,7 @@
   "met_korting": 219,
   "bijgewerkt": "2026-11-30T15:32+00:00",
   "fout": "RuntimeError: 0 aanbiedingen herkend",
-  "geprobeerd": "2026-12-25T11:35+00:00"
+  "geprobeerd": "2026-12-26T11:00+00:00"
  },
  "mediamarkt": {
   "naam": "MediaMarkt",
@@ -99,7 +99,7 @@
   "met_korting": 0,
   "bijgewerkt": "",
   "fout": "RuntimeError: geen enkele URL bereikbaar",
-  "geprobeerd": "2026-12-25T11:35+00:00"
+  "geprobeerd": "2026-12-26T11:00+00:00"
  },
  "amazon": {
   "naam": "Amazon.nl",
@@ -109,15 +109,15 @@
   "met_korting": 180,
   "bijgewerkt": "2026-11-29T18:54+00:00",
   "fout": "RuntimeError: 0 aanbiedingen herkend",
-  "geprobeerd": "2026-12-25T11:35+00:00"
+  "geprobeerd": "2026-12-26T11:00+00:00"
  },
  "pepper": {
   "naam": "Pepper.com",
   "land": "NL",
   "ok": true,
-  "aantal": 56,
-  "met_korting": 24,
-  "bijgewerkt": "2026-12-25T11:35+00:00",
+  "aantal": 53,
+  "met_korting": 17,
+  "bijgewerkt": "2026-12-26T11:00+00:00",
   "fout": ""
  },
  "scapino": {

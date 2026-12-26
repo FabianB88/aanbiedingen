@@ -1,6 +1,6 @@
 {
  "url": "https://www.plus.nl/aanbiedingen",
- "aantal": 176,
+ "aantal": 174,
  "kaarten": [
   {
    "tekst": "1+1 gratis\nFeestelijk PLUS Gourmet mini's\nBijv. Angus hamburgers, 2 bakken à 200 gram van 6.98 voor 3.49.\n t/m 26 dec\n3.\n49\n6.98",
@@ -278,26 +278,6 @@
    "alt": "",
    "href": "https://www.plus.nl/aanbiedingen/4457-192",
    "sectie": "PLUS Kies & Mix Vers gesneden fruit",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "Eat Me Avocado\nPer 2 st\nt/m 26 dec\n2.\n49\n3.19",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/561137_M/6876cc1ec4d824ac40ad4ac971f3a975/561137.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/product/eat-me-avocado-bakje-met-deksel-2-st-561137",
-   "sectie": "Zet de sterren van EAT ME op tafel",
-   "attrs": {
-    "data-container": ""
-   }
-  },
-  {
-   "tekst": "Eat Me Mango\nPer 2 st\nt/m 26 dec\n2.\n99\n3.69",
-   "img": "https://images.ctfassets.net/s0lodsnpsezb/389647_M/3a075b5976261653a6f47e443ce153f7/389647.png?w=96&h=96&fit=pad&fm=webp&q=85",
-   "alt": "",
-   "href": "https://www.plus.nl/product/eat-me-mango-bakje-met-deksel-2-st-389647",
-   "sectie": "Eat Me Avocado",
    "attrs": {
     "data-container": ""
    }
